@@ -1,0 +1,128 @@
+{
+  "step": 6,
+  "description": "Cross-Database Comparison Framework",
+  "timestamp": "2026-12-01T18:29:37.952002+00:00",
+  "universes_processed": 3,
+  "universe_summaries": [
+    {
+      "universe": "hallmark_pi3k",
+      "rank_correlation": {
+        "n_valid_pairs": 24,
+        "spearman_rho_range": [
+          -0.8,
+          1.0
+        ],
+        "median_spearman_rho": 0.4,
+        "kendall_tau_range": [
+          -0.6667,
+          1.0
+        ]
+      },
+      "hub_overlap_k10": {
+        "n_pairs": 24,
+        "jaccard_range": [
+          0.0769,
+          1.0
+        ],
+        "mean_jaccard": 0.3657
+      },
+      "hub_overlap_k20": {
+        "n_pairs": 24,
+        "jaccard_range": [
+          0.0909,
+          1.0
+        ],
+        "mean_jaccard": 0.3496
+      },
+      "most_discordant_gene": {
+        "gene": "HSP90B1",
+        "measure": "betweenness",
+        "db_a": "STRING \u22650.400",
+        "db_b": "STRING \u22650.700",
+        "rank_a": 86,
+        "rank_b": 15,
+        "abs_diff": 71
+      }
+    },
+    {
+      "universe": "kegg_hsa04151",
+      "rank_correlation": {
+        "n_valid_pairs": 24,
+        "spearman_rho_range": [
+          0.3158,
+          1.0
+        ],
+        "median_spearman_rho": 0.5252,
+        "kendall_tau_range": [
+          0.2141,
+          1.0
+        ]
+      },
+      "hub_overlap_k10": {
+        "n_pairs": 40,
+        "jaccard_range": [
+          0.0,
+          1.0
+        ],
+        "mean_jaccard": 0.1287
+      },
+      "hub_overlap_k20": {
+        "n_pairs": 40,
+        "jaccard_range": [
+          0.0,
+          1.0
+        ],
+        "mean_jaccard": 0.1518
+      },
+      "most_discordant_gene": {
+        "gene": "PSPN",
+        "measure": "degree",
+        "db_a": "KEGG (directed)",
+        "db_b": "STRING \u22650.700",
+        "rank_a": 30,
+        "rank_b": 347,
+        "abs_diff": 317
+      }
+    },
+    {
+      "universe": "hallmark_dna_repair",
+      "rank_correlation": {
+        "n_valid_pairs": 4,
+        "spearman_rho_range": [
+          0.7146,
+          0.926
+        ],
+        "median_spearman_rho": 0.8785,
+        "kendall_tau_range": [
+          0.5273,
+          0.7688
+        ]
+      },
+      "hub_overlap_k10": {
+        "n_pairs": 4,
+        "jaccard_range": [
+          0.25,
+          0.5385
+        ],
+        "mean_jaccard": 0.3638
+      },
+      "hub_overlap_k20": {
+        "n_pairs": 4,
+        "jaccard_range": [
+          0.3793,
+          0.6667
+        ],
+        "mean_jaccard": 0.5615
+      },
+      "most_discordant_gene": {
+        "gene": "CSTF3",
+        "measure": "betweenness",
+        "db_a": "STRING \u22650.400",
+        "db_b": "STRING \u22650.700",
+        "rank_a": 122,
+        "rank_b": 22,
+        "abs_diff": 100
+      }
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "step": "02_network_reconstruction",
+  "timestamp": "2026-12-01T14:53:59.342101+00:00",
+  "universe": {
+    "name": "kegg_hsa04151",
+    "file": "./results/step1/gene_universe_kegg_hsa04151.txt",
+    "n": 358
+  },
+  "params": {
+    "kegg": "hsa04151",
+    "species": 9606,
+    "string_lo": 0.4,
+    "string_hi": 0.7
+  },
+  "skipped": {
+    "reactome": false,
+    "kegg": false,
+    "string": false
+  },
+  "stats": [
+    {
+      "label": "Reactome",
+      "nodes": 358,
+      "edges": 1,
+      "isolates": 356,
+      "isolate_frac": 0.9944,
+      "density": 1.6e-05,
+      "components": 357,
+      "lcc_size": 2,
+      "lcc_frac": 0.0056
+    },
+    {
+      "label": "KEGG (directed)",
+      "nodes": 358,
+      "edges": 1099,
+      "isolates": 192,
+      "isolate_frac": 0.5363,
+      "density": 0.008599,
+      "components": 197,
+      "lcc_size": 157,
+      "lcc_frac": 0.4385
+    },
+    {
+      "label": "KEGG (undirected)",
+      "nodes": 358,
+      "edges": 1099,
+      "isolates": 192,
+      "isolate_frac": 0.5363,
+      "density": 0.017198,
+      "components": 197,
+      "lcc_size": 157,
+      "lcc_frac": 0.4385
+    },
+    {
+      "label": "STRING \u22650.400",
+      "nodes": 358,
+      "edges": 11944,
+      "isolates": 0,
+      "isolate_frac": 0.0,
+      "density": 0.186908,
+      "components": 1,
+      "lcc_size": 358,
+      "lcc_frac": 1.0
+    },
+    {
+      "label": "STRING \u22650.700",
+      "nodes": 358,
+      "edges": 5626,
+      "isolates": 0,
+      "isolate_frac": 0.0,
+      "density": 0.08804,
+      "components": 1,
+      "lcc_size": 358,
+      "lcc_frac": 1.0
+    }
+  ],
+  "harmonised_categories": [
+    "curated-interaction",
+    "metabolic-linkage",
+    "regulatory",
+    "expression-association",
+    "literature-derived"
+  ],
+  "files": [
+    "edges_kegg_directed.csv",
+    "edges_kegg_undirected.csv",
+    "network_kegg_undirected.graphml",
+    "edges_reactome.csv",
+    "edges_string_400.csv",
+    "network_string_700.graphml",
+    "edge_type_composition.csv",
+    "network_string_400.graphml",
+    "network_kegg_directed.graphml",
+    "edges_all_annotated.csv",
+    "edges_string_700.csv",
+    "network_reactome.graphml",
+    "network_summary_stats.csv"
+  ]
+}

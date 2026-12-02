@@ -1,0 +1,99 @@
+{
+  "step": "02_network_reconstruction",
+  "timestamp": "2026-12-01T14:46:37.308609+00:00",
+  "universe": {
+    "name": "hallmark_pi3k",
+    "file": "./results/step1/gene_universe_hallmark_pi3k_akt_mtor.txt",
+    "n": 105
+  },
+  "params": {
+    "kegg": "hsa04151",
+    "species": 9606,
+    "string_lo": 0.4,
+    "string_hi": 0.7
+  },
+  "skipped": {
+    "reactome": false,
+    "kegg": false,
+    "string": false
+  },
+  "stats": [
+    {
+      "label": "Reactome",
+      "nodes": 105,
+      "edges": 0,
+      "isolates": 105,
+      "isolate_frac": 1.0,
+      "density": 0,
+      "components": 105,
+      "lcc_size": 1,
+      "lcc_frac": 0.0095
+    },
+    {
+      "label": "KEGG (directed)",
+      "nodes": 105,
+      "edges": 3,
+      "isolates": 101,
+      "isolate_frac": 0.9619,
+      "density": 0.000275,
+      "components": 102,
+      "lcc_size": 4,
+      "lcc_frac": 0.0381
+    },
+    {
+      "label": "KEGG (undirected)",
+      "nodes": 105,
+      "edges": 3,
+      "isolates": 101,
+      "isolate_frac": 0.9619,
+      "density": 0.000549,
+      "components": 102,
+      "lcc_size": 4,
+      "lcc_frac": 0.0381
+    },
+    {
+      "label": "STRING \u22650.400",
+      "nodes": 105,
+      "edges": 854,
+      "isolates": 1,
+      "isolate_frac": 0.0095,
+      "density": 0.15641,
+      "components": 2,
+      "lcc_size": 104,
+      "lcc_frac": 0.9905
+    },
+    {
+      "label": "STRING \u22650.700",
+      "nodes": 105,
+      "edges": 382,
+      "isolates": 4,
+      "isolate_frac": 0.0381,
+      "density": 0.069963,
+      "components": 5,
+      "lcc_size": 101,
+      "lcc_frac": 0.9619
+    }
+  ],
+  "harmonised_categories": [
+    "curated-interaction",
+    "metabolic-linkage",
+    "regulatory",
+    "expression-association",
+    "literature-derived"
+  ],
+  "files": [
+    "edges_kegg_directed.csv",
+    "edges_kegg_undirected.csv",
+    "network_kegg_undirected.graphml",
+    "edges_reactome.csv",
+    "edges_string_400.csv",
+    "network_string_700.graphml",
+    "edge_type_composition.csv",
+    "network_string_400.graphml",
+    "network_kegg_directed.graphml",
+    "edges_all_annotated.csv",
+    "edges_string_700.csv",
+    "network_reactome.graphml",
+    "network_summary_stats.csv"
+  ]
+}

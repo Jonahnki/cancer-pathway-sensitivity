@@ -1,0 +1,13 @@
+database,category,count,fraction
+KEGG,curated-interaction,3,1.0
+KEGG,metabolic-linkage,0,0.0
+KEGG,regulatory,0,0.0
+KEGG,expression-association,0,0.0
+KEGG,literature-derived,0,0.0
+KEGG,TOTAL,3,1.0
+STRING,curated-interaction,854,1.0
+STRING,metabolic-linkage,0,0.0
+STRING,regulatory,0,0.0
+STRING,expression-association,0,0.0
+STRING,literature-derived,0,0.0
+STRING,TOTAL,854,1.0

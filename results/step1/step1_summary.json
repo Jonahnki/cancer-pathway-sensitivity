@@ -1,0 +1,120 @@
+{
+  "step": "01_gene_universe_construction",
+  "timestamp": "2026-12-01T14:35:05.923069+00:00",
+  "mode": "offline",
+  "fetch_source": "embedded",
+  "data_versions": {
+    "msigdb": "v2024.1.Hs (Hallmark collection)",
+    "kegg": "KEGG REST, retrieved 2026-12-01 (KEGG does not version-stamp pathways)",
+    "reactome": "MSigDB C2:Reactome mirror of R-HSA-2219528, v2024.1.Hs",
+    "note": "Reactome provenance uses MSigDB's C2 Reactome collection rather than the Reactome ContentService API directly. The MSigDB mirror is re-curated from Reactome on each MSigDB release. For the OVHcloud production run, --mode live fetches directly from Reactome's ContentService API as the primary source."
+  },
+  "gene_universes": {
+    "hallmark_pi3k_akt_mtor": {
+      "source": "MSigDB Hallmark PI3K_AKT_MTOR_SIGNALING",
+      "role": "primary",
+      "n_genes": 105,
+      "gene_list_file": "gene_universe_hallmark_pi3k_akt_mtor.txt",
+      "provenance_file": "provenance_audit_hallmark_pi3k_akt_mtor.csv",
+      "provenance_summary": {
+        "in_hallmark_pi3k": 105,
+        "in_kegg_hsa04151": 30,
+        "in_reactome": 17,
+        "in_all_3_pi3k_sources": 13,
+        "in_exactly_1_pi3k_source": 71
+      }
+    },
+    "kegg_hsa04151": {
+      "source": "KEGG hsa04151 (PI3K-AKT Signaling Pathway)",
+      "role": "secondary",
+      "n_genes": 358,
+      "gene_list_file": "gene_universe_kegg_hsa04151.txt",
+      "provenance_file": "provenance_audit_kegg_hsa04151.csv",
+      "provenance_summary": {
+        "in_hallmark_pi3k": 30,
+        "in_kegg_hsa04151": 358,
+        "in_reactome": 76,
+        "in_all_3_pi3k_sources": 13,
+        "in_exactly_1_pi3k_source": 265
+      }
+    },
+    "hallmark_dna_repair": {
+      "source": "MSigDB Hallmark DNA_REPAIR",
+      "role": "replication",
+      "n_genes": 150,
+      "gene_list_file": "gene_universe_hallmark_dna_repair.txt",
+      "provenance_file": "provenance_audit_hallmark_dna_repair.csv",
+      "provenance_summary": {
+        "in_hallmark_pi3k": 0,
+        "in_kegg_hsa04151": 1,
+        "in_reactome": 0,
+        "in_all_3_pi3k_sources": 0,
+        "in_exactly_1_pi3k_source": 1
+      }
+    }
+  },
+  "provenance_reference_databases": {
+    "reactome": {
+      "pathway": "R-HSA-2219528 (PI3K/AKT Signalling in Cancer)",
+      "source": "MSigDB C2:Reactome mirror of R-HSA-2219528, v2024.1.Hs",
+      "n_genes": 113,
+      "gene_list_file": "gene_universe_reactome_r_hsa_2219528.txt"
+    }
+  },
+  "id_harmonisation": {
+    "method": "HGNC symbols used natively from MSigDB and KEGG; Reactome via MSigDB C2 mirror (offline) or ContentService API (live)",
+    "composite_entries_resolved": [
+      "C8orf44-SGK3 \u2192 SGK3 (readthrough locus)"
+    ]
+  },
+  "cross_universe_overlap": {
+    "Hallmark_PI3K_AKT_MTOR_vs_KEGG_hsa04151": {
+      "shared_genes": 30,
+      "jaccard": 0.0693,
+      "shared_gene_list": [
+        "AKT1",
+        "CDK2",
+        "CDK4",
+        "CDKN1A",
+        "CDKN1B",
+        "EGFR",
+        "EIF4E",
+        "FASLG",
+        "FGF17",
+        "FGF22",
+        "FGF6",
+        "GNGT1",
+        "GRB2",
+        "GSK3B",
+        "HRAS",
+        "HSP90B1",
+        "IL2RG",
+        "IL4",
+        "MAPK1",
+        "NGF",
+        "PIK3R3",
+        "PPP2R1B",
+        "PRKAA2",
+        "PTEN",
+        "RAC1",
+        "RAF1",
+        "RPTOR",
+        "THEM4",
+        "TSC2",
+        "YWHAB"
+      ]
+    },
+    "Hallmark_PI3K_AKT_MTOR_vs_Hallmark_DNA_REPAIR": {
+      "shared_genes": 0,
+      "jaccard": 0.0,
+      "shared_gene_list": []
+    },
+    "KEGG_hsa04151_vs_Hallmark_DNA_REPAIR": {
+      "shared_genes": 1,
+      "jaccard": 0.002,
+      "shared_gene_list": [
+        "TP53"
+      ]
+    }
+  }
+}

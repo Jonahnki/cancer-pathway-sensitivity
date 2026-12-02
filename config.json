@@ -1,0 +1,87 @@
+{
+  "title": "Database Dependency in Cancer Pathway Network Inference: A Cross-Resource Sensitivity Analysis of Reactome, KEGG, and STRING-Derived Models",
+  "authors": "John Adedeji",
+  "pipeline_version": "1.0.0",
+  "generated": "2026-12-02T22:18:09.203975+00:00",
+  "parameters": {
+    "gene_universes": {
+      "hallmark_pi3k": {
+        "source": "MSigDB Hallmark PI3K/AKT/mTOR signalling",
+        "file": "gene_universe_hallmark_pi3k_akt_mtor.txt",
+        "n_genes": 105
+      },
+      "kegg_hsa04151": {
+        "source": "KEGG hsa04151 PI3K-Akt signalling pathway",
+        "file": "gene_universe_kegg_hsa04151.txt",
+        "n_genes": 358
+      },
+      "hallmark_dna_repair": {
+        "source": "MSigDB Hallmark DNA Repair",
+        "file": "gene_universe_hallmark_dna_repair.txt",
+        "n_genes": 150
+      }
+    },
+    "databases": [
+      "Reactome (undirected)",
+      "KEGG directed",
+      "KEGG undirected",
+      "STRING combined_score >= 0.400",
+      "STRING combined_score >= 0.700"
+    ],
+    "step6": {
+      "structural_metrics": [
+        "DeltaCon",
+        "portrait divergence"
+      ],
+      "rank_correlation": [
+        "Spearman rho",
+        "Kendall tau-b"
+      ],
+      "hub_overlap_K": [
+        10,
+        20
+      ],
+      "centrality_measures": [
+        "degree",
+        "betweenness",
+        "eigenvector",
+        "pagerank"
+      ]
+    },
+    "step7": {
+      "n_permutations": 1000,
+      "null_models": [
+        "degree-preserving rewiring (structural)",
+        "degree-preserving rewiring (centrality)",
+        "label-shuffling (Jaccard)"
+      ],
+      "p_value_correction": "Phipson-Smyth two-tailed"
+    },
+    "step8": {
+      "n_bootstrap": 200,
+      "subsample_fraction": 0.8,
+      "hub_k_sweep": [
+        5,
+        10,
+        15,
+        20,
+        25,
+        30
+      ],
+      "random_seed": 42
+    }
+  },
+  "software": {
+    "python": "3.13.13 | packaged by conda-forge | (main, Apr  8 2026, 02:00:33) [GCC 14.3.0]",
+    "dependencies": [
+      "networkx>=3.0",
+      "pandas>=2.0",
+      "numpy>=1.24",
+      "scipy>=1.10",
+      "matplotlib>=3.7",
+      "seaborn>=0.12",
+      "netrd>=0.3",
+      "requests>=2.28"
+    ]
+  }
+}

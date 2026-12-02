@@ -1,0 +1,2745 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d0" for="edge" attr.name="score" attr.type="double"/>
+<graph edgedefault="undirected"><node id="AAAS"/>
+<node id="ADA"/>
+<node id="ADCY6"/>
+<node id="ADRM1"/>
+<node id="AGO4"/>
+<node id="AK1"/>
+<node id="AK3"/>
+<node id="ALYREF"/>
+<node id="APRT"/>
+<node id="ARL6IP1"/>
+<node id="BCAM"/>
+<node id="BCAP31"/>
+<node id="BOLA2"/>
+<node id="BRF2"/>
+<node id="CANT1"/>
+<node id="CCNO"/>
+<node id="CDA"/>
+<node id="CETN2"/>
+<node id="CLP1"/>
+<node id="CMPK2"/>
+<node id="COX17"/>
+<node id="CSTF3"/>
+<node id="DAD1"/>
+<node id="DCTN4"/>
+<node id="DDB1"/>
+<node id="DDB2"/>
+<node id="DGCR8"/>
+<node id="DGUOK"/>
+<node id="DUT"/>
+<node id="EDF1"/>
+<node id="EIF1B"/>
+<node id="ELL"/>
+<node id="ELOA"/>
+<node id="ERCC1"/>
+<node id="ERCC2"/>
+<node id="ERCC3"/>
+<node id="ERCC4"/>
+<node id="ERCC5"/>
+<node id="ERCC8"/>
+<node id="FEN1"/>
+<node id="GMPR2"/>
+<node id="GPX4"/>
+<node id="GSDME"/>
+<node id="GTF2A2"/>
+<node id="GTF2B"/>
+<node id="GTF2F1"/>
+<node id="GTF2H1"/>
+<node id="GTF2H3"/>
+<node id="GTF2H5"/>
+<node id="GTF3C5"/>
+<node id="GUK1"/>
+<node id="HCLS1"/>
+<node id="HPRT1"/>
+<node id="IMPDH2"/>
+<node id="ITPA"/>
+<node id="LIG1"/>
+<node id="MPC2"/>
+<node id="MPG"/>
+<node id="MRPL40"/>
+<node id="NCBP2"/>
+<node id="NELFB"/>
+<node id="NELFCD"/>
+<node id="NELFE"/>
+<node id="NFX1"/>
+<node id="NME1"/>
+<node id="NME3"/>
+<node id="NME4"/>
+<node id="NPR2"/>
+<node id="NT5C"/>
+<node id="NT5C3A"/>
+<node id="NUDT21"/>
+<node id="NUDT9"/>
+<node id="PCNA"/>
+<node id="PDE4B"/>
+<node id="PDE6G"/>
+<node id="PNP"/>
+<node id="POLA1"/>
+<node id="POLA2"/>
+<node id="POLB"/>
+<node id="POLD1"/>
+<node id="POLD3"/>
+<node id="POLD4"/>
+<node id="POLE4"/>
+<node id="POLH"/>
+<node id="POLL"/>
+<node id="POLR1C"/>
+<node id="POLR1D"/>
+<node id="POLR1H"/>
+<node id="POLR2A"/>
+<node id="POLR2C"/>
+<node id="POLR2D"/>
+<node id="POLR2E"/>
+<node id="POLR2F"/>
+<node id="POLR2G"/>
+<node id="POLR2H"/>
+<node id="POLR2I"/>
+<node id="POLR2J"/>
+<node id="POLR2K"/>
+<node id="POLR3C"/>
+<node id="POLR3GL"/>
+<node id="POM121"/>
+<node id="PRIM1"/>
+<node id="RAD51"/>
+<node id="RAD52"/>
+<node id="RAE1"/>
+<node id="RALA"/>
+<node id="RBX1"/>
+<node id="REV3L"/>
+<node id="RFC2"/>
+<node id="RFC3"/>
+<node id="RFC4"/>
+<node id="RFC5"/>
+<node id="RNMT"/>
+<node id="RPA2"/>
+<node id="RPA3"/>
+<node id="RRM2B"/>
+<node id="SAC3D1"/>
+<node id="SDCBP"/>
+<node id="SEC61A1"/>
+<node id="SF3A3"/>
+<node id="SMAD5"/>
+<node id="SNAPC4"/>
+<node id="SNAPC5"/>
+<node id="SRSF6"/>
+<node id="SSRP1"/>
+<node id="STX3"/>
+<node id="SUPT4H1"/>
+<node id="SUPT5H"/>
+<node id="SURF1"/>
+<node id="TAF10"/>
+<node id="TAF12"/>
+<node id="TAF13"/>
+<node id="TAF1C"/>
+<node id="TAF6"/>
+<node id="TAF9"/>
+<node id="TARBP2"/>
+<node id="TK2"/>
+<node id="TMED2"/>
+<node id="TP53"/>
+<node id="TSG101"/>
+<node id="TYMS"/>
+<node id="UMPS"/>
+<node id="UPF3B"/>
+<node id="USP11"/>
+<node id="VPS28"/>
+<node id="VPS37B"/>
+<node id="VPS37D"/>
+<node id="XPC"/>
+<node id="ZNF707"/>
+<node id="ZWINT"/>
+<edge source="AAAS" target="POM121">
+  <data key="d0">0.755</data>
+</edge>
+<edge source="AAAS" target="RAE1">
+  <data key="d0">0.9</data>
+</edge>
+<edge source="ADA" target="NT5C">
+  <data key="d0">0.941</data>
+</edge>
+<edge source="ADA" target="PNP">
+  <data key="d0">0.997</data>
+</edge>
+<edge source="ADA" target="ITPA">
+  <data key="d0">0.776</data>
+</edge>
+<edge source="ADA" target="APRT">
+  <data key="d0">0.963</data>
+</edge>
+<edge source="ADCY6" target="NME3">
+  <data key="d0">0.707</data>
+</edge>
+<edge source="ADCY6" target="NME1">
+  <data key="d0">0.701</data>
+</edge>
+<edge source="AGO4" target="DGCR8">
+  <data key="d0">0.894</data>
+</edge>
+<edge source="AGO4" target="TARBP2">
+  <data key="d0">0.972</data>
+</edge>
+<edge source="AGO4" target="CLP1">
+  <data key="d0">0.74</data>
+</edge>
+<edge source="AK1" target="NME3">
+  <data key="d0">0.814</data>
+</edge>
+<edge source="AK1" target="NME4">
+  <data key="d0">0.804</data>
+</edge>
+<edge source="AK1" target="NT5C">
+  <data key="d0">0.718</data>
+</edge>
+<edge source="AK1" target="NME1">
+  <data key="d0">0.81</data>
+</edge>
+<edge source="AK1" target="RRM2B">
+  <data key="d0">0.822</data>
+</edge>
+<edge source="AK1" target="APRT">
+  <data key="d0">0.961</data>
+</edge>
+<edge source="AK3" target="NME3">
+  <data key="d0">0.952</data>
+</edge>
+<edge source="AK3" target="NME4">
+  <data key="d0">0.981</data>
+</edge>
+<edge source="AK3" target="NT5C">
+  <data key="d0">0.919</data>
+</edge>
+<edge source="AK3" target="RRM2B">
+  <data key="d0">0.956</data>
+</edge>
+<edge source="AK3" target="DGUOK">
+  <data key="d0">0.756</data>
+</edge>
+<edge source="AK3" target="NME1">
+  <data key="d0">0.933</data>
+</edge>
+<edge source="AK3" target="PDE4B">
+  <data key="d0">0.915</data>
+</edge>
+<edge source="AK3" target="APRT">
+  <data key="d0">0.959</data>
+</edge>
+<edge source="ALYREF" target="SRSF6">
+  <data key="d0">0.97</data>
+</edge>
+<edge source="ALYREF" target="UPF3B">
+  <data key="d0">0.994</data>
+</edge>
+<edge source="ALYREF" target="NUDT21">
+  <data key="d0">0.85</data>
+</edge>
+<edge source="ALYREF" target="NCBP2">
+  <data key="d0">0.99</data>
+</edge>
+<edge source="ALYREF" target="RAE1">
+  <data key="d0">0.937</data>
+</edge>
+<edge source="APRT" target="UMPS">
+  <data key="d0">0.922</data>
+</edge>
+<edge source="APRT" target="NT5C">
+  <data key="d0">0.929</data>
+</edge>
+<edge source="APRT" target="HPRT1">
+  <data key="d0">0.958</data>
+</edge>
+<edge source="APRT" target="IMPDH2">
+  <data key="d0">0.753</data>
+</edge>
+<edge source="APRT" target="PDE4B">
+  <data key="d0">0.905</data>
+</edge>
+<edge source="APRT" target="PNP">
+  <data key="d0">0.991</data>
+</edge>
+<edge source="APRT" target="GUK1">
+  <data key="d0">0.773</data>
+</edge>
+<edge source="APRT" target="ITPA">
+  <data key="d0">0.879</data>
+</edge>
+<edge source="ARL6IP1" target="SEC61A1">
+  <data key="d0">0.987</data>
+</edge>
+<edge source="BRF2" target="ERCC3">
+  <data key="d0">0.903</data>
+</edge>
+<edge source="BRF2" target="GTF2H3">
+  <data key="d0">0.911</data>
+</edge>
+<edge source="BRF2" target="POLR1D">
+  <data key="d0">0.925</data>
+</edge>
+<edge source="BRF2" target="POLR2K">
+  <data key="d0">0.944</data>
+</edge>
+<edge source="BRF2" target="GTF2B">
+  <data key="d0">0.946</data>
+</edge>
+<edge source="BRF2" target="POLR1C">
+  <data key="d0">0.946</data>
+</edge>
+<edge source="BRF2" target="SNAPC4">
+  <data key="d0">0.95</data>
+</edge>
+<edge source="BRF2" target="POLR3C">
+  <data key="d0">0.959</data>
+</edge>
+<edge source="BRF2" target="POLR2E">
+  <data key="d0">0.972</data>
+</edge>
+<edge source="CANT1" target="NME3">
+  <data key="d0">0.719</data>
+</edge>
+<edge source="CANT1" target="NME4">
+  <data key="d0">0.743</data>
+</edge>
+<edge source="CANT1" target="UMPS">
+  <data key="d0">0.9</data>
+</edge>
+<edge source="CANT1" target="NT5C">
+  <data key="d0">0.738</data>
+</edge>
+<edge source="CANT1" target="RRM2B">
+  <data key="d0">0.923</data>
+</edge>
+<edge source="CANT1" target="CMPK2">
+  <data key="d0">0.905</data>
+</edge>
+<edge source="CANT1" target="HPRT1">
+  <data key="d0">0.903</data>
+</edge>
+<edge source="CANT1" target="NME1">
+  <data key="d0">0.719</data>
+</edge>
+<edge source="CANT1" target="GMPR2">
+  <data key="d0">0.9</data>
+</edge>
+<edge source="CANT1" target="IMPDH2">
+  <data key="d0">0.906</data>
+</edge>
+<edge source="CANT1" target="ITPA">
+  <data key="d0">0.93</data>
+</edge>
+<edge source="CCNO" target="PCNA">
+  <data key="d0">0.932</data>
+</edge>
+<edge source="CDA" target="NT5C">
+  <data key="d0">0.921</data>
+</edge>
+<edge source="CDA" target="TK2">
+  <data key="d0">0.972</data>
+</edge>
+<edge source="CDA" target="TYMS">
+  <data key="d0">0.831</data>
+</edge>
+<edge source="CDA" target="NT5C3A">
+  <data key="d0">0.926</data>
+</edge>
+<edge source="CETN2" target="ERCC1">
+  <data key="d0">0.884</data>
+</edge>
+<edge source="CETN2" target="DDB2">
+  <data key="d0">0.814</data>
+</edge>
+<edge source="CETN2" target="ERCC8">
+  <data key="d0">0.832</data>
+</edge>
+<edge source="CETN2" target="POLB">
+  <data key="d0">0.853</data>
+</edge>
+<edge source="CETN2" target="GTF2H1">
+  <data key="d0">0.941</data>
+</edge>
+<edge source="CETN2" target="XPC">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="CETN2" target="ERCC3">
+  <data key="d0">0.98</data>
+</edge>
+<edge source="CETN2" target="DDB1">
+  <data key="d0">0.788</data>
+</edge>
+<edge source="CETN2" target="ERCC4">
+  <data key="d0">0.96</data>
+</edge>
+<edge source="CETN2" target="POLD1">
+  <data key="d0">0.761</data>
+</edge>
+<edge source="CETN2" target="ERCC5">
+  <data key="d0">0.819</data>
+</edge>
+<edge source="CETN2" target="RPA2">
+  <data key="d0">0.871</data>
+</edge>
+<edge source="CETN2" target="GTF2H3">
+  <data key="d0">0.933</data>
+</edge>
+<edge source="CETN2" target="GTF2H5">
+  <data key="d0">0.948</data>
+</edge>
+<edge source="CETN2" target="ERCC2">
+  <data key="d0">0.954</data>
+</edge>
+<edge source="CLP1" target="DGCR8">
+  <data key="d0">0.751</data>
+</edge>
+<edge source="CLP1" target="TARBP2">
+  <data key="d0">0.752</data>
+</edge>
+<edge source="CLP1" target="NUDT21">
+  <data key="d0">0.838</data>
+</edge>
+<edge source="CLP1" target="CSTF3">
+  <data key="d0">0.965</data>
+</edge>
+<edge source="CMPK2" target="NME3">
+  <data key="d0">0.95</data>
+</edge>
+<edge source="CMPK2" target="NME4">
+  <data key="d0">0.981</data>
+</edge>
+<edge source="CMPK2" target="UMPS">
+  <data key="d0">0.936</data>
+</edge>
+<edge source="CMPK2" target="NT5C">
+  <data key="d0">0.924</data>
+</edge>
+<edge source="CMPK2" target="RRM2B">
+  <data key="d0">0.908</data>
+</edge>
+<edge source="CMPK2" target="DGUOK">
+  <data key="d0">0.743</data>
+</edge>
+<edge source="CMPK2" target="TYMS">
+  <data key="d0">0.788</data>
+</edge>
+<edge source="CMPK2" target="NT5C3A">
+  <data key="d0">0.932</data>
+</edge>
+<edge source="CMPK2" target="NME1">
+  <data key="d0">0.946</data>
+</edge>
+<edge source="COX17" target="SURF1">
+  <data key="d0">0.886</data>
+</edge>
+<edge source="CSTF3" target="NUDT21">
+  <data key="d0">0.937</data>
+</edge>
+<edge source="CSTF3" target="NCBP2">
+  <data key="d0">0.713</data>
+</edge>
+<edge source="CSTF3" target="POLR2A">
+  <data key="d0">0.987</data>
+</edge>
+<edge source="DAD1" target="SEC61A1">
+  <data key="d0">0.992</data>
+</edge>
+<edge source="DDB1" target="ERCC1">
+  <data key="d0">0.851</data>
+</edge>
+<edge source="DDB1" target="RBX1">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="DDB1" target="POLR2I">
+  <data key="d0">0.905</data>
+</edge>
+<edge source="DDB1" target="DDB2">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="DDB1" target="LIG1">
+  <data key="d0">0.841</data>
+</edge>
+<edge source="DDB1" target="ERCC8">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="DDB1" target="TP53">
+  <data key="d0">0.843</data>
+</edge>
+<edge source="DDB1" target="POLR2D">
+  <data key="d0">0.91</data>
+</edge>
+<edge source="DDB1" target="XPC">
+  <data key="d0">0.959</data>
+</edge>
+<edge source="DDB1" target="ERCC3">
+  <data key="d0">0.861</data>
+</edge>
+<edge source="DDB1" target="POLR2J">
+  <data key="d0">0.9</data>
+</edge>
+<edge source="DDB1" target="POLR2A">
+  <data key="d0">0.722</data>
+</edge>
+<edge source="DDB1" target="ERCC5">
+  <data key="d0">0.768</data>
+</edge>
+<edge source="DDB1" target="ERCC4">
+  <data key="d0">0.779</data>
+</edge>
+<edge source="DDB1" target="ERCC2">
+  <data key="d0">0.842</data>
+</edge>
+<edge source="DDB1" target="POLR2K">
+  <data key="d0">0.899</data>
+</edge>
+<edge source="DDB1" target="POLR2G">
+  <data key="d0">0.908</data>
+</edge>
+<edge source="DDB1" target="PCNA">
+  <data key="d0">0.909</data>
+</edge>
+<edge source="DDB2" target="ERCC1">
+  <data key="d0">0.893</data>
+</edge>
+<edge source="DDB2" target="RBX1">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="DDB2" target="GTF2H3">
+  <data key="d0">0.712</data>
+</edge>
+<edge source="DDB2" target="GTF2H1">
+  <data key="d0">0.727</data>
+</edge>
+<edge source="DDB2" target="RPA2">
+  <data key="d0">0.749</data>
+</edge>
+<edge source="DDB2" target="GTF2H5">
+  <data key="d0">0.762</data>
+</edge>
+<edge source="DDB2" target="RAD51">
+  <data key="d0">0.767</data>
+</edge>
+<edge source="DDB2" target="ERCC4">
+  <data key="d0">0.812</data>
+</edge>
+<edge source="DDB2" target="ERCC5">
+  <data key="d0">0.824</data>
+</edge>
+<edge source="DDB2" target="PCNA">
+  <data key="d0">0.846</data>
+</edge>
+<edge source="DDB2" target="ERCC2">
+  <data key="d0">0.86</data>
+</edge>
+<edge source="DDB2" target="ERCC3">
+  <data key="d0">0.87</data>
+</edge>
+<edge source="DDB2" target="ERCC8">
+  <data key="d0">0.968</data>
+</edge>
+<edge source="DDB2" target="TP53">
+  <data key="d0">0.989</data>
+</edge>
+<edge source="DDB2" target="XPC">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="DGCR8" target="TARBP2">
+  <data key="d0">0.946</data>
+</edge>
+<edge source="DGUOK" target="NME4">
+  <data key="d0">0.808</data>
+</edge>
+<edge source="DGUOK" target="NT5C">
+  <data key="d0">0.927</data>
+</edge>
+<edge source="DGUOK" target="RRM2B">
+  <data key="d0">0.933</data>
+</edge>
+<edge source="DGUOK" target="TYMS">
+  <data key="d0">0.709</data>
+</edge>
+<edge source="DGUOK" target="GUK1">
+  <data key="d0">0.934</data>
+</edge>
+<edge source="DGUOK" target="PNP">
+  <data key="d0">0.94</data>
+</edge>
+<edge source="DUT" target="NME3">
+  <data key="d0">0.933</data>
+</edge>
+<edge source="DUT" target="NME4">
+  <data key="d0">0.935</data>
+</edge>
+<edge source="DUT" target="NT5C">
+  <data key="d0">0.937</data>
+</edge>
+<edge source="DUT" target="TK2">
+  <data key="d0">0.954</data>
+</edge>
+<edge source="DUT" target="TYMS">
+  <data key="d0">0.994</data>
+</edge>
+<edge source="DUT" target="NME1">
+  <data key="d0">0.946</data>
+</edge>
+<edge source="DUT" target="PCNA">
+  <data key="d0">0.931</data>
+</edge>
+<edge source="DUT" target="RFC3">
+  <data key="d0">0.859</data>
+</edge>
+<edge source="DUT" target="ITPA">
+  <data key="d0">0.961</data>
+</edge>
+<edge source="DUT" target="RFC4">
+  <data key="d0">0.747</data>
+</edge>
+<edge source="ELL" target="SUPT5H">
+  <data key="d0">0.707</data>
+</edge>
+<edge source="ELL" target="NELFB">
+  <data key="d0">0.747</data>
+</edge>
+<edge source="ELOA" target="SSRP1">
+  <data key="d0">0.783</data>
+</edge>
+<edge source="ELOA" target="GTF2F1">
+  <data key="d0">0.768</data>
+</edge>
+<edge source="ELOA" target="SUPT5H">
+  <data key="d0">0.793</data>
+</edge>
+<edge source="ELOA" target="POLR2A">
+  <data key="d0">0.962</data>
+</edge>
+<edge source="ERCC1" target="RFC5">
+  <data key="d0">0.71</data>
+</edge>
+<edge source="ERCC1" target="TYMS">
+  <data key="d0">0.711</data>
+</edge>
+<edge source="ERCC1" target="REV3L">
+  <data key="d0">0.715</data>
+</edge>
+<edge source="ERCC1" target="GTF2H3">
+  <data key="d0">0.761</data>
+</edge>
+<edge source="ERCC1" target="GTF2H5">
+  <data key="d0">0.773</data>
+</edge>
+<edge source="ERCC1" target="VPS37B">
+  <data key="d0">0.797</data>
+</edge>
+<edge source="ERCC1" target="PCNA">
+  <data key="d0">0.805</data>
+</edge>
+<edge source="ERCC1" target="LIG1">
+  <data key="d0">0.822</data>
+</edge>
+<edge source="ERCC1" target="RPA3">
+  <data key="d0">0.845</data>
+</edge>
+<edge source="ERCC1" target="RPA2">
+  <data key="d0">0.857</data>
+</edge>
+<edge source="ERCC1" target="SUPT4H1">
+  <data key="d0">0.861</data>
+</edge>
+<edge source="ERCC1" target="RAD51">
+  <data key="d0">0.874</data>
+</edge>
+<edge source="ERCC1" target="POLD1">
+  <data key="d0">0.952</data>
+</edge>
+<edge source="ERCC1" target="GTF2H1">
+  <data key="d0">0.957</data>
+</edge>
+<edge source="ERCC1" target="FEN1">
+  <data key="d0">0.963</data>
+</edge>
+<edge source="ERCC1" target="ERCC8">
+  <data key="d0">0.968</data>
+</edge>
+<edge source="ERCC1" target="RAD52">
+  <data key="d0">0.971</data>
+</edge>
+<edge source="ERCC1" target="ERCC3">
+  <data key="d0">0.988</data>
+</edge>
+<edge source="ERCC1" target="ERCC2">
+  <data key="d0">0.995</data>
+</edge>
+<edge source="ERCC1" target="ERCC5">
+  <data key="d0">0.995</data>
+</edge>
+<edge source="ERCC1" target="XPC">
+  <data key="d0">0.997</data>
+</edge>
+<edge source="ERCC1" target="ERCC4">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="ERCC2" target="POLR2C">
+  <data key="d0">0.952</data>
+</edge>
+<edge source="ERCC2" target="POLR2I">
+  <data key="d0">0.946</data>
+</edge>
+<edge source="ERCC2" target="RPA3">
+  <data key="d0">0.928</data>
+</edge>
+<edge source="ERCC2" target="LIG1">
+  <data key="d0">0.819</data>
+</edge>
+<edge source="ERCC2" target="TAF12">
+  <data key="d0">0.981</data>
+</edge>
+<edge source="ERCC2" target="ERCC8">
+  <data key="d0">0.911</data>
+</edge>
+<edge source="ERCC2" target="GTF2H1">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="ERCC2" target="TP53">
+  <data key="d0">0.956</data>
+</edge>
+<edge source="ERCC2" target="POLR2D">
+  <data key="d0">0.921</data>
+</edge>
+<edge source="ERCC2" target="XPC">
+  <data key="d0">0.996</data>
+</edge>
+<edge source="ERCC2" target="ERCC3">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="ERCC2" target="POLR2J">
+  <data key="d0">0.926</data>
+</edge>
+<edge source="ERCC2" target="TAF10">
+  <data key="d0">0.909</data>
+</edge>
+<edge source="ERCC2" target="POLR2G">
+  <data key="d0">0.944</data>
+</edge>
+<edge source="ERCC2" target="FEN1">
+  <data key="d0">0.911</data>
+</edge>
+<edge source="ERCC2" target="ERCC4">
+  <data key="d0">0.997</data>
+</edge>
+<edge source="ERCC2" target="POLR2K">
+  <data key="d0">0.944</data>
+</edge>
+<edge source="ERCC2" target="RAD52">
+  <data key="d0">0.958</data>
+</edge>
+<edge source="ERCC2" target="TAF13">
+  <data key="d0">0.979</data>
+</edge>
+<edge source="ERCC2" target="GTF2B">
+  <data key="d0">0.992</data>
+</edge>
+<edge source="ERCC2" target="TAF9">
+  <data key="d0">0.98</data>
+</edge>
+<edge source="ERCC2" target="POLD1">
+  <data key="d0">0.786</data>
+</edge>
+<edge source="ERCC2" target="POLR2H">
+  <data key="d0">0.803</data>
+</edge>
+<edge source="ERCC2" target="POLR2F">
+  <data key="d0">0.812</data>
+</edge>
+<edge source="ERCC2" target="RAD51">
+  <data key="d0">0.831</data>
+</edge>
+<edge source="ERCC2" target="POLR2A">
+  <data key="d0">0.87</data>
+</edge>
+<edge source="ERCC2" target="POLR2E">
+  <data key="d0">0.944</data>
+</edge>
+<edge source="ERCC2" target="TAF6">
+  <data key="d0">0.983</data>
+</edge>
+<edge source="ERCC2" target="GTF2A2">
+  <data key="d0">0.987</data>
+</edge>
+<edge source="ERCC2" target="GTF2F1">
+  <data key="d0">0.99</data>
+</edge>
+<edge source="ERCC2" target="GTF2H5">
+  <data key="d0">0.998</data>
+</edge>
+<edge source="ERCC2" target="GTF2H3">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="ERCC2" target="ERCC5">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="ERCC3" target="RBX1">
+  <data key="d0">0.768</data>
+</edge>
+<edge source="ERCC3" target="POLR2C">
+  <data key="d0">0.95</data>
+</edge>
+<edge source="ERCC3" target="POLR2I">
+  <data key="d0">0.955</data>
+</edge>
+<edge source="ERCC3" target="RPA3">
+  <data key="d0">0.934</data>
+</edge>
+<edge source="ERCC3" target="LIG1">
+  <data key="d0">0.773</data>
+</edge>
+<edge source="ERCC3" target="TAF12">
+  <data key="d0">0.981</data>
+</edge>
+<edge source="ERCC3" target="ERCC8">
+  <data key="d0">0.93</data>
+</edge>
+<edge source="ERCC3" target="GTF2H1">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="ERCC3" target="TP53">
+  <data key="d0">0.984</data>
+</edge>
+<edge source="ERCC3" target="POLR2D">
+  <data key="d0">0.936</data>
+</edge>
+<edge source="ERCC3" target="XPC">
+  <data key="d0">0.996</data>
+</edge>
+<edge source="ERCC3" target="POLD1">
+  <data key="d0">0.733</data>
+</edge>
+<edge source="ERCC3" target="POLR2H">
+  <data key="d0">0.778</data>
+</edge>
+<edge source="ERCC3" target="POLR2F">
+  <data key="d0">0.875</data>
+</edge>
+<edge source="ERCC3" target="FEN1">
+  <data key="d0">0.899</data>
+</edge>
+<edge source="ERCC3" target="TAF10">
+  <data key="d0">0.906</data>
+</edge>
+<edge source="ERCC3" target="POLR2J">
+  <data key="d0">0.934</data>
+</edge>
+<edge source="ERCC3" target="POLR2K">
+  <data key="d0">0.943</data>
+</edge>
+<edge source="ERCC3" target="POLR2G">
+  <data key="d0">0.955</data>
+</edge>
+<edge source="ERCC3" target="TAF13">
+  <data key="d0">0.979</data>
+</edge>
+<edge source="ERCC3" target="TAF9">
+  <data key="d0">0.98</data>
+</edge>
+<edge source="ERCC3" target="TAF6">
+  <data key="d0">0.983</data>
+</edge>
+<edge source="ERCC3" target="GTF2A2">
+  <data key="d0">0.989</data>
+</edge>
+<edge source="ERCC3" target="POLR2A">
+  <data key="d0">0.989</data>
+</edge>
+<edge source="ERCC3" target="GTF2F1">
+  <data key="d0">0.992</data>
+</edge>
+<edge source="ERCC3" target="POLR2E">
+  <data key="d0">0.992</data>
+</edge>
+<edge source="ERCC3" target="ERCC4">
+  <data key="d0">0.995</data>
+</edge>
+<edge source="ERCC3" target="GTF2B">
+  <data key="d0">0.998</data>
+</edge>
+<edge source="ERCC3" target="GTF2H3">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="ERCC3" target="GTF2H5">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="ERCC3" target="ERCC5">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="ERCC4" target="RPA3">
+  <data key="d0">0.933</data>
+</edge>
+<edge source="ERCC4" target="ERCC8">
+  <data key="d0">0.973</data>
+</edge>
+<edge source="ERCC4" target="GTF2H1">
+  <data key="d0">0.974</data>
+</edge>
+<edge source="ERCC4" target="XPC">
+  <data key="d0">0.996</data>
+</edge>
+<edge source="ERCC4" target="FEN1">
+  <data key="d0">0.856</data>
+</edge>
+<edge source="ERCC4" target="RPA2">
+  <data key="d0">0.754</data>
+</edge>
+<edge source="ERCC4" target="REV3L">
+  <data key="d0">0.926</data>
+</edge>
+<edge source="ERCC4" target="GTF2H3">
+  <data key="d0">0.933</data>
+</edge>
+<edge source="ERCC4" target="GTF2H5">
+  <data key="d0">0.947</data>
+</edge>
+<edge source="ERCC4" target="POLD1">
+  <data key="d0">0.958</data>
+</edge>
+<edge source="ERCC4" target="RAD51">
+  <data key="d0">0.975</data>
+</edge>
+<edge source="ERCC4" target="RAD52">
+  <data key="d0">0.981</data>
+</edge>
+<edge source="ERCC4" target="ERCC5">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="ERCC5" target="RPA3">
+  <data key="d0">0.987</data>
+</edge>
+<edge source="ERCC5" target="POLD3">
+  <data key="d0">0.792</data>
+</edge>
+<edge source="ERCC5" target="ERCC8">
+  <data key="d0">0.988</data>
+</edge>
+<edge source="ERCC5" target="POLA2">
+  <data key="d0">0.774</data>
+</edge>
+<edge source="ERCC5" target="GTF2H1">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="ERCC5" target="XPC">
+  <data key="d0">0.992</data>
+</edge>
+<edge source="ERCC5" target="PRIM1">
+  <data key="d0">0.779</data>
+</edge>
+<edge source="ERCC5" target="RPA2">
+  <data key="d0">0.946</data>
+</edge>
+<edge source="ERCC5" target="POLA1">
+  <data key="d0">0.783</data>
+</edge>
+<edge source="ERCC5" target="PCNA">
+  <data key="d0">0.915</data>
+</edge>
+<edge source="ERCC5" target="GTF2H3">
+  <data key="d0">0.959</data>
+</edge>
+<edge source="ERCC5" target="POLR2A">
+  <data key="d0">0.733</data>
+</edge>
+<edge source="ERCC5" target="POLD1">
+  <data key="d0">0.948</data>
+</edge>
+<edge source="ERCC5" target="GTF2H5">
+  <data key="d0">0.947</data>
+</edge>
+<edge source="ERCC5" target="RAD51">
+  <data key="d0">0.764</data>
+</edge>
+<edge source="ERCC8" target="RBX1">
+  <data key="d0">0.994</data>
+</edge>
+<edge source="ERCC8" target="POLR2I">
+  <data key="d0">0.916</data>
+</edge>
+<edge source="ERCC8" target="GTF2H3">
+  <data key="d0">0.71</data>
+</edge>
+<edge source="ERCC8" target="GTF2H1">
+  <data key="d0">0.72</data>
+</edge>
+<edge source="ERCC8" target="GTF2H5">
+  <data key="d0">0.789</data>
+</edge>
+<edge source="ERCC8" target="POLR2J">
+  <data key="d0">0.895</data>
+</edge>
+<edge source="ERCC8" target="POLR2K">
+  <data key="d0">0.903</data>
+</edge>
+<edge source="ERCC8" target="POLR2D">
+  <data key="d0">0.909</data>
+</edge>
+<edge source="ERCC8" target="POLR2G">
+  <data key="d0">0.91</data>
+</edge>
+<edge source="ERCC8" target="POLR2A">
+  <data key="d0">0.931</data>
+</edge>
+<edge source="ERCC8" target="POLD1">
+  <data key="d0">0.937</data>
+</edge>
+<edge source="ERCC8" target="XPC">
+  <data key="d0">0.951</data>
+</edge>
+<edge source="FEN1" target="RFC2">
+  <data key="d0">0.917</data>
+</edge>
+<edge source="FEN1" target="RPA3">
+  <data key="d0">0.773</data>
+</edge>
+<edge source="FEN1" target="LIG1">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="FEN1" target="POLD3">
+  <data key="d0">0.955</data>
+</edge>
+<edge source="FEN1" target="POLB">
+  <data key="d0">0.985</data>
+</edge>
+<edge source="FEN1" target="POLA2">
+  <data key="d0">0.795</data>
+</edge>
+<edge source="FEN1" target="GTF2H1">
+  <data key="d0">0.774</data>
+</edge>
+<edge source="FEN1" target="XPC">
+  <data key="d0">0.954</data>
+</edge>
+<edge source="FEN1" target="ZWINT">
+  <data key="d0">0.716</data>
+</edge>
+<edge source="FEN1" target="POLL">
+  <data key="d0">0.73</data>
+</edge>
+<edge source="FEN1" target="RPA2">
+  <data key="d0">0.794</data>
+</edge>
+<edge source="FEN1" target="TYMS">
+  <data key="d0">0.844</data>
+</edge>
+<edge source="FEN1" target="POLA1">
+  <data key="d0">0.856</data>
+</edge>
+<edge source="FEN1" target="RFC5">
+  <data key="d0">0.857</data>
+</edge>
+<edge source="FEN1" target="PRIM1">
+  <data key="d0">0.86</data>
+</edge>
+<edge source="FEN1" target="POLD4">
+  <data key="d0">0.922</data>
+</edge>
+<edge source="FEN1" target="RFC4">
+  <data key="d0">0.938</data>
+</edge>
+<edge source="FEN1" target="RFC3">
+  <data key="d0">0.939</data>
+</edge>
+<edge source="FEN1" target="RAD52">
+  <data key="d0">0.976</data>
+</edge>
+<edge source="FEN1" target="RAD51">
+  <data key="d0">0.987</data>
+</edge>
+<edge source="FEN1" target="POLD1">
+  <data key="d0">0.99</data>
+</edge>
+<edge source="FEN1" target="PCNA">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="GMPR2" target="NT5C">
+  <data key="d0">0.93</data>
+</edge>
+<edge source="GMPR2" target="HPRT1">
+  <data key="d0">0.924</data>
+</edge>
+<edge source="GMPR2" target="IMPDH2">
+  <data key="d0">0.93</data>
+</edge>
+<edge source="GMPR2" target="GUK1">
+  <data key="d0">0.93</data>
+</edge>
+<edge source="GMPR2" target="ITPA">
+  <data key="d0">0.925</data>
+</edge>
+<edge source="GSDME" target="TP53">
+  <data key="d0">0.878</data>
+</edge>
+<edge source="GTF2A2" target="POLR2C">
+  <data key="d0">0.95</data>
+</edge>
+<edge source="GTF2A2" target="POLR2I">
+  <data key="d0">0.947</data>
+</edge>
+<edge source="GTF2A2" target="TAF12">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="GTF2A2" target="GTF2H1">
+  <data key="d0">0.977</data>
+</edge>
+<edge source="GTF2A2" target="POLR2D">
+  <data key="d0">0.915</data>
+</edge>
+<edge source="GTF2A2" target="POLR2J">
+  <data key="d0">0.946</data>
+</edge>
+<edge source="GTF2A2" target="SNAPC4">
+  <data key="d0">0.962</data>
+</edge>
+<edge source="GTF2A2" target="TAF10">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="GTF2A2" target="POLR2G">
+  <data key="d0">0.948</data>
+</edge>
+<edge source="GTF2A2" target="SNAPC5">
+  <data key="d0">0.903</data>
+</edge>
+<edge source="GTF2A2" target="POLR2K">
+  <data key="d0">0.957</data>
+</edge>
+<edge source="GTF2A2" target="TAF13">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="GTF2A2" target="GTF2B">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="GTF2A2" target="TAF9">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="GTF2A2" target="GTF2F1">
+  <data key="d0">0.996</data>
+</edge>
+<edge source="GTF2A2" target="POLR2F">
+  <data key="d0">0.782</data>
+</edge>
+<edge source="GTF2A2" target="POLR2H">
+  <data key="d0">0.843</data>
+</edge>
+<edge source="GTF2A2" target="POLR2A">
+  <data key="d0">0.933</data>
+</edge>
+<edge source="GTF2A2" target="POLR2E">
+  <data key="d0">0.945</data>
+</edge>
+<edge source="GTF2A2" target="GTF2H5">
+  <data key="d0">0.984</data>
+</edge>
+<edge source="GTF2A2" target="GTF2H3">
+  <data key="d0">0.991</data>
+</edge>
+<edge source="GTF2A2" target="TAF6">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="GTF2B" target="POLR2C">
+  <data key="d0">0.99</data>
+</edge>
+<edge source="GTF2B" target="POLR2I">
+  <data key="d0">0.984</data>
+</edge>
+<edge source="GTF2B" target="SUPT4H1">
+  <data key="d0">0.781</data>
+</edge>
+<edge source="GTF2B" target="TAF12">
+  <data key="d0">0.996</data>
+</edge>
+<edge source="GTF2B" target="GTF2H1">
+  <data key="d0">0.983</data>
+</edge>
+<edge source="GTF2B" target="POLR2D">
+  <data key="d0">0.998</data>
+</edge>
+<edge source="GTF2B" target="POLR2J">
+  <data key="d0">0.983</data>
+</edge>
+<edge source="GTF2B" target="SNAPC4">
+  <data key="d0">0.916</data>
+</edge>
+<edge source="GTF2B" target="TAF10">
+  <data key="d0">0.991</data>
+</edge>
+<edge source="GTF2B" target="POLR2G">
+  <data key="d0">0.995</data>
+</edge>
+<edge source="GTF2B" target="SNAPC5">
+  <data key="d0">0.96</data>
+</edge>
+<edge source="GTF2B" target="POLR2K">
+  <data key="d0">0.991</data>
+</edge>
+<edge source="GTF2B" target="TAF13">
+  <data key="d0">0.991</data>
+</edge>
+<edge source="GTF2B" target="SUPT5H">
+  <data key="d0">0.783</data>
+</edge>
+<edge source="GTF2B" target="POLR2F">
+  <data key="d0">0.978</data>
+</edge>
+<edge source="GTF2B" target="GTF2H5">
+  <data key="d0">0.985</data>
+</edge>
+<edge source="GTF2B" target="TAF6">
+  <data key="d0">0.995</data>
+</edge>
+<edge source="GTF2B" target="GTF2H3">
+  <data key="d0">0.995</data>
+</edge>
+<edge source="GTF2B" target="POLR2H">
+  <data key="d0">0.996</data>
+</edge>
+<edge source="GTF2B" target="TAF9">
+  <data key="d0">0.997</data>
+</edge>
+<edge source="GTF2B" target="POLR2E">
+  <data key="d0">0.997</data>
+</edge>
+<edge source="GTF2B" target="GTF2F1">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="GTF2B" target="POLR2A">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="GTF2F1" target="POLR2C">
+  <data key="d0">0.99</data>
+</edge>
+<edge source="GTF2F1" target="POLR2I">
+  <data key="d0">0.996</data>
+</edge>
+<edge source="GTF2F1" target="SUPT4H1">
+  <data key="d0">0.78</data>
+</edge>
+<edge source="GTF2F1" target="TAF12">
+  <data key="d0">0.994</data>
+</edge>
+<edge source="GTF2F1" target="GTF2H1">
+  <data key="d0">0.986</data>
+</edge>
+<edge source="GTF2F1" target="POLR2D">
+  <data key="d0">0.992</data>
+</edge>
+<edge source="GTF2F1" target="POLR2J">
+  <data key="d0">0.954</data>
+</edge>
+<edge source="GTF2F1" target="SNAPC4">
+  <data key="d0">0.901</data>
+</edge>
+<edge source="GTF2F1" target="TAF10">
+  <data key="d0">0.919</data>
+</edge>
+<edge source="GTF2F1" target="POLR2G">
+  <data key="d0">0.997</data>
+</edge>
+<edge source="GTF2F1" target="SNAPC5">
+  <data key="d0">0.899</data>
+</edge>
+<edge source="GTF2F1" target="POLR2K">
+  <data key="d0">0.955</data>
+</edge>
+<edge source="GTF2F1" target="TAF13">
+  <data key="d0">0.984</data>
+</edge>
+<edge source="GTF2F1" target="NELFE">
+  <data key="d0">0.736</data>
+</edge>
+<edge source="GTF2F1" target="TAF9">
+  <data key="d0">0.99</data>
+</edge>
+<edge source="GTF2F1" target="POLR2H">
+  <data key="d0">0.803</data>
+</edge>
+<edge source="GTF2F1" target="SUPT5H">
+  <data key="d0">0.86</data>
+</edge>
+<edge source="GTF2F1" target="GTF2H5">
+  <data key="d0">0.982</data>
+</edge>
+<edge source="GTF2F1" target="POLR2F">
+  <data key="d0">0.983</data>
+</edge>
+<edge source="GTF2F1" target="TAF6">
+  <data key="d0">0.993</data>
+</edge>
+<edge source="GTF2F1" target="GTF2H3">
+  <data key="d0">0.993</data>
+</edge>
+<edge source="GTF2F1" target="POLR2E">
+  <data key="d0">0.993</data>
+</edge>
+<edge source="GTF2F1" target="POLR2A">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="GTF2H1" target="POLR2C">
+  <data key="d0">0.953</data>
+</edge>
+<edge source="GTF2H1" target="POLR2I">
+  <data key="d0">0.944</data>
+</edge>
+<edge source="GTF2H1" target="RPA3">
+  <data key="d0">0.92</data>
+</edge>
+<edge source="GTF2H1" target="TAF12">
+  <data key="d0">0.915</data>
+</edge>
+<edge source="GTF2H1" target="POLR2H">
+  <data key="d0">0.74</data>
+</edge>
+<edge source="GTF2H1" target="SUPT5H">
+  <data key="d0">0.767</data>
+</edge>
+<edge source="GTF2H1" target="RPA2">
+  <data key="d0">0.768</data>
+</edge>
+<edge source="GTF2H1" target="POLR2F">
+  <data key="d0">0.769</data>
+</edge>
+<edge source="GTF2H1" target="TAF13">
+  <data key="d0">0.898</data>
+</edge>
+<edge source="GTF2H1" target="TAF6">
+  <data key="d0">0.914</data>
+</edge>
+<edge source="GTF2H1" target="POLR2J">
+  <data key="d0">0.924</data>
+</edge>
+<edge source="GTF2H1" target="POLR2D">
+  <data key="d0">0.935</data>
+</edge>
+<edge source="GTF2H1" target="TAF9">
+  <data key="d0">0.935</data>
+</edge>
+<edge source="GTF2H1" target="POLR2K">
+  <data key="d0">0.941</data>
+</edge>
+<edge source="GTF2H1" target="POLR2E">
+  <data key="d0">0.945</data>
+</edge>
+<edge source="GTF2H1" target="POLR2G">
+  <data key="d0">0.952</data>
+</edge>
+<edge source="GTF2H1" target="POLR2A">
+  <data key="d0">0.997</data>
+</edge>
+<edge source="GTF2H1" target="TP53">
+  <data key="d0">0.998</data>
+</edge>
+<edge source="GTF2H1" target="XPC">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="GTF2H1" target="GTF2H3">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="GTF2H1" target="GTF2H5">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="GTF2H3" target="POLR2C">
+  <data key="d0">0.949</data>
+</edge>
+<edge source="GTF2H3" target="POLR2I">
+  <data key="d0">0.943</data>
+</edge>
+<edge source="GTF2H3" target="RPA3">
+  <data key="d0">0.922</data>
+</edge>
+<edge source="GTF2H3" target="TAF12">
+  <data key="d0">0.981</data>
+</edge>
+<edge source="GTF2H3" target="POLR2D">
+  <data key="d0">0.935</data>
+</edge>
+<edge source="GTF2H3" target="XPC">
+  <data key="d0">0.982</data>
+</edge>
+<edge source="GTF2H3" target="POLR2J">
+  <data key="d0">0.917</data>
+</edge>
+<edge source="GTF2H3" target="TAF10">
+  <data key="d0">0.918</data>
+</edge>
+<edge source="GTF2H3" target="POLR2G">
+  <data key="d0">0.954</data>
+</edge>
+<edge source="GTF2H3" target="POLR2K">
+  <data key="d0">0.949</data>
+</edge>
+<edge source="GTF2H3" target="TAF13">
+  <data key="d0">0.979</data>
+</edge>
+<edge source="GTF2H3" target="TAF9">
+  <data key="d0">0.981</data>
+</edge>
+<edge source="GTF2H3" target="POLR2F">
+  <data key="d0">0.815</data>
+</edge>
+<edge source="GTF2H3" target="TAF6">
+  <data key="d0">0.983</data>
+</edge>
+<edge source="GTF2H3" target="POLR2H">
+  <data key="d0">0.833</data>
+</edge>
+<edge source="GTF2H3" target="POLR2A">
+  <data key="d0">0.882</data>
+</edge>
+<edge source="GTF2H3" target="POLR2E">
+  <data key="d0">0.947</data>
+</edge>
+<edge source="GTF2H3" target="GTF2H5">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="GTF2H5" target="RBX1">
+  <data key="d0">0.806</data>
+</edge>
+<edge source="GTF2H5" target="POLR2C">
+  <data key="d0">0.908</data>
+</edge>
+<edge source="GTF2H5" target="POLR2I">
+  <data key="d0">0.941</data>
+</edge>
+<edge source="GTF2H5" target="RPA3">
+  <data key="d0">0.933</data>
+</edge>
+<edge source="GTF2H5" target="TAF12">
+  <data key="d0">0.983</data>
+</edge>
+<edge source="GTF2H5" target="POLR2D">
+  <data key="d0">0.929</data>
+</edge>
+<edge source="GTF2H5" target="XPC">
+  <data key="d0">0.965</data>
+</edge>
+<edge source="GTF2H5" target="POLR2J">
+  <data key="d0">0.926</data>
+</edge>
+<edge source="GTF2H5" target="TAF10">
+  <data key="d0">0.933</data>
+</edge>
+<edge source="GTF2H5" target="POLR2G">
+  <data key="d0">0.924</data>
+</edge>
+<edge source="GTF2H5" target="POLR2K">
+  <data key="d0">0.944</data>
+</edge>
+<edge source="GTF2H5" target="TAF13">
+  <data key="d0">0.985</data>
+</edge>
+<edge source="GTF2H5" target="TAF9">
+  <data key="d0">0.983</data>
+</edge>
+<edge source="GTF2H5" target="TAF6">
+  <data key="d0">0.982</data>
+</edge>
+<edge source="GTF2H5" target="POLR2A">
+  <data key="d0">0.771</data>
+</edge>
+<edge source="GTF2H5" target="POLR2E">
+  <data key="d0">0.924</data>
+</edge>
+<edge source="GTF3C5" target="TAF10">
+  <data key="d0">0.71</data>
+</edge>
+<edge source="GTF3C5" target="POLR3C">
+  <data key="d0">0.855</data>
+</edge>
+<edge source="GUK1" target="NME3">
+  <data key="d0">0.948</data>
+</edge>
+<edge source="GUK1" target="NME4">
+  <data key="d0">0.945</data>
+</edge>
+<edge source="GUK1" target="NT5C">
+  <data key="d0">0.917</data>
+</edge>
+<edge source="GUK1" target="RRM2B">
+  <data key="d0">0.951</data>
+</edge>
+<edge source="GUK1" target="HPRT1">
+  <data key="d0">0.949</data>
+</edge>
+<edge source="GUK1" target="PDE6G">
+  <data key="d0">0.904</data>
+</edge>
+<edge source="GUK1" target="NME1">
+  <data key="d0">0.944</data>
+</edge>
+<edge source="HPRT1" target="NT5C">
+  <data key="d0">0.909</data>
+</edge>
+<edge source="HPRT1" target="PDE6G">
+  <data key="d0">0.9</data>
+</edge>
+<edge source="HPRT1" target="ITPA">
+  <data key="d0">0.948</data>
+</edge>
+<edge source="HPRT1" target="IMPDH2">
+  <data key="d0">0.967</data>
+</edge>
+<edge source="HPRT1" target="PNP">
+  <data key="d0">0.985</data>
+</edge>
+<edge source="IMPDH2" target="NT5C">
+  <data key="d0">0.949</data>
+</edge>
+<edge source="IMPDH2" target="PNP">
+  <data key="d0">0.704</data>
+</edge>
+<edge source="IMPDH2" target="ITPA">
+  <data key="d0">0.966</data>
+</edge>
+<edge source="ITPA" target="NME3">
+  <data key="d0">0.948</data>
+</edge>
+<edge source="ITPA" target="NME4">
+  <data key="d0">0.945</data>
+</edge>
+<edge source="ITPA" target="NT5C">
+  <data key="d0">0.934</data>
+</edge>
+<edge source="ITPA" target="TYMS">
+  <data key="d0">0.891</data>
+</edge>
+<edge source="ITPA" target="NME1">
+  <data key="d0">0.953</data>
+</edge>
+<edge source="LIG1" target="RFC2">
+  <data key="d0">0.827</data>
+</edge>
+<edge source="LIG1" target="RPA3">
+  <data key="d0">0.729</data>
+</edge>
+<edge source="LIG1" target="POLE4">
+  <data key="d0">0.709</data>
+</edge>
+<edge source="LIG1" target="POLL">
+  <data key="d0">0.727</data>
+</edge>
+<edge source="LIG1" target="POLH">
+  <data key="d0">0.747</data>
+</edge>
+<edge source="LIG1" target="RPA2">
+  <data key="d0">0.751</data>
+</edge>
+<edge source="LIG1" target="RAD51">
+  <data key="d0">0.797</data>
+</edge>
+<edge source="LIG1" target="PRIM1">
+  <data key="d0">0.801</data>
+</edge>
+<edge source="LIG1" target="RFC5">
+  <data key="d0">0.815</data>
+</edge>
+<edge source="LIG1" target="RAD52">
+  <data key="d0">0.84</data>
+</edge>
+<edge source="LIG1" target="RFC3">
+  <data key="d0">0.846</data>
+</edge>
+<edge source="LIG1" target="POLD4">
+  <data key="d0">0.865</data>
+</edge>
+<edge source="LIG1" target="POLD3">
+  <data key="d0">0.912</data>
+</edge>
+<edge source="LIG1" target="POLA1">
+  <data key="d0">0.916</data>
+</edge>
+<edge source="LIG1" target="RFC4">
+  <data key="d0">0.923</data>
+</edge>
+<edge source="LIG1" target="POLB">
+  <data key="d0">0.975</data>
+</edge>
+<edge source="LIG1" target="POLD1">
+  <data key="d0">0.977</data>
+</edge>
+<edge source="LIG1" target="PCNA">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="NCBP2" target="SUPT4H1">
+  <data key="d0">0.792</data>
+</edge>
+<edge source="NCBP2" target="SRSF6">
+  <data key="d0">0.987</data>
+</edge>
+<edge source="NCBP2" target="UPF3B">
+  <data key="d0">0.782</data>
+</edge>
+<edge source="NCBP2" target="SUPT5H">
+  <data key="d0">0.725</data>
+</edge>
+<edge source="NCBP2" target="RAE1">
+  <data key="d0">0.736</data>
+</edge>
+<edge source="NCBP2" target="NELFCD">
+  <data key="d0">0.769</data>
+</edge>
+<edge source="NCBP2" target="RNMT">
+  <data key="d0">0.774</data>
+</edge>
+<edge source="NCBP2" target="POLR2A">
+  <data key="d0">0.785</data>
+</edge>
+<edge source="NCBP2" target="NELFB">
+  <data key="d0">0.976</data>
+</edge>
+<edge source="NCBP2" target="SF3A3">
+  <data key="d0">0.976</data>
+</edge>
+<edge source="NCBP2" target="NELFE">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="NELFB" target="POLR2C">
+  <data key="d0">0.729</data>
+</edge>
+<edge source="NELFB" target="POLR2I">
+  <data key="d0">0.9</data>
+</edge>
+<edge source="NELFB" target="SUPT4H1">
+  <data key="d0">0.991</data>
+</edge>
+<edge source="NELFB" target="POLR2D">
+  <data key="d0">0.899</data>
+</edge>
+<edge source="NELFB" target="POLR2J">
+  <data key="d0">0.912</data>
+</edge>
+<edge source="NELFB" target="POLR2G">
+  <data key="d0">0.91</data>
+</edge>
+<edge source="NELFB" target="POLR2H">
+  <data key="d0">0.731</data>
+</edge>
+<edge source="NELFB" target="POLR2A">
+  <data key="d0">0.803</data>
+</edge>
+<edge source="NELFB" target="POLR2K">
+  <data key="d0">0.895</data>
+</edge>
+<edge source="NELFB" target="SUPT5H">
+  <data key="d0">0.991</data>
+</edge>
+<edge source="NELFB" target="NELFE">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="NELFB" target="NELFCD">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="NELFCD" target="POLR2I">
+  <data key="d0">0.899</data>
+</edge>
+<edge source="NELFCD" target="SUPT4H1">
+  <data key="d0">0.991</data>
+</edge>
+<edge source="NELFCD" target="POLR2D">
+  <data key="d0">0.901</data>
+</edge>
+<edge source="NELFCD" target="POLR2J">
+  <data key="d0">0.899</data>
+</edge>
+<edge source="NELFCD" target="POLR2G">
+  <data key="d0">0.904</data>
+</edge>
+<edge source="NELFCD" target="POLR2K">
+  <data key="d0">0.897</data>
+</edge>
+<edge source="NELFCD" target="NELFE">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="NELFCD" target="SUPT5H">
+  <data key="d0">0.987</data>
+</edge>
+<edge source="NELFE" target="POLR2C">
+  <data key="d0">0.896</data>
+</edge>
+<edge source="NELFE" target="POLR2I">
+  <data key="d0">0.911</data>
+</edge>
+<edge source="NELFE" target="SUPT4H1">
+  <data key="d0">0.995</data>
+</edge>
+<edge source="NELFE" target="POLR2D">
+  <data key="d0">0.906</data>
+</edge>
+<edge source="NELFE" target="SSRP1">
+  <data key="d0">0.831</data>
+</edge>
+<edge source="NELFE" target="POLR2J">
+  <data key="d0">0.908</data>
+</edge>
+<edge source="NELFE" target="POLR2G">
+  <data key="d0">0.934</data>
+</edge>
+<edge source="NELFE" target="POLR2K">
+  <data key="d0">0.92</data>
+</edge>
+<edge source="NELFE" target="POLR2F">
+  <data key="d0">0.74</data>
+</edge>
+<edge source="NELFE" target="POLR2E">
+  <data key="d0">0.89</data>
+</edge>
+<edge source="NELFE" target="POLR2A">
+  <data key="d0">0.987</data>
+</edge>
+<edge source="NELFE" target="SUPT5H">
+  <data key="d0">0.995</data>
+</edge>
+<edge source="NME1" target="NME3">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="NME1" target="NME4">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="NME1" target="RRM2B">
+  <data key="d0">0.792</data>
+</edge>
+<edge source="NME1" target="POLR1C">
+  <data key="d0">0.793</data>
+</edge>
+<edge source="NME3" target="RRM2B">
+  <data key="d0">0.806</data>
+</edge>
+<edge source="NME3" target="NME4">
+  <data key="d0">0.98</data>
+</edge>
+<edge source="NME4" target="RRM2B">
+  <data key="d0">0.815</data>
+</edge>
+<edge source="NT5C" target="UMPS">
+  <data key="d0">0.929</data>
+</edge>
+<edge source="NT5C" target="TYMS">
+  <data key="d0">0.924</data>
+</edge>
+<edge source="NT5C" target="PNP">
+  <data key="d0">0.96</data>
+</edge>
+<edge source="NT5C" target="NT5C3A">
+  <data key="d0">0.994</data>
+</edge>
+<edge source="NUDT21" target="SF3A3">
+  <data key="d0">0.721</data>
+</edge>
+<edge source="NUDT21" target="POLR2A">
+  <data key="d0">0.845</data>
+</edge>
+<edge source="PCNA" target="RFC2">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="PCNA" target="RBX1">
+  <data key="d0">0.753</data>
+</edge>
+<edge source="PCNA" target="RPA3">
+  <data key="d0">0.961</data>
+</edge>
+<edge source="PCNA" target="RRM2B">
+  <data key="d0">0.78</data>
+</edge>
+<edge source="PCNA" target="POLD3">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="PCNA" target="POLB">
+  <data key="d0">0.957</data>
+</edge>
+<edge source="PCNA" target="POLA2">
+  <data key="d0">0.986</data>
+</edge>
+<edge source="PCNA" target="TP53">
+  <data key="d0">0.998</data>
+</edge>
+<edge source="PCNA" target="POLD4">
+  <data key="d0">0.991</data>
+</edge>
+<edge source="PCNA" target="TYMS">
+  <data key="d0">0.961</data>
+</edge>
+<edge source="PCNA" target="PRIM1">
+  <data key="d0">0.97</data>
+</edge>
+<edge source="PCNA" target="RAD52">
+  <data key="d0">0.978</data>
+</edge>
+<edge source="PCNA" target="REV3L">
+  <data key="d0">0.981</data>
+</edge>
+<edge source="PCNA" target="POLL">
+  <data key="d0">0.986</data>
+</edge>
+<edge source="PCNA" target="POLH">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="PCNA" target="RPA2">
+  <data key="d0">0.978</data>
+</edge>
+<edge source="PCNA" target="POLA1">
+  <data key="d0">0.997</data>
+</edge>
+<edge source="PCNA" target="POLE4">
+  <data key="d0">0.89</data>
+</edge>
+<edge source="PCNA" target="RAD51">
+  <data key="d0">0.997</data>
+</edge>
+<edge source="PCNA" target="POLR2A">
+  <data key="d0">0.998</data>
+</edge>
+<edge source="PCNA" target="RFC3">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="PCNA" target="RFC4">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="PCNA" target="RFC5">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="PCNA" target="POLD1">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLA1" target="RFC2">
+  <data key="d0">0.84</data>
+</edge>
+<edge source="POLA1" target="RPA3">
+  <data key="d0">0.958</data>
+</edge>
+<edge source="POLA1" target="POLD3">
+  <data key="d0">0.998</data>
+</edge>
+<edge source="POLA1" target="POLA2">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLA1" target="SSRP1">
+  <data key="d0">0.864</data>
+</edge>
+<edge source="POLA1" target="PRIM1">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLA1" target="REV3L">
+  <data key="d0">0.975</data>
+</edge>
+<edge source="POLA1" target="RPA2">
+  <data key="d0">0.981</data>
+</edge>
+<edge source="POLA1" target="SUPT5H">
+  <data key="d0">0.714</data>
+</edge>
+<edge source="POLA1" target="RFC3">
+  <data key="d0">0.834</data>
+</edge>
+<edge source="POLA1" target="RFC4">
+  <data key="d0">0.863</data>
+</edge>
+<edge source="POLA1" target="RAD51">
+  <data key="d0">0.871</data>
+</edge>
+<edge source="POLA1" target="RFC5">
+  <data key="d0">0.893</data>
+</edge>
+<edge source="POLA1" target="POLE4">
+  <data key="d0">0.977</data>
+</edge>
+<edge source="POLA1" target="POLD1">
+  <data key="d0">0.997</data>
+</edge>
+<edge source="POLA2" target="RFC2">
+  <data key="d0">0.967</data>
+</edge>
+<edge source="POLA2" target="RPA3">
+  <data key="d0">0.814</data>
+</edge>
+<edge source="POLA2" target="POLD3">
+  <data key="d0">0.974</data>
+</edge>
+<edge source="POLA2" target="POLE4">
+  <data key="d0">0.854</data>
+</edge>
+<edge source="POLA2" target="RPA2">
+  <data key="d0">0.879</data>
+</edge>
+<edge source="POLA2" target="RFC4">
+  <data key="d0">0.901</data>
+</edge>
+<edge source="POLA2" target="REV3L">
+  <data key="d0">0.924</data>
+</edge>
+<edge source="POLA2" target="RFC3">
+  <data key="d0">0.975</data>
+</edge>
+<edge source="POLA2" target="RFC5">
+  <data key="d0">0.984</data>
+</edge>
+<edge source="POLA2" target="POLD1">
+  <data key="d0">0.988</data>
+</edge>
+<edge source="POLA2" target="PRIM1">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLB" target="POLD1">
+  <data key="d0">0.848</data>
+</edge>
+<edge source="POLB" target="SSRP1">
+  <data key="d0">0.901</data>
+</edge>
+<edge source="POLB" target="XPC">
+  <data key="d0">0.988</data>
+</edge>
+<edge source="POLD1" target="RFC2">
+  <data key="d0">0.789</data>
+</edge>
+<edge source="POLD1" target="RPA3">
+  <data key="d0">0.994</data>
+</edge>
+<edge source="POLD1" target="POLD3">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLD1" target="TP53">
+  <data key="d0">0.886</data>
+</edge>
+<edge source="POLD1" target="XPC">
+  <data key="d0">0.914</data>
+</edge>
+<edge source="POLD1" target="POLD4">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLD1" target="PRIM1">
+  <data key="d0">0.961</data>
+</edge>
+<edge source="POLD1" target="RAD52">
+  <data key="d0">0.928</data>
+</edge>
+<edge source="POLD1" target="REV3L">
+  <data key="d0">0.991</data>
+</edge>
+<edge source="POLD1" target="POLH">
+  <data key="d0">0.77</data>
+</edge>
+<edge source="POLD1" target="RPA2">
+  <data key="d0">0.99</data>
+</edge>
+<edge source="POLD1" target="RFC3">
+  <data key="d0">0.852</data>
+</edge>
+<edge source="POLD1" target="RFC4">
+  <data key="d0">0.874</data>
+</edge>
+<edge source="POLD1" target="RFC5">
+  <data key="d0">0.818</data>
+</edge>
+<edge source="POLD1" target="POLE4">
+  <data key="d0">0.955</data>
+</edge>
+<edge source="POLD1" target="RAD51">
+  <data key="d0">0.982</data>
+</edge>
+<edge source="POLD3" target="RFC2">
+  <data key="d0">0.782</data>
+</edge>
+<edge source="POLD3" target="RPA3">
+  <data key="d0">0.859</data>
+</edge>
+<edge source="POLD3" target="RFC3">
+  <data key="d0">0.766</data>
+</edge>
+<edge source="POLD3" target="RFC5">
+  <data key="d0">0.781</data>
+</edge>
+<edge source="POLD3" target="RFC4">
+  <data key="d0">0.785</data>
+</edge>
+<edge source="POLD3" target="RPA2">
+  <data key="d0">0.79</data>
+</edge>
+<edge source="POLD3" target="RAD51">
+  <data key="d0">0.799</data>
+</edge>
+<edge source="POLD3" target="PRIM1">
+  <data key="d0">0.935</data>
+</edge>
+<edge source="POLD3" target="POLE4">
+  <data key="d0">0.949</data>
+</edge>
+<edge source="POLD3" target="REV3L">
+  <data key="d0">0.994</data>
+</edge>
+<edge source="POLD3" target="POLD4">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLD4" target="POLE4">
+  <data key="d0">0.927</data>
+</edge>
+<edge source="POLE4" target="TAF12">
+  <data key="d0">0.729</data>
+</edge>
+<edge source="POLE4" target="TAF10">
+  <data key="d0">0.741</data>
+</edge>
+<edge source="POLE4" target="PRIM1">
+  <data key="d0">0.816</data>
+</edge>
+<edge source="POLE4" target="REV3L">
+  <data key="d0">0.854</data>
+</edge>
+<edge source="POLE4" target="RFC3">
+  <data key="d0">0.704</data>
+</edge>
+<edge source="POLE4" target="TAF9">
+  <data key="d0">0.757</data>
+</edge>
+<edge source="POLE4" target="TAF6">
+  <data key="d0">0.729</data>
+</edge>
+<edge source="POLH" target="REV3L">
+  <data key="d0">0.995</data>
+</edge>
+<edge source="POLH" target="POLL">
+  <data key="d0">0.729</data>
+</edge>
+<edge source="POLH" target="RAD51">
+  <data key="d0">0.865</data>
+</edge>
+<edge source="POLL" target="REV3L">
+  <data key="d0">0.806</data>
+</edge>
+<edge source="POLR1C" target="POLR2C">
+  <data key="d0">0.746</data>
+</edge>
+<edge source="POLR1C" target="SEC61A1">
+  <data key="d0">0.742</data>
+</edge>
+<edge source="POLR1C" target="POLR2D">
+  <data key="d0">0.715</data>
+</edge>
+<edge source="POLR1C" target="POLR2J">
+  <data key="d0">0.968</data>
+</edge>
+<edge source="POLR1C" target="SNAPC4">
+  <data key="d0">0.922</data>
+</edge>
+<edge source="POLR1C" target="POLR1D">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR1C" target="POLR1H">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR1C" target="POLR3C">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR1C" target="POLR2K">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR1C" target="POLR3GL">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR1C" target="POLR2F">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR1C" target="POLR2H">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR1C" target="POLR2E">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR1D" target="POLR2C">
+  <data key="d0">0.996</data>
+</edge>
+<edge source="POLR1D" target="POLR2I">
+  <data key="d0">0.788</data>
+</edge>
+<edge source="POLR1D" target="SNAPC4">
+  <data key="d0">0.906</data>
+</edge>
+<edge source="POLR1D" target="POLR2K">
+  <data key="d0">0.998</data>
+</edge>
+<edge source="POLR1D" target="POLR1H">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR1D" target="POLR3C">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR1D" target="POLR3GL">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR1D" target="POLR2F">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR1D" target="POLR2H">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR1D" target="POLR2E">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR1H" target="POLR2I">
+  <data key="d0">0.871</data>
+</edge>
+<edge source="POLR1H" target="POLR2K">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR1H" target="POLR2F">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR1H" target="POLR2H">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR1H" target="POLR2E">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2A" target="RBX1">
+  <data key="d0">0.852</data>
+</edge>
+<edge source="POLR2A" target="POLR2C">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2A" target="POLR2I">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2A" target="SUPT4H1">
+  <data key="d0">0.987</data>
+</edge>
+<edge source="POLR2A" target="SRSF6">
+  <data key="d0">0.764</data>
+</edge>
+<edge source="POLR2A" target="POLR2D">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2A" target="SSRP1">
+  <data key="d0">0.974</data>
+</edge>
+<edge source="POLR2A" target="POLR2J">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2A" target="TAF10">
+  <data key="d0">0.881</data>
+</edge>
+<edge source="POLR2A" target="POLR2G">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2A" target="POLR2K">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2A" target="POLR2F">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2A" target="POLR2H">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2A" target="RNMT">
+  <data key="d0">0.861</data>
+</edge>
+<edge source="POLR2A" target="SUPT5H">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2A" target="POLR2E">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2C" target="SEC61A1">
+  <data key="d0">0.742</data>
+</edge>
+<edge source="POLR2C" target="TP53">
+  <data key="d0">0.812</data>
+</edge>
+<edge source="POLR2C" target="SSRP1">
+  <data key="d0">0.889</data>
+</edge>
+<edge source="POLR2C" target="SUPT4H1">
+  <data key="d0">0.975</data>
+</edge>
+<edge source="POLR2C" target="POLR2I">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2C" target="POLR2D">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2C" target="POLR2J">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2C" target="POLR2G">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2C" target="POLR2K">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2C" target="POLR2F">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2C" target="POLR2H">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2C" target="SUPT5H">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2C" target="POLR2E">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2D" target="RBX1">
+  <data key="d0">0.917</data>
+</edge>
+<edge source="POLR2D" target="POLR2I">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2D" target="SUPT4H1">
+  <data key="d0">0.996</data>
+</edge>
+<edge source="POLR2D" target="TAF12">
+  <data key="d0">0.92</data>
+</edge>
+<edge source="POLR2D" target="TP53">
+  <data key="d0">0.829</data>
+</edge>
+<edge source="POLR2D" target="SNAPC4">
+  <data key="d0">0.8</data>
+</edge>
+<edge source="POLR2D" target="SNAPC5">
+  <data key="d0">0.807</data>
+</edge>
+<edge source="POLR2D" target="TAF9">
+  <data key="d0">0.905</data>
+</edge>
+<edge source="POLR2D" target="TAF6">
+  <data key="d0">0.912</data>
+</edge>
+<edge source="POLR2D" target="TAF13">
+  <data key="d0">0.919</data>
+</edge>
+<edge source="POLR2D" target="SSRP1">
+  <data key="d0">0.948</data>
+</edge>
+<edge source="POLR2D" target="SUPT5H">
+  <data key="d0">0.997</data>
+</edge>
+<edge source="POLR2D" target="POLR2J">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2D" target="POLR2G">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2D" target="POLR2K">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2D" target="POLR2F">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2D" target="POLR2H">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2D" target="POLR2E">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2E" target="POLR2I">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2E" target="SUPT4H1">
+  <data key="d0">0.997</data>
+</edge>
+<edge source="POLR2E" target="TP53">
+  <data key="d0">0.916</data>
+</edge>
+<edge source="POLR2E" target="SSRP1">
+  <data key="d0">0.871</data>
+</edge>
+<edge source="POLR2E" target="POLR2J">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2E" target="SNAPC4">
+  <data key="d0">0.897</data>
+</edge>
+<edge source="POLR2E" target="POLR2G">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2E" target="POLR3C">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2E" target="POLR2K">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2E" target="POLR3GL">
+  <data key="d0">0.994</data>
+</edge>
+<edge source="POLR2E" target="POLR2F">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2E" target="POLR2H">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2E" target="SUPT5H">
+  <data key="d0">0.996</data>
+</edge>
+<edge source="POLR2F" target="POLR2I">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2F" target="SUPT4H1">
+  <data key="d0">0.986</data>
+</edge>
+<edge source="POLR2F" target="SSRP1">
+  <data key="d0">0.822</data>
+</edge>
+<edge source="POLR2F" target="POLR2J">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2F" target="POLR2G">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2F" target="POLR3C">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2F" target="POLR2K">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2F" target="POLR3GL">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2F" target="SUPT5H">
+  <data key="d0">0.994</data>
+</edge>
+<edge source="POLR2F" target="POLR2H">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2G" target="RBX1">
+  <data key="d0">0.941</data>
+</edge>
+<edge source="POLR2G" target="POLR2I">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2G" target="SUPT4H1">
+  <data key="d0">0.998</data>
+</edge>
+<edge source="POLR2G" target="TAF12">
+  <data key="d0">0.9</data>
+</edge>
+<edge source="POLR2G" target="TP53">
+  <data key="d0">0.819</data>
+</edge>
+<edge source="POLR2G" target="SSRP1">
+  <data key="d0">0.961</data>
+</edge>
+<edge source="POLR2G" target="POLR2J">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2G" target="SNAPC4">
+  <data key="d0">0.8</data>
+</edge>
+<edge source="POLR2G" target="SNAPC5">
+  <data key="d0">0.807</data>
+</edge>
+<edge source="POLR2G" target="TAF13">
+  <data key="d0">0.908</data>
+</edge>
+<edge source="POLR2G" target="TAF9">
+  <data key="d0">0.908</data>
+</edge>
+<edge source="POLR2G" target="TAF6">
+  <data key="d0">0.913</data>
+</edge>
+<edge source="POLR2G" target="SUPT5H">
+  <data key="d0">0.998</data>
+</edge>
+<edge source="POLR2G" target="POLR2K">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2G" target="POLR2H">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2H" target="POLR2I">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2H" target="SUPT4H1">
+  <data key="d0">0.982</data>
+</edge>
+<edge source="POLR2H" target="SSRP1">
+  <data key="d0">0.862</data>
+</edge>
+<edge source="POLR2H" target="POLR2J">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2H" target="POLR3C">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2H" target="POLR2K">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2H" target="POLR3GL">
+  <data key="d0">0.983</data>
+</edge>
+<edge source="POLR2H" target="SUPT5H">
+  <data key="d0">0.994</data>
+</edge>
+<edge source="POLR2I" target="RBX1">
+  <data key="d0">0.928</data>
+</edge>
+<edge source="POLR2I" target="SNAPC4">
+  <data key="d0">0.803</data>
+</edge>
+<edge source="POLR2I" target="TP53">
+  <data key="d0">0.811</data>
+</edge>
+<edge source="POLR2I" target="SNAPC5">
+  <data key="d0">0.814</data>
+</edge>
+<edge source="POLR2I" target="TAF13">
+  <data key="d0">0.9</data>
+</edge>
+<edge source="POLR2I" target="TAF6">
+  <data key="d0">0.902</data>
+</edge>
+<edge source="POLR2I" target="TAF9">
+  <data key="d0">0.907</data>
+</edge>
+<edge source="POLR2I" target="TAF12">
+  <data key="d0">0.914</data>
+</edge>
+<edge source="POLR2I" target="SSRP1">
+  <data key="d0">0.955</data>
+</edge>
+<edge source="POLR2I" target="SUPT5H">
+  <data key="d0">0.993</data>
+</edge>
+<edge source="POLR2I" target="SUPT4H1">
+  <data key="d0">0.997</data>
+</edge>
+<edge source="POLR2I" target="POLR2J">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2I" target="POLR2K">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2J" target="RBX1">
+  <data key="d0">0.928</data>
+</edge>
+<edge source="POLR2J" target="SUPT4H1">
+  <data key="d0">0.991</data>
+</edge>
+<edge source="POLR2J" target="TAF12">
+  <data key="d0">0.907</data>
+</edge>
+<edge source="POLR2J" target="TP53">
+  <data key="d0">0.809</data>
+</edge>
+<edge source="POLR2J" target="SSRP1">
+  <data key="d0">0.937</data>
+</edge>
+<edge source="POLR2J" target="SNAPC4">
+  <data key="d0">0.802</data>
+</edge>
+<edge source="POLR2J" target="SNAPC5">
+  <data key="d0">0.811</data>
+</edge>
+<edge source="POLR2J" target="TAF13">
+  <data key="d0">0.913</data>
+</edge>
+<edge source="POLR2J" target="TAF9">
+  <data key="d0">0.922</data>
+</edge>
+<edge source="POLR2J" target="TAF6">
+  <data key="d0">0.929</data>
+</edge>
+<edge source="POLR2J" target="SUPT5H">
+  <data key="d0">0.994</data>
+</edge>
+<edge source="POLR2J" target="POLR2K">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="POLR2K" target="RBX1">
+  <data key="d0">0.926</data>
+</edge>
+<edge source="POLR2K" target="SUPT4H1">
+  <data key="d0">0.994</data>
+</edge>
+<edge source="POLR2K" target="TAF12">
+  <data key="d0">0.915</data>
+</edge>
+<edge source="POLR2K" target="TP53">
+  <data key="d0">0.906</data>
+</edge>
+<edge source="POLR2K" target="SSRP1">
+  <data key="d0">0.952</data>
+</edge>
+<edge source="POLR2K" target="SNAPC4">
+  <data key="d0">0.907</data>
+</edge>
+<edge source="POLR2K" target="SNAPC5">
+  <data key="d0">0.913</data>
+</edge>
+<edge source="POLR2K" target="POLR3C">
+  <data key="d0">0.994</data>
+</edge>
+<edge source="POLR2K" target="TAF6">
+  <data key="d0">0.909</data>
+</edge>
+<edge source="POLR2K" target="TAF9">
+  <data key="d0">0.916</data>
+</edge>
+<edge source="POLR2K" target="TAF13">
+  <data key="d0">0.923</data>
+</edge>
+<edge source="POLR2K" target="POLR3GL">
+  <data key="d0">0.958</data>
+</edge>
+<edge source="POLR2K" target="SUPT5H">
+  <data key="d0">0.996</data>
+</edge>
+<edge source="POLR3C" target="SNAPC4">
+  <data key="d0">0.913</data>
+</edge>
+<edge source="POLR3C" target="POLR3GL">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="PRIM1" target="RFC2">
+  <data key="d0">0.852</data>
+</edge>
+<edge source="PRIM1" target="RPA3">
+  <data key="d0">0.925</data>
+</edge>
+<edge source="PRIM1" target="TYMS">
+  <data key="d0">0.712</data>
+</edge>
+<edge source="PRIM1" target="REV3L">
+  <data key="d0">0.832</data>
+</edge>
+<edge source="PRIM1" target="RFC5">
+  <data key="d0">0.85</data>
+</edge>
+<edge source="PRIM1" target="RAE1">
+  <data key="d0">0.876</data>
+</edge>
+<edge source="PRIM1" target="RFC3">
+  <data key="d0">0.923</data>
+</edge>
+<edge source="PRIM1" target="RFC4">
+  <data key="d0">0.96</data>
+</edge>
+<edge source="PRIM1" target="RPA2">
+  <data key="d0">0.964</data>
+</edge>
+<edge source="RAD51" target="RFC2">
+  <data key="d0">0.756</data>
+</edge>
+<edge source="RAD51" target="RPA3">
+  <data key="d0">0.884</data>
+</edge>
+<edge source="RAD51" target="TP53">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="RAD51" target="RAD52">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="RAD51" target="REV3L">
+  <data key="d0">0.957</data>
+</edge>
+<edge source="RAD51" target="RPA2">
+  <data key="d0">0.987</data>
+</edge>
+<edge source="RAD51" target="RFC3">
+  <data key="d0">0.841</data>
+</edge>
+<edge source="RAD51" target="RFC4">
+  <data key="d0">0.815</data>
+</edge>
+<edge source="RAD51" target="RFC5">
+  <data key="d0">0.867</data>
+</edge>
+<edge source="RAD52" target="RPA3">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="RAD52" target="RFC3">
+  <data key="d0">0.783</data>
+</edge>
+<edge source="RAD52" target="REV3L">
+  <data key="d0">0.962</data>
+</edge>
+<edge source="RAD52" target="RPA2">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="RAE1" target="USP11">
+  <data key="d0">0.927</data>
+</edge>
+<edge source="RAE1" target="SAC3D1">
+  <data key="d0">0.702</data>
+</edge>
+<edge source="RBX1" target="XPC">
+  <data key="d0">0.709</data>
+</edge>
+<edge source="RBX1" target="TP53">
+  <data key="d0">0.925</data>
+</edge>
+<edge source="RFC2" target="RPA3">
+  <data key="d0">0.885</data>
+</edge>
+<edge source="RFC2" target="RPA2">
+  <data key="d0">0.929</data>
+</edge>
+<edge source="RFC2" target="RFC3">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="RFC2" target="RFC4">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="RFC2" target="RFC5">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="RFC3" target="RPA3">
+  <data key="d0">0.785</data>
+</edge>
+<edge source="RFC3" target="RPA2">
+  <data key="d0">0.741</data>
+</edge>
+<edge source="RFC3" target="RFC4">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="RFC3" target="RFC5">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="RFC4" target="RPA3">
+  <data key="d0">0.923</data>
+</edge>
+<edge source="RFC4" target="TP53">
+  <data key="d0">0.747</data>
+</edge>
+<edge source="RFC4" target="TYMS">
+  <data key="d0">0.871</data>
+</edge>
+<edge source="RFC4" target="RPA2">
+  <data key="d0">0.768</data>
+</edge>
+<edge source="RFC4" target="RFC5">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="RFC5" target="RPA3">
+  <data key="d0">0.912</data>
+</edge>
+<edge source="RFC5" target="RPA2">
+  <data key="d0">0.855</data>
+</edge>
+<edge source="RNMT" target="SUPT5H">
+  <data key="d0">0.976</data>
+</edge>
+<edge source="RPA2" target="RPA3">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="RPA2" target="TP53">
+  <data key="d0">0.974</data>
+</edge>
+<edge source="RPA2" target="SSRP1">
+  <data key="d0">0.905</data>
+</edge>
+<edge source="RPA2" target="XPC">
+  <data key="d0">0.993</data>
+</edge>
+<edge source="RPA3" target="XPC">
+  <data key="d0">0.901</data>
+</edge>
+<edge source="RRM2B" target="TYMS">
+  <data key="d0">0.826</data>
+</edge>
+<edge source="RRM2B" target="TK2">
+  <data key="d0">0.863</data>
+</edge>
+<edge source="RRM2B" target="TP53">
+  <data key="d0">0.995</data>
+</edge>
+<edge source="SDCBP" target="TSG101">
+  <data key="d0">0.793</data>
+</edge>
+<edge source="SNAPC4" target="SNAPC5">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="SSRP1" target="SUPT4H1">
+  <data key="d0">0.906</data>
+</edge>
+<edge source="SSRP1" target="TP53">
+  <data key="d0">0.857</data>
+</edge>
+<edge source="SSRP1" target="XPC">
+  <data key="d0">0.952</data>
+</edge>
+<edge source="SSRP1" target="SUPT5H">
+  <data key="d0">0.995</data>
+</edge>
+<edge source="SUPT4H1" target="SUPT5H">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="SUPT5H" target="TAF6">
+  <data key="d0">0.813</data>
+</edge>
+<edge source="TAF10" target="TAF12">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="TAF10" target="TP53">
+  <data key="d0">0.748</data>
+</edge>
+<edge source="TAF10" target="TAF13">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="TAF10" target="TAF9">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="TAF10" target="TAF6">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="TAF12" target="TAF13">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="TAF12" target="TAF9">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="TAF12" target="TAF6">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="TAF13" target="TAF9">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="TAF13" target="TAF6">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="TAF6" target="TP53">
+  <data key="d0">0.92</data>
+</edge>
+<edge source="TAF6" target="TAF9">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="TAF9" target="TP53">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="TK2" target="TYMS">
+  <data key="d0">0.984</data>
+</edge>
+<edge source="TP53" target="USP11">
+  <data key="d0">0.991</data>
+</edge>
+<edge source="TP53" target="ZWINT">
+  <data key="d0">0.701</data>
+</edge>
+<edge source="TP53" target="TYMS">
+  <data key="d0">0.714</data>
+</edge>
+<edge source="TSG101" target="VPS37D">
+  <data key="d0">0.997</data>
+</edge>
+<edge source="TSG101" target="VPS37B">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="TSG101" target="VPS28">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="TYMS" target="UMPS">
+  <data key="d0">0.843</data>
+</edge>
+<edge source="TYMS" target="ZWINT">
+  <data key="d0">0.83</data>
+</edge>
+<edge source="USP11" target="XPC">
+  <data key="d0">0.898</data>
+</edge>
+<edge source="VPS28" target="VPS37B">
+  <data key="d0">0.999</data>
+</edge>
+<edge source="VPS28" target="VPS37D">
+  <data key="d0">0.984</data>
+</edge>
+<edge source="VPS37B" target="VPS37D">
+  <data key="d0">0.916</data>
+</edge>
+</graph></graphml>

@@ -1,0 +1,24 @@
+{
+  "title": "Reproducibility Package: Database Dependency in Cancer Pathway Network Inference: A Cross-Resource Sensitivity Analysis of Reactome, KEGG, and STRING-Derived Models",
+  "description": "Complete reproducibility package for the cross-resource sensitivity analysis of cancer pathway network inference across Reactome, KEGG, and STRING databases. Contains all scripts (Steps 1\u201310), results, figures, and configuration.",
+  "creators": [
+    {
+      "name": "John Adedeji"
+    }
+  ],
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "cancer pathway networks",
+    "database sensitivity",
+    "network inference",
+    "Reactome",
+    "KEGG",
+    "STRING",
+    "computational oncology",
+    "reproducibility"
+  ],
+  "related_identifiers": [],
+  "version": "1.0.0"
+}

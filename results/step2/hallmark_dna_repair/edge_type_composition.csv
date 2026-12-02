@@ -1,0 +1,7 @@
+database,category,count,fraction
+STRING,curated-interaction,1571,1.0
+STRING,metabolic-linkage,0,0.0
+STRING,regulatory,0,0.0
+STRING,expression-association,0,0.0
+STRING,literature-derived,0,0.0
+STRING,TOTAL,1571,1.0
