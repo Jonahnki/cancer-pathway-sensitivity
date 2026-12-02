@@ -1,0 +1,69 @@
+universe,scope,measure,db_a,db_b,n_genes,spearman_rho,spearman_p,kendall_tau,kendall_p,note
+hallmark_pi3k,lcc_only,degree,KEGG (directed),KEGG (undirected),4,1.0,0.0,1.0,0.0833333333333333,
+hallmark_pi3k,lcc_only,degree,KEGG (directed),STRING ≥0.400,4,0.4,0.6,0.333333,0.75,
+hallmark_pi3k,lcc_only,degree,KEGG (directed),STRING ≥0.700,4,0.4,0.6,0.333333,0.75,
+hallmark_pi3k,lcc_only,degree,KEGG (undirected),STRING ≥0.400,4,0.4,0.6,0.333333,0.75,
+hallmark_pi3k,lcc_only,degree,KEGG (undirected),STRING ≥0.700,4,0.4,0.6,0.333333,0.75,
+hallmark_pi3k,lcc_only,degree,STRING ≥0.400,STRING ≥0.700,101,0.783972,3.2212148915639745e-22,0.586139,3.779249314450403e-18,
+hallmark_pi3k,lcc_only,betweenness,KEGG (directed),KEGG (undirected),4,-0.6,0.4,-0.333333,0.75,
+hallmark_pi3k,lcc_only,betweenness,KEGG (directed),STRING ≥0.400,4,0.2,0.8,0.0,1.0,
+hallmark_pi3k,lcc_only,betweenness,KEGG (directed),STRING ≥0.700,4,0.4,0.6,0.333333,0.75,
+hallmark_pi3k,lcc_only,betweenness,KEGG (undirected),STRING ≥0.400,4,0.2,0.8,0.0,1.0,
+hallmark_pi3k,lcc_only,betweenness,KEGG (undirected),STRING ≥0.700,4,-0.4,0.6,-0.333333,0.75,
+hallmark_pi3k,lcc_only,betweenness,STRING ≥0.400,STRING ≥0.700,101,0.744985,4.179801392404505e-19,0.551287,3.1140596117329053e-16,
+hallmark_pi3k,lcc_only,eigenvector,KEGG (directed),KEGG (undirected),4,1.0,0.0,1.0,0.0833333333333333,
+hallmark_pi3k,lcc_only,eigenvector,KEGG (directed),STRING ≥0.400,4,-0.2,0.8,0.0,1.0,
+hallmark_pi3k,lcc_only,eigenvector,KEGG (directed),STRING ≥0.700,4,0.6,0.4,0.333333,0.75,
+hallmark_pi3k,lcc_only,eigenvector,KEGG (undirected),STRING ≥0.400,4,-0.2,0.8,0.0,1.0,
+hallmark_pi3k,lcc_only,eigenvector,KEGG (undirected),STRING ≥0.700,4,0.6,0.4,0.333333,0.75,
+hallmark_pi3k,lcc_only,eigenvector,STRING ≥0.400,STRING ≥0.700,101,0.759243,3.5590628352215834e-20,0.571485,2.493971745646643e-17,
+hallmark_pi3k,lcc_only,pagerank,KEGG (directed),KEGG (undirected),4,0.2,0.8,0.0,1.0,
+hallmark_pi3k,lcc_only,pagerank,KEGG (directed),STRING ≥0.400,4,-0.8,0.2000000000000001,-0.666667,0.3333333333333333,
+hallmark_pi3k,lcc_only,pagerank,KEGG (directed),STRING ≥0.700,4,-0.6,0.4,-0.333333,0.75,
+hallmark_pi3k,lcc_only,pagerank,KEGG (undirected),STRING ≥0.400,4,0.4,0.6,0.333333,0.75,
+hallmark_pi3k,lcc_only,pagerank,KEGG (undirected),STRING ≥0.700,4,0.2,0.8,0.0,1.0,
+hallmark_pi3k,lcc_only,pagerank,STRING ≥0.400,STRING ≥0.700,101,0.801514,7.734262830287986e-24,0.6,6.075797039250536e-19,
+kegg_hsa04151,lcc_only,degree,KEGG (directed),KEGG (undirected),157,1.0,0.0,1.0,1.7050925188128112e-278,
+kegg_hsa04151,lcc_only,degree,KEGG (directed),Reactome,0,,,,,fewer than 3 shared genes in scope
+kegg_hsa04151,lcc_only,degree,KEGG (directed),STRING ≥0.400,157,0.479016,2.2063953138837207e-10,0.322554,2.028521273915263e-09,
+kegg_hsa04151,lcc_only,degree,KEGG (directed),STRING ≥0.700,157,0.528303,1.1520049907982389e-12,0.36763,8.294867155940932e-12,
+kegg_hsa04151,lcc_only,degree,KEGG (undirected),Reactome,0,,,,,fewer than 3 shared genes in scope
+kegg_hsa04151,lcc_only,degree,KEGG (undirected),STRING ≥0.400,157,0.479016,2.2063953138837207e-10,0.322554,2.028521273915263e-09,
+kegg_hsa04151,lcc_only,degree,KEGG (undirected),STRING ≥0.700,157,0.528303,1.1520049907982389e-12,0.36763,8.294867155940932e-12,
+kegg_hsa04151,lcc_only,degree,Reactome,STRING ≥0.400,2,,,,,fewer than 3 shared genes in scope
+kegg_hsa04151,lcc_only,degree,Reactome,STRING ≥0.700,2,,,,,fewer than 3 shared genes in scope
+kegg_hsa04151,lcc_only,degree,STRING ≥0.400,STRING ≥0.700,358,0.902537,2.5387336003378368e-132,0.725365,2.8325142879265697e-93,
+kegg_hsa04151,lcc_only,betweenness,KEGG (directed),KEGG (undirected),157,0.740503,1.519929694765809e-28,0.644292,4.7562706928672446e-33,
+kegg_hsa04151,lcc_only,betweenness,KEGG (directed),Reactome,0,,,,,fewer than 3 shared genes in scope
+kegg_hsa04151,lcc_only,betweenness,KEGG (directed),STRING ≥0.400,157,0.315792,5.6054821925067926e-05,0.214111,6.897267130561027e-05,
+kegg_hsa04151,lcc_only,betweenness,KEGG (directed),STRING ≥0.700,157,0.378265,1.0369332236214563e-06,0.263923,9.309927014858732e-07,
+kegg_hsa04151,lcc_only,betweenness,KEGG (undirected),Reactome,0,,,,,fewer than 3 shared genes in scope
+kegg_hsa04151,lcc_only,betweenness,KEGG (undirected),STRING ≥0.400,157,0.474631,3.385575926874738e-10,0.33268,6.260841150679058e-10,
+kegg_hsa04151,lcc_only,betweenness,KEGG (undirected),STRING ≥0.700,157,0.467685,6.589878968565858e-10,0.323044,1.9178804592467797e-09,
+kegg_hsa04151,lcc_only,betweenness,Reactome,STRING ≥0.400,2,,,,,fewer than 3 shared genes in scope
+kegg_hsa04151,lcc_only,betweenness,Reactome,STRING ≥0.700,2,,,,,fewer than 3 shared genes in scope
+kegg_hsa04151,lcc_only,betweenness,STRING ≥0.400,STRING ≥0.700,358,0.862436,2.6196073721584977e-107,0.684522,2.8288210121932524e-83,
+kegg_hsa04151,lcc_only,eigenvector,KEGG (directed),KEGG (undirected),157,1.0,0.0,1.0,1.7050925188128112e-278,
+kegg_hsa04151,lcc_only,eigenvector,KEGG (directed),Reactome,0,,,,,fewer than 3 shared genes in scope
+kegg_hsa04151,lcc_only,eigenvector,KEGG (directed),STRING ≥0.400,157,0.447209,4.3129476665256725e-09,0.303446,1.6972486138178176e-08,
+kegg_hsa04151,lcc_only,eigenvector,KEGG (directed),STRING ≥0.700,157,0.614913,1.05967731599715e-17,0.434101,7.094054158311952e-16,
+kegg_hsa04151,lcc_only,eigenvector,KEGG (undirected),Reactome,0,,,,,fewer than 3 shared genes in scope
+kegg_hsa04151,lcc_only,eigenvector,KEGG (undirected),STRING ≥0.400,157,0.447209,4.3129476665256725e-09,0.303446,1.6972486138178176e-08,
+kegg_hsa04151,lcc_only,eigenvector,KEGG (undirected),STRING ≥0.700,157,0.614913,1.05967731599715e-17,0.434101,7.094054158311952e-16,
+kegg_hsa04151,lcc_only,eigenvector,Reactome,STRING ≥0.400,2,,,,,fewer than 3 shared genes in scope
+kegg_hsa04151,lcc_only,eigenvector,Reactome,STRING ≥0.700,2,,,,,fewer than 3 shared genes in scope
+kegg_hsa04151,lcc_only,eigenvector,STRING ≥0.400,STRING ≥0.700,358,0.910468,1.4514007777121066e-138,0.741859,1.78103338751773e-97,
+kegg_hsa04151,lcc_only,pagerank,KEGG (directed),KEGG (undirected),157,0.600242,9.696235973086744e-17,0.488323,1.1187385292390711e-19,
+kegg_hsa04151,lcc_only,pagerank,KEGG (directed),Reactome,0,,,,,fewer than 3 shared genes in scope
+kegg_hsa04151,lcc_only,pagerank,KEGG (directed),STRING ≥0.400,157,0.319746,4.463536013707685e-05,0.217377,5.333371357292484e-05,
+kegg_hsa04151,lcc_only,pagerank,KEGG (directed),STRING ≥0.700,157,0.373439,1.4556682060533643e-06,0.244651,5.429262606927224e-06,
+kegg_hsa04151,lcc_only,pagerank,KEGG (undirected),Reactome,0,,,,,fewer than 3 shared genes in scope
+kegg_hsa04151,lcc_only,pagerank,KEGG (undirected),STRING ≥0.400,157,0.44492,5.2803474266751155e-09,0.294627,4.3406116662984793e-08,
+kegg_hsa04151,lcc_only,pagerank,KEGG (undirected),STRING ≥0.700,157,0.522197,2.314374078732432e-12,0.355218,4.0388196940163495e-11,
+kegg_hsa04151,lcc_only,pagerank,Reactome,STRING ≥0.400,2,,,,,fewer than 3 shared genes in scope
+kegg_hsa04151,lcc_only,pagerank,Reactome,STRING ≥0.700,2,,,,,fewer than 3 shared genes in scope
+kegg_hsa04151,lcc_only,pagerank,STRING ≥0.400,STRING ≥0.700,358,0.88467,4.971225643352317e-120,0.70039,4.317596925769482e-87,
+hallmark_dna_repair,lcc_only,degree,STRING ≥0.400,STRING ≥0.700,127,0.908904,2.5769362589627825e-49,0.740782,4.756771884655514e-35,
+hallmark_dna_repair,lcc_only,betweenness,STRING ≥0.400,STRING ≥0.700,127,0.714626,3.9295826561687005e-21,0.527309,1.4636350903595413e-18,
+hallmark_dna_repair,lcc_only,eigenvector,STRING ≥0.400,STRING ≥0.700,127,0.926023,9.893351912063522e-55,0.768779,1.2879452118570275e-37,
+hallmark_dna_repair,lcc_only,pagerank,STRING ≥0.400,STRING ≥0.700,127,0.848044,2.8164004956538087e-36,0.660292,3.42723418769374e-28,

@@ -1,0 +1,5 @@
+gene_universe,database_A,database_B,jsd_edge_composition,frac_curated-interaction_A,frac_metabolic-linkage_A,frac_regulatory_A,frac_expression-association_A,frac_literature-derived_A,frac_curated-interaction_B,frac_metabolic-linkage_B,frac_regulatory_B,frac_expression-association_B,frac_literature-derived_B
+hallmark_pi3k,KEGG,STRING,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+kegg_hsa04151,KEGG,Reactome,0.0873,0.9782,0.0,0.0218,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+kegg_hsa04151,KEGG,STRING,0.0873,0.9782,0.0,0.0218,0.0,0.0,1.0,0.0,0.0,0.0,0.0
+kegg_hsa04151,Reactome,STRING,0.0,1.0,0.0,0.0,0.0,0.0,1.0,0.0,0.0,0.0,0.0

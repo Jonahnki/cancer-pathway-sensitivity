@@ -1,0 +1,41 @@
+{
+  "step": "04_topology_computation",
+  "timestamp": "2026-12-01T15:31:13.856482+00:00",
+  "gene_universes": [
+    "hallmark_pi3k",
+    "kegg_hsa04151",
+    "hallmark_dna_repair"
+  ],
+  "networks_analysed": [
+    "Reactome",
+    "KEGG (directed)",
+    "KEGG (undirected)",
+    "STRING \u22650.400",
+    "STRING \u22650.700"
+  ],
+  "metrics_computed": [
+    "node_count",
+    "edge_count",
+    "density",
+    "isolate_count",
+    "isolate_fraction",
+    "num_components",
+    "lcc_size",
+    "lcc_fraction",
+    "global_clustering (transitivity)",
+    "mean_shortest_path_lcc",
+    "degree_distribution: power-law / exponential / lognormal fits + LR comparisons"
+  ],
+  "notes": [
+    "Isolate handling: universe genes with zero edges retained as degree-0 nodes",
+    "Clustering: computed on undirected projection for directed graphs (comparability)",
+    "Mean shortest path: LCC only; directed graphs use undirected projection",
+    "Degree-distribution fitting: powerlaw package, discrete=True, xmin estimated",
+    "KEGG analysed as both directed and undirected per proposal specification"
+  ],
+  "files": [
+    "degree_distribution_fits.csv",
+    "degree_sequence.csv",
+    "topology_summary.csv"
+  ]
+}

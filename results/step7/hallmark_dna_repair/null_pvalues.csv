@@ -1,0 +1,29 @@
+universe,comparison_type,db_a,db_b,metric,measure,k,observed,null_mean,null_std,p_value,n_valid_perms,note
+hallmark_dna_repair,structural,Reactome,KEGG (undirected),deltacon,,,0.0,,,,0,both graphs have 0 edges
+hallmark_dna_repair,structural,Reactome,KEGG (undirected),portrait_divergence,,,0.0,,,,0,both graphs have 0 edges
+hallmark_dna_repair,structural,Reactome,STRING ≥0.400,deltacon,,,11.013466,10.722912,0.011974,0.000999,1000,"one graph has 0 edges (Reactome: 0, STRING ≥0.400: 1571)"
+hallmark_dna_repair,structural,Reactome,STRING ≥0.400,portrait_divergence,,,0.967952,0.967952,2.4e-05,0.080919,1000,"one graph has 0 edges (Reactome: 0, STRING ≥0.400: 1571)"
+hallmark_dna_repair,structural,Reactome,STRING ≥0.700,deltacon,,,9.560142,9.258388,0.014152,0.000999,1000,"one graph has 0 edges (Reactome: 0, STRING ≥0.700: 864)"
+hallmark_dna_repair,structural,Reactome,STRING ≥0.700,portrait_divergence,,,0.961928,0.962879,9.6e-05,0.005994,1000,"one graph has 0 edges (Reactome: 0, STRING ≥0.700: 864)"
+hallmark_dna_repair,structural,KEGG (undirected),STRING ≥0.400,deltacon,,,11.013466,10.722912,0.011974,0.000999,1000,"one graph has 0 edges (KEGG (undirected): 0, STRING ≥0.400: 1571)"
+hallmark_dna_repair,structural,KEGG (undirected),STRING ≥0.400,portrait_divergence,,,0.967952,0.967952,2.4e-05,0.080919,1000,"one graph has 0 edges (KEGG (undirected): 0, STRING ≥0.400: 1571)"
+hallmark_dna_repair,structural,KEGG (undirected),STRING ≥0.700,deltacon,,,9.560142,9.258388,0.014152,0.000999,1000,"one graph has 0 edges (KEGG (undirected): 0, STRING ≥0.700: 864)"
+hallmark_dna_repair,structural,KEGG (undirected),STRING ≥0.700,portrait_divergence,,,0.961928,0.962879,9.6e-05,0.005994,1000,"one graph has 0 edges (KEGG (undirected): 0, STRING ≥0.700: 864)"
+hallmark_dna_repair,structural,STRING ≥0.400,STRING ≥0.700,deltacon,,,4.998085,6.313682,0.039951,0.000999,1000,
+hallmark_dna_repair,structural,STRING ≥0.400,STRING ≥0.700,portrait_divergence,,,0.532978,0.49171,0.020883,0.053946,1000,
+hallmark_dna_repair,centrality,STRING ≥0.400,STRING ≥0.700,spearman_rho,degree,,0.908904,0.91371,0.00037,0.000999,1000,
+hallmark_dna_repair,centrality,STRING ≥0.400,STRING ≥0.700,kendall_tau,degree,,0.740782,0.763013,0.000602,0.000999,1000,
+hallmark_dna_repair,centrality,STRING ≥0.400,STRING ≥0.700,spearman_rho,betweenness,,0.714626,0.835461,0.022857,0.000999,1000,
+hallmark_dna_repair,centrality,STRING ≥0.400,STRING ≥0.700,kendall_tau,betweenness,,0.527309,0.650544,0.023905,0.000999,1000,
+hallmark_dna_repair,centrality,STRING ≥0.400,STRING ≥0.700,spearman_rho,eigenvector,,0.926023,0.899336,0.007451,0.001998,1000,
+hallmark_dna_repair,centrality,STRING ≥0.400,STRING ≥0.700,kendall_tau,eigenvector,,0.768779,0.724645,0.01076,0.000999,1000,
+hallmark_dna_repair,centrality,STRING ≥0.400,STRING ≥0.700,spearman_rho,pagerank,,0.848044,0.909742,0.003929,0.000999,1000,
+hallmark_dna_repair,centrality,STRING ≥0.400,STRING ≥0.700,kendall_tau,pagerank,,0.660292,0.739941,0.006102,0.000999,1000,
+hallmark_dna_repair,jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,degree,10,0.333333,0.038346,0.043555,0.000999,1000,
+hallmark_dna_repair,jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,degree,20,0.6,0.08027,0.044431,0.000999,1000,
+hallmark_dna_repair,jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,betweenness,10,0.25,0.038372,0.044678,0.003996,1000,
+hallmark_dna_repair,jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,betweenness,20,0.37931,0.079283,0.042825,0.000999,1000,
+hallmark_dna_repair,jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,eigenvector,10,0.538462,0.037953,0.044821,0.000999,1000,
+hallmark_dna_repair,jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,eigenvector,20,0.666667,0.080006,0.044633,0.000999,1000,
+hallmark_dna_repair,jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,pagerank,10,0.333333,0.040303,0.043835,0.000999,1000,
+hallmark_dna_repair,jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,pagerank,20,0.6,0.079694,0.045141,0.000999,1000,

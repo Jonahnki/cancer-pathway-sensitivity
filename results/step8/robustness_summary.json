@@ -1,0 +1,84 @@
+{
+  "step": 8,
+  "description": "Robustness & Sensitivity Analysis",
+  "timestamp": "2026-12-02T06:33:37.951500+00:00",
+  "parameters": {
+    "n_bootstrap": 200,
+    "subsample_fraction": 0.8,
+    "hub_k_sweep": [
+      5,
+      10,
+      15,
+      20,
+      25,
+      30
+    ],
+    "random_seed": 42
+  },
+  "per_universe": [
+    {
+      "universe": "hallmark_pi3k",
+      "bootstrap": {
+        "n_tests": 56,
+        "n_bootstrap_confirmed": 0,
+        "fraction_confirmed": 0.0
+      },
+      "hub_threshold_sweep": {
+        "k_values_tested": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "n_rows": 144
+      }
+    },
+    {
+      "universe": "kegg_hsa04151",
+      "bootstrap": {
+        "n_tests": 102,
+        "n_bootstrap_confirmed": 0,
+        "fraction_confirmed": 0.0
+      },
+      "hub_threshold_sweep": {
+        "k_values_tested": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "n_rows": 144
+      }
+    },
+    {
+      "universe": "hallmark_dna_repair",
+      "bootstrap": {
+        "n_tests": 22,
+        "n_bootstrap_confirmed": 0,
+        "fraction_confirmed": 0.0
+      },
+      "hub_threshold_sweep": {
+        "k_values_tested": [
+          5,
+          10,
+          15,
+          20,
+          25,
+          30
+        ],
+        "n_rows": 24
+      }
+    }
+  ],
+  "cross_universe": {
+    "n_findings": 80,
+    "replicated": 12,
+    "partially_replicated": 8,
+    "discordant": 59,
+    "not_significant": 1
+  }
+}

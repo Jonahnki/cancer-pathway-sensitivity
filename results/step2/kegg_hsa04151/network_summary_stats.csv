@@ -1,0 +1,6 @@
+label,nodes,edges,isolates,isolate_frac,density,components,lcc_size,lcc_frac
+Reactome,358,1,356,0.9944,1.6e-05,357,2,0.0056
+KEGG (directed),358,1099,192,0.5363,0.008599,197,157,0.4385
+KEGG (undirected),358,1099,192,0.5363,0.017198,197,157,0.4385
+STRING ≥0.400,358,11944,0,0.0,0.186908,1,358,1.0
+STRING ≥0.700,358,5626,0,0.0,0.08804,1,358,1.0

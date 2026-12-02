@@ -1,0 +1,173 @@
+universe,comparison_type,db_a,db_b,metric,measure,k,observed,null_mean,null_std,p_value,n_valid_perms,note
+kegg_hsa04151,structural,Reactome,KEGG (undirected),deltacon,,,8.999405,9.023075,0.011634,0.037962,1000,
+kegg_hsa04151,structural,Reactome,KEGG (undirected),portrait_divergence,,,0.932617,0.93749,0.000455,0.000999,1000,
+kegg_hsa04151,structural,Reactome,STRING ≥0.400,deltacon,,,12.386594,12.326764,0.002715,0.000999,1000,
+kegg_hsa04151,structural,Reactome,STRING ≥0.400,portrait_divergence,,,0.986145,0.986145,0.0,0.263736,1000,
+kegg_hsa04151,structural,Reactome,STRING ≥0.700,deltacon,,,11.200196,11.1641,0.004126,0.000999,1000,
+kegg_hsa04151,structural,Reactome,STRING ≥0.700,portrait_divergence,,,0.986145,0.986145,0.0,1.0,1000,
+kegg_hsa04151,structural,KEGG (undirected),STRING ≥0.400,deltacon,,,12.229829,12.582038,0.023233,0.000999,1000,
+kegg_hsa04151,structural,KEGG (undirected),STRING ≥0.400,portrait_divergence,,,0.936674,0.963983,0.001779,0.000999,1000,
+kegg_hsa04151,structural,KEGG (undirected),STRING ≥0.700,deltacon,,,10.919009,12.012235,0.025161,0.000999,1000,
+kegg_hsa04151,structural,KEGG (undirected),STRING ≥0.700,portrait_divergence,,,0.927749,0.876625,0.006956,0.000999,1000,
+kegg_hsa04151,structural,STRING ≥0.400,STRING ≥0.700,deltacon,,,6.175235,8.985174,0.019334,0.000999,1000,
+kegg_hsa04151,structural,STRING ≥0.400,STRING ≥0.700,portrait_divergence,,,0.649112,0.435061,0.019529,0.000999,1000,
+kegg_hsa04151,centrality,KEGG (directed),KEGG (undirected),spearman_rho,degree,,1.0,1.0,0.0,1.0,1000,
+kegg_hsa04151,centrality,KEGG (directed),KEGG (undirected),kendall_tau,degree,,1.0,1.0,0.0,1.0,1000,
+kegg_hsa04151,centrality,KEGG (directed),Reactome,spearman_rho,degree,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,KEGG (directed),Reactome,kendall_tau,degree,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,KEGG (directed),STRING ≥0.400,spearman_rho,degree,,0.479016,0.493347,0.004278,0.013986,1000,
+kegg_hsa04151,centrality,KEGG (directed),STRING ≥0.400,kendall_tau,degree,,0.322554,0.363631,0.003116,0.000999,1000,
+kegg_hsa04151,centrality,KEGG (directed),STRING ≥0.700,spearman_rho,degree,,0.528303,0.560122,0.003723,0.002997,1000,
+kegg_hsa04151,centrality,KEGG (directed),STRING ≥0.700,kendall_tau,degree,,0.36763,0.42803,0.002822,0.000999,1000,
+kegg_hsa04151,centrality,KEGG (undirected),Reactome,spearman_rho,degree,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,KEGG (undirected),Reactome,kendall_tau,degree,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,KEGG (undirected),STRING ≥0.400,spearman_rho,degree,,0.479016,0.493259,0.004609,0.020979,1000,
+kegg_hsa04151,centrality,KEGG (undirected),STRING ≥0.400,kendall_tau,degree,,0.322554,0.363561,0.003415,0.000999,1000,
+kegg_hsa04151,centrality,KEGG (undirected),STRING ≥0.700,spearman_rho,degree,,0.528303,0.559932,0.003804,0.001998,1000,
+kegg_hsa04151,centrality,KEGG (undirected),STRING ≥0.700,kendall_tau,degree,,0.36763,0.427877,0.002981,0.000999,1000,
+kegg_hsa04151,centrality,Reactome,STRING ≥0.400,spearman_rho,degree,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,Reactome,STRING ≥0.400,kendall_tau,degree,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,Reactome,STRING ≥0.700,spearman_rho,degree,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,Reactome,STRING ≥0.700,kendall_tau,degree,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,STRING ≥0.400,STRING ≥0.700,spearman_rho,degree,,0.902537,0.902568,0.0,0.000999,1000,
+kegg_hsa04151,centrality,STRING ≥0.400,STRING ≥0.700,kendall_tau,degree,,0.725365,0.734599,0.0,0.000999,1000,
+kegg_hsa04151,centrality,KEGG (directed),KEGG (undirected),spearman_rho,betweenness,,0.740503,0.44737,0.028231,0.000999,1000,
+kegg_hsa04151,centrality,KEGG (directed),KEGG (undirected),kendall_tau,betweenness,,0.644292,0.36885,0.025826,0.000999,1000,
+kegg_hsa04151,centrality,KEGG (directed),Reactome,spearman_rho,betweenness,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,KEGG (directed),Reactome,kendall_tau,betweenness,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,KEGG (directed),STRING ≥0.400,spearman_rho,betweenness,,0.315792,0.281869,0.033637,0.2997,1000,
+kegg_hsa04151,centrality,KEGG (directed),STRING ≥0.400,kendall_tau,betweenness,,0.214111,0.213982,0.026644,0.995005,1000,
+kegg_hsa04151,centrality,KEGG (directed),STRING ≥0.700,spearman_rho,betweenness,,0.378265,0.404652,0.02834,0.353646,1000,
+kegg_hsa04151,centrality,KEGG (directed),STRING ≥0.700,kendall_tau,betweenness,,0.263923,0.318552,0.024217,0.024975,1000,
+kegg_hsa04151,centrality,KEGG (undirected),Reactome,spearman_rho,betweenness,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,KEGG (undirected),Reactome,kendall_tau,betweenness,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,KEGG (undirected),STRING ≥0.400,spearman_rho,betweenness,,0.474631,0.471747,0.022771,0.89011,1000,
+kegg_hsa04151,centrality,KEGG (undirected),STRING ≥0.400,kendall_tau,betweenness,,0.33268,0.33083,0.01838,0.933067,1000,
+kegg_hsa04151,centrality,KEGG (undirected),STRING ≥0.700,spearman_rho,betweenness,,0.467685,0.52342,0.023536,0.014985,1000,
+kegg_hsa04151,centrality,KEGG (undirected),STRING ≥0.700,kendall_tau,betweenness,,0.323044,0.378729,0.019326,0.002997,1000,
+kegg_hsa04151,centrality,Reactome,STRING ≥0.400,spearman_rho,betweenness,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,Reactome,STRING ≥0.400,kendall_tau,betweenness,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,Reactome,STRING ≥0.700,spearman_rho,betweenness,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,Reactome,STRING ≥0.700,kendall_tau,betweenness,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,STRING ≥0.400,STRING ≥0.700,spearman_rho,betweenness,,0.862436,0.864128,0.008372,0.846154,1000,
+kegg_hsa04151,centrality,STRING ≥0.400,STRING ≥0.700,kendall_tau,betweenness,,0.684522,0.675798,0.009916,0.366633,1000,
+kegg_hsa04151,centrality,KEGG (directed),KEGG (undirected),spearman_rho,eigenvector,,1.0,0.924449,0.007322,0.000999,1000,
+kegg_hsa04151,centrality,KEGG (directed),KEGG (undirected),kendall_tau,eigenvector,,1.0,0.757698,0.014711,0.000999,1000,
+kegg_hsa04151,centrality,KEGG (directed),Reactome,spearman_rho,eigenvector,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,KEGG (directed),Reactome,kendall_tau,eigenvector,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,KEGG (directed),STRING ≥0.400,spearman_rho,eigenvector,,0.447209,0.443232,0.015523,0.798202,1000,
+kegg_hsa04151,centrality,KEGG (directed),STRING ≥0.400,kendall_tau,eigenvector,,0.303446,0.294316,0.012845,0.472527,1000,
+kegg_hsa04151,centrality,KEGG (directed),STRING ≥0.700,spearman_rho,eigenvector,,0.614913,0.513639,0.017014,0.000999,1000,
+kegg_hsa04151,centrality,KEGG (directed),STRING ≥0.700,kendall_tau,eigenvector,,0.434101,0.357462,0.014026,0.000999,1000,
+kegg_hsa04151,centrality,KEGG (undirected),Reactome,spearman_rho,eigenvector,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,KEGG (undirected),Reactome,kendall_tau,eigenvector,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,KEGG (undirected),STRING ≥0.400,spearman_rho,eigenvector,,0.447209,0.473828,0.019032,0.154845,1000,
+kegg_hsa04151,centrality,KEGG (undirected),STRING ≥0.400,kendall_tau,eigenvector,,0.303446,0.319254,0.015222,0.304695,1000,
+kegg_hsa04151,centrality,KEGG (undirected),STRING ≥0.700,spearman_rho,eigenvector,,0.614913,0.53086,0.018872,0.000999,1000,
+kegg_hsa04151,centrality,KEGG (undirected),STRING ≥0.700,kendall_tau,eigenvector,,0.434101,0.369174,0.016041,0.000999,1000,
+kegg_hsa04151,centrality,Reactome,STRING ≥0.400,spearman_rho,eigenvector,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,Reactome,STRING ≥0.400,kendall_tau,eigenvector,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,Reactome,STRING ≥0.700,spearman_rho,eigenvector,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,Reactome,STRING ≥0.700,kendall_tau,eigenvector,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,STRING ≥0.400,STRING ≥0.700,spearman_rho,eigenvector,,0.910468,0.88698,0.004804,0.000999,1000,
+kegg_hsa04151,centrality,STRING ≥0.400,STRING ≥0.700,kendall_tau,eigenvector,,0.741859,0.703354,0.006325,0.000999,1000,
+kegg_hsa04151,centrality,KEGG (directed),KEGG (undirected),spearman_rho,pagerank,,0.600242,0.09031,0.011945,0.000999,1000,
+kegg_hsa04151,centrality,KEGG (directed),KEGG (undirected),kendall_tau,pagerank,,0.488323,0.066378,0.011925,0.000999,1000,
+kegg_hsa04151,centrality,KEGG (directed),Reactome,spearman_rho,pagerank,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,KEGG (directed),Reactome,kendall_tau,pagerank,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,KEGG (directed),STRING ≥0.400,spearman_rho,pagerank,,0.319746,0.254241,0.009839,0.000999,1000,
+kegg_hsa04151,centrality,KEGG (directed),STRING ≥0.400,kendall_tau,pagerank,,0.217377,0.178469,0.00734,0.000999,1000,
+kegg_hsa04151,centrality,KEGG (directed),STRING ≥0.700,spearman_rho,pagerank,,0.373439,0.319121,0.009537,0.000999,1000,
+kegg_hsa04151,centrality,KEGG (directed),STRING ≥0.700,kendall_tau,pagerank,,0.244651,0.225048,0.007637,0.017982,1000,
+kegg_hsa04151,centrality,KEGG (undirected),Reactome,spearman_rho,pagerank,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,KEGG (undirected),Reactome,kendall_tau,pagerank,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,KEGG (undirected),STRING ≥0.400,spearman_rho,pagerank,,0.44492,0.475371,0.017729,0.080919,1000,
+kegg_hsa04151,centrality,KEGG (undirected),STRING ≥0.400,kendall_tau,pagerank,,0.294627,0.319963,0.01418,0.067932,1000,
+kegg_hsa04151,centrality,KEGG (undirected),STRING ≥0.700,spearman_rho,pagerank,,0.522197,0.537951,0.016355,0.333666,1000,
+kegg_hsa04151,centrality,KEGG (undirected),STRING ≥0.700,kendall_tau,pagerank,,0.355218,0.373939,0.014095,0.181818,1000,
+kegg_hsa04151,centrality,Reactome,STRING ≥0.400,spearman_rho,pagerank,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,Reactome,STRING ≥0.400,kendall_tau,pagerank,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,Reactome,STRING ≥0.700,spearman_rho,pagerank,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,Reactome,STRING ≥0.700,kendall_tau,pagerank,,,,,,0,fewer than 3 shared genes in scope
+kegg_hsa04151,centrality,STRING ≥0.400,STRING ≥0.700,spearman_rho,pagerank,,0.88467,0.901128,0.0014,0.000999,1000,
+kegg_hsa04151,centrality,STRING ≥0.400,STRING ≥0.700,kendall_tau,pagerank,,0.70039,0.723053,0.002058,0.000999,1000,
+kegg_hsa04151,jaccard,KEGG (directed),KEGG (undirected),jaccard,degree,10,1.0,0.034164,0.041468,0.000999,1000,
+kegg_hsa04151,jaccard,KEGG (directed),Reactome,jaccard,degree,10,0.0,,,,0,
+kegg_hsa04151,jaccard,KEGG (directed),STRING ≥0.400,jaccard,degree,10,0.0,0.01482,0.0267,1.0,1000,
+kegg_hsa04151,jaccard,KEGG (directed),STRING ≥0.700,jaccard,degree,10,0.0,0.012972,0.025699,1.0,1000,
+kegg_hsa04151,jaccard,KEGG (undirected),Reactome,jaccard,degree,10,0.0,,,,0,
+kegg_hsa04151,jaccard,KEGG (undirected),STRING ≥0.400,jaccard,degree,10,0.0,0.013675,0.027552,1.0,1000,
+kegg_hsa04151,jaccard,KEGG (undirected),STRING ≥0.700,jaccard,degree,10,0.0,0.015031,0.027904,1.0,1000,
+kegg_hsa04151,jaccard,Reactome,STRING ≥0.400,jaccard,degree,10,0.0,,,,0,
+kegg_hsa04151,jaccard,Reactome,STRING ≥0.700,jaccard,degree,10,0.0,,,,0,
+kegg_hsa04151,jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,degree,10,0.538462,0.015659,0.030128,0.000999,1000,
+kegg_hsa04151,jaccard,KEGG (directed),KEGG (undirected),jaccard,degree,20,1.0,0.068964,0.040412,0.000999,1000,
+kegg_hsa04151,jaccard,KEGG (directed),Reactome,jaccard,degree,20,0.0,,,,0,
+kegg_hsa04151,jaccard,KEGG (directed),STRING ≥0.400,jaccard,degree,20,0.0,0.030821,0.028014,0.393606,1000,
+kegg_hsa04151,jaccard,KEGG (directed),STRING ≥0.700,jaccard,degree,20,0.081081,0.027364,0.026589,0.067932,1000,
+kegg_hsa04151,jaccard,KEGG (undirected),Reactome,jaccard,degree,20,0.0,,,,0,
+kegg_hsa04151,jaccard,KEGG (undirected),STRING ≥0.400,jaccard,degree,20,0.0,0.029233,0.026977,0.404595,1000,
+kegg_hsa04151,jaccard,KEGG (undirected),STRING ≥0.700,jaccard,degree,20,0.081081,0.029449,0.025984,0.084915,1000,
+kegg_hsa04151,jaccard,Reactome,STRING ≥0.400,jaccard,degree,20,0.0,,,,0,
+kegg_hsa04151,jaccard,Reactome,STRING ≥0.700,jaccard,degree,20,0.0,,,,0,
+kegg_hsa04151,jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,degree,20,0.481481,0.029635,0.027113,0.000999,1000,
+kegg_hsa04151,jaccard,KEGG (directed),KEGG (undirected),jaccard,betweenness,10,0.538462,0.035776,0.042249,0.000999,1000,
+kegg_hsa04151,jaccard,KEGG (directed),Reactome,jaccard,betweenness,10,0.0,,,,0,
+kegg_hsa04151,jaccard,KEGG (directed),STRING ≥0.400,jaccard,betweenness,10,0.0,0.015015,0.028629,1.0,1000,
+kegg_hsa04151,jaccard,KEGG (directed),STRING ≥0.700,jaccard,betweenness,10,0.0,0.013405,0.026169,1.0,1000,
+kegg_hsa04151,jaccard,KEGG (undirected),Reactome,jaccard,betweenness,10,0.0,,,,0,
+kegg_hsa04151,jaccard,KEGG (undirected),STRING ≥0.400,jaccard,betweenness,10,0.0,0.014961,0.028567,1.0,1000,
+kegg_hsa04151,jaccard,KEGG (undirected),STRING ≥0.700,jaccard,betweenness,10,0.0,0.016616,0.029613,1.0,1000,
+kegg_hsa04151,jaccard,Reactome,STRING ≥0.400,jaccard,betweenness,10,0.0,,,,0,
+kegg_hsa04151,jaccard,Reactome,STRING ≥0.700,jaccard,betweenness,10,0.0,,,,0,
+kegg_hsa04151,jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,betweenness,10,0.538462,0.014636,0.029305,0.000999,1000,
+kegg_hsa04151,jaccard,KEGG (directed),KEGG (undirected),jaccard,betweenness,20,0.37931,0.069725,0.040724,0.000999,1000,
+kegg_hsa04151,jaccard,KEGG (directed),Reactome,jaccard,betweenness,20,0.0,,,,0,
+kegg_hsa04151,jaccard,KEGG (directed),STRING ≥0.400,jaccard,betweenness,20,0.025641,0.028302,0.02794,1.0,1000,
+kegg_hsa04151,jaccard,KEGG (directed),STRING ≥0.700,jaccard,betweenness,20,0.0,0.030834,0.028804,0.403596,1000,
+kegg_hsa04151,jaccard,KEGG (undirected),Reactome,jaccard,betweenness,20,0.0,,,,0,
+kegg_hsa04151,jaccard,KEGG (undirected),STRING ≥0.400,jaccard,betweenness,20,0.111111,0.028739,0.027156,0.023976,1000,
+kegg_hsa04151,jaccard,KEGG (undirected),STRING ≥0.700,jaccard,betweenness,20,0.081081,0.029393,0.028107,0.091908,1000,
+kegg_hsa04151,jaccard,Reactome,STRING ≥0.400,jaccard,betweenness,20,0.0,,,,0,
+kegg_hsa04151,jaccard,Reactome,STRING ≥0.700,jaccard,betweenness,20,0.0,,,,0,
+kegg_hsa04151,jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,betweenness,20,0.6,0.029317,0.026494,0.000999,1000,
+kegg_hsa04151,jaccard,KEGG (directed),KEGG (undirected),jaccard,eigenvector,10,1.0,0.035149,0.041721,0.000999,1000,
+kegg_hsa04151,jaccard,KEGG (directed),Reactome,jaccard,eigenvector,10,0.0,,,,0,
+kegg_hsa04151,jaccard,KEGG (directed),STRING ≥0.400,jaccard,eigenvector,10,0.0,0.014931,0.027937,1.0,1000,
+kegg_hsa04151,jaccard,KEGG (directed),STRING ≥0.700,jaccard,eigenvector,10,0.052632,0.015958,0.029947,0.257742,1000,
+kegg_hsa04151,jaccard,KEGG (undirected),Reactome,jaccard,eigenvector,10,0.0,,,,0,
+kegg_hsa04151,jaccard,KEGG (undirected),STRING ≥0.400,jaccard,eigenvector,10,0.0,0.013726,0.026449,1.0,1000,
+kegg_hsa04151,jaccard,KEGG (undirected),STRING ≥0.700,jaccard,eigenvector,10,0.052632,0.013732,0.026574,0.233766,1000,
+kegg_hsa04151,jaccard,Reactome,STRING ≥0.400,jaccard,eigenvector,10,0.0,,,,0,
+kegg_hsa04151,jaccard,Reactome,STRING ≥0.700,jaccard,eigenvector,10,0.0,,,,0,
+kegg_hsa04151,jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,eigenvector,10,0.428571,0.015804,0.030027,0.000999,1000,
+kegg_hsa04151,jaccard,KEGG (directed),KEGG (undirected),jaccard,eigenvector,20,1.0,0.068854,0.04055,0.000999,1000,
+kegg_hsa04151,jaccard,KEGG (directed),Reactome,jaccard,eigenvector,20,0.0,,,,0,
+kegg_hsa04151,jaccard,KEGG (directed),STRING ≥0.400,jaccard,eigenvector,20,0.0,0.029692,0.027179,0.394605,1000,
+kegg_hsa04151,jaccard,KEGG (directed),STRING ≥0.700,jaccard,eigenvector,20,0.212121,0.029854,0.027276,0.000999,1000,
+kegg_hsa04151,jaccard,KEGG (undirected),Reactome,jaccard,eigenvector,20,0.0,,,,0,
+kegg_hsa04151,jaccard,KEGG (undirected),STRING ≥0.400,jaccard,eigenvector,20,0.0,0.029405,0.02671,0.395604,1000,
+kegg_hsa04151,jaccard,KEGG (undirected),STRING ≥0.700,jaccard,eigenvector,20,0.212121,0.028802,0.027367,0.000999,1000,
+kegg_hsa04151,jaccard,Reactome,STRING ≥0.400,jaccard,eigenvector,20,0.0,,,,0,
+kegg_hsa04151,jaccard,Reactome,STRING ≥0.700,jaccard,eigenvector,20,0.0,,,,0,
+kegg_hsa04151,jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,eigenvector,20,0.481481,0.029906,0.027756,0.000999,1000,
+kegg_hsa04151,jaccard,KEGG (directed),KEGG (undirected),jaccard,pagerank,10,0.111111,0.032832,0.041417,0.124875,1000,
+kegg_hsa04151,jaccard,KEGG (directed),Reactome,jaccard,pagerank,10,0.0,,,,0,
+kegg_hsa04151,jaccard,KEGG (directed),STRING ≥0.400,jaccard,pagerank,10,0.111111,0.015991,0.029552,0.037962,1000,
+kegg_hsa04151,jaccard,KEGG (directed),STRING ≥0.700,jaccard,pagerank,10,0.111111,0.015934,0.029461,0.034965,1000,
+kegg_hsa04151,jaccard,KEGG (undirected),Reactome,jaccard,pagerank,10,0.0,,,,0,
+kegg_hsa04151,jaccard,KEGG (undirected),STRING ≥0.400,jaccard,pagerank,10,0.0,0.01354,0.026892,1.0,1000,
+kegg_hsa04151,jaccard,KEGG (undirected),STRING ≥0.700,jaccard,pagerank,10,0.0,0.01539,0.028928,1.0,1000,
+kegg_hsa04151,jaccard,Reactome,STRING ≥0.400,jaccard,pagerank,10,0.0,,,,0,
+kegg_hsa04151,jaccard,Reactome,STRING ≥0.700,jaccard,pagerank,10,0.0,,,,0,
+kegg_hsa04151,jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,pagerank,10,0.666667,0.014948,0.027237,0.000999,1000,
+kegg_hsa04151,jaccard,KEGG (directed),KEGG (undirected),jaccard,pagerank,20,0.142857,0.06943,0.041333,0.088911,1000,
+kegg_hsa04151,jaccard,KEGG (directed),Reactome,jaccard,pagerank,20,0.0,,,,0,
+kegg_hsa04151,jaccard,KEGG (directed),STRING ≥0.400,jaccard,pagerank,20,0.290323,0.029605,0.026986,0.000999,1000,
+kegg_hsa04151,jaccard,KEGG (directed),STRING ≥0.700,jaccard,pagerank,20,0.212121,0.029945,0.028032,0.000999,1000,
+kegg_hsa04151,jaccard,KEGG (undirected),Reactome,jaccard,pagerank,20,0.0,,,,0,
+kegg_hsa04151,jaccard,KEGG (undirected),STRING ≥0.400,jaccard,pagerank,20,0.025641,0.029186,0.027088,1.0,1000,
+kegg_hsa04151,jaccard,KEGG (undirected),STRING ≥0.700,jaccard,pagerank,20,0.052632,0.02905,0.027051,0.61039,1000,
+kegg_hsa04151,jaccard,Reactome,STRING ≥0.400,jaccard,pagerank,20,0.0,,,,0,
+kegg_hsa04151,jaccard,Reactome,STRING ≥0.700,jaccard,pagerank,20,0.0,,,,0,
+kegg_hsa04151,jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,pagerank,20,0.6,0.028705,0.026416,0.000999,1000,

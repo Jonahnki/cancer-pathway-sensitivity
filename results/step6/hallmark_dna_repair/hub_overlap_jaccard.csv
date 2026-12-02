@@ -1,0 +1,9 @@
+universe,scope,measure,k,db_a,db_b,jaccard,n_intersection,n_union,size_a,size_b,note
+hallmark_dna_repair,lcc_only,degree,10,STRING ≥0.400,STRING ≥0.700,0.333333,5,15,10,10,
+hallmark_dna_repair,lcc_only,degree,20,STRING ≥0.400,STRING ≥0.700,0.6,15,25,20,20,
+hallmark_dna_repair,lcc_only,betweenness,10,STRING ≥0.400,STRING ≥0.700,0.25,4,16,10,10,
+hallmark_dna_repair,lcc_only,betweenness,20,STRING ≥0.400,STRING ≥0.700,0.37931,11,29,20,20,
+hallmark_dna_repair,lcc_only,eigenvector,10,STRING ≥0.400,STRING ≥0.700,0.538462,7,13,10,10,
+hallmark_dna_repair,lcc_only,eigenvector,20,STRING ≥0.400,STRING ≥0.700,0.666667,16,24,20,20,
+hallmark_dna_repair,lcc_only,pagerank,10,STRING ≥0.400,STRING ≥0.700,0.333333,5,15,10,10,
+hallmark_dna_repair,lcc_only,pagerank,20,STRING ≥0.400,STRING ≥0.700,0.6,15,25,20,20,

@@ -1,0 +1,71 @@
+{
+  "step": "03_edge_composition_audit",
+  "timestamp": "2026-12-01T15:18:24.993002+00:00",
+  "gene_universes": [
+    "hallmark_pi3k",
+    "kegg_hsa04151",
+    "hallmark_dna_repair"
+  ],
+  "harmonised_categories": [
+    "curated-interaction",
+    "metabolic-linkage",
+    "regulatory",
+    "expression-association",
+    "literature-derived"
+  ],
+  "category_definitions": {
+    "curated-interaction": "Reactome reaction/complex co-participation, KEGG PPrel, STRING database/experiments/neighborhood/fusion channels",
+    "metabolic-linkage": "Reactome shared-metabolite reactions, KEGG ECrel/PCrel, STRING co-occurrence channel",
+    "regulatory": "KEGG GErel activation/inhibition, Reactome regulatory events where annotated",
+    "expression-association": "STRING coexpression channel",
+    "literature-derived": "STRING textmining channel, Reactome literature-evidence-tagged edges"
+  },
+  "chi_squared_tests": [
+    {
+      "note": "fewer than 2 non-zero categories \u2014 chi-squared not applicable"
+    },
+    {
+      "gene_universe": "kegg_hsa04151",
+      "databases": [
+        "KEGG",
+        "Reactome",
+        "STRING"
+      ],
+      "categories_tested": [
+        "curated-interaction",
+        "regulatory"
+      ],
+      "contingency_table": [
+        [
+          1075,
+          24
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          11944,
+          0
+        ]
+      ],
+      "chi2": 261.3362,
+      "p_value": 1.7847335593910865e-57,
+      "dof": 2,
+      "interpretation": "Evidence-class distributions differ significantly across databases"
+    },
+    {
+      "note": "fewer than 2 databases \u2014 chi-squared not applicable"
+    }
+  ],
+  "note": "Categories are not mutually exclusive \u2014 a single edge may belong to \u22651 category, so per-database fractions can sum to >1.0.  The chi-squared test uses raw counts (each edge counted once per category it belongs to).",
+  "files": [
+    "edge_composition_table.csv",
+    "pairwise_jsd_composition.csv",
+    "step3_summary.json",
+    "composition_pivot_hallmark_pi3k.csv",
+    "string_threshold_composition.csv",
+    "composition_pivot_kegg_hsa04151.csv",
+    "composition_pivot_hallmark_dna_repair.csv"
+  ]
+}

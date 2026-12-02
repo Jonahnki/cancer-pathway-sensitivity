@@ -1,0 +1,3066 @@
+gene_universe,network,gene,degree_total,in_degree,out_degree
+hallmark_pi3k,Reactome,ACACA,0,,
+hallmark_pi3k,Reactome,ACTR2,0,,
+hallmark_pi3k,Reactome,ACTR3,0,,
+hallmark_pi3k,Reactome,ADCY2,0,,
+hallmark_pi3k,Reactome,AKT1,0,,
+hallmark_pi3k,Reactome,AKT1S1,0,,
+hallmark_pi3k,Reactome,AP2M1,0,,
+hallmark_pi3k,Reactome,ARF1,0,,
+hallmark_pi3k,Reactome,ARHGDIA,0,,
+hallmark_pi3k,Reactome,ARPC3,0,,
+hallmark_pi3k,Reactome,ATF1,0,,
+hallmark_pi3k,Reactome,CAB39,0,,
+hallmark_pi3k,Reactome,CAB39L,0,,
+hallmark_pi3k,Reactome,CALR,0,,
+hallmark_pi3k,Reactome,CAMK4,0,,
+hallmark_pi3k,Reactome,CDK1,0,,
+hallmark_pi3k,Reactome,CDK2,0,,
+hallmark_pi3k,Reactome,CDK4,0,,
+hallmark_pi3k,Reactome,CDKN1A,0,,
+hallmark_pi3k,Reactome,CDKN1B,0,,
+hallmark_pi3k,Reactome,CFL1,0,,
+hallmark_pi3k,Reactome,CLTC,0,,
+hallmark_pi3k,Reactome,CSNK2B,0,,
+hallmark_pi3k,Reactome,CXCR4,0,,
+hallmark_pi3k,Reactome,DAPP1,0,,
+hallmark_pi3k,Reactome,DDIT3,0,,
+hallmark_pi3k,Reactome,DUSP3,0,,
+hallmark_pi3k,Reactome,E2F1,0,,
+hallmark_pi3k,Reactome,ECSIT,0,,
+hallmark_pi3k,Reactome,EGFR,0,,
+hallmark_pi3k,Reactome,EIF4E,0,,
+hallmark_pi3k,Reactome,FASLG,0,,
+hallmark_pi3k,Reactome,FGF17,0,,
+hallmark_pi3k,Reactome,FGF22,0,,
+hallmark_pi3k,Reactome,FGF6,0,,
+hallmark_pi3k,Reactome,GNA14,0,,
+hallmark_pi3k,Reactome,GNGT1,0,,
+hallmark_pi3k,Reactome,GRB2,0,,
+hallmark_pi3k,Reactome,GRK2,0,,
+hallmark_pi3k,Reactome,GSK3B,0,,
+hallmark_pi3k,Reactome,HRAS,0,,
+hallmark_pi3k,Reactome,HSP90B1,0,,
+hallmark_pi3k,Reactome,IL2RG,0,,
+hallmark_pi3k,Reactome,IL4,0,,
+hallmark_pi3k,Reactome,IRAK4,0,,
+hallmark_pi3k,Reactome,ITPR2,0,,
+hallmark_pi3k,Reactome,LCK,0,,
+hallmark_pi3k,Reactome,MAP2K3,0,,
+hallmark_pi3k,Reactome,MAP2K6,0,,
+hallmark_pi3k,Reactome,MAP3K7,0,,
+hallmark_pi3k,Reactome,MAPK1,0,,
+hallmark_pi3k,Reactome,MAPK10,0,,
+hallmark_pi3k,Reactome,MAPK8,0,,
+hallmark_pi3k,Reactome,MAPK9,0,,
+hallmark_pi3k,Reactome,MAPKAP1,0,,
+hallmark_pi3k,Reactome,MKNK1,0,,
+hallmark_pi3k,Reactome,MKNK2,0,,
+hallmark_pi3k,Reactome,MYD88,0,,
+hallmark_pi3k,Reactome,NCK1,0,,
+hallmark_pi3k,Reactome,NFKBIB,0,,
+hallmark_pi3k,Reactome,NGF,0,,
+hallmark_pi3k,Reactome,NOD1,0,,
+hallmark_pi3k,Reactome,PAK4,0,,
+hallmark_pi3k,Reactome,PDK1,0,,
+hallmark_pi3k,Reactome,PFN1,0,,
+hallmark_pi3k,Reactome,PIK3R3,0,,
+hallmark_pi3k,Reactome,PIKFYVE,0,,
+hallmark_pi3k,Reactome,PIN1,0,,
+hallmark_pi3k,Reactome,PITX2,0,,
+hallmark_pi3k,Reactome,PLA2G12A,0,,
+hallmark_pi3k,Reactome,PLCB1,0,,
+hallmark_pi3k,Reactome,PLCG1,0,,
+hallmark_pi3k,Reactome,PPP1CA,0,,
+hallmark_pi3k,Reactome,PPP2R1B,0,,
+hallmark_pi3k,Reactome,PRKAA2,0,,
+hallmark_pi3k,Reactome,PRKAG1,0,,
+hallmark_pi3k,Reactome,PRKAR2A,0,,
+hallmark_pi3k,Reactome,PRKCB,0,,
+hallmark_pi3k,Reactome,PTEN,0,,
+hallmark_pi3k,Reactome,PTPN11,0,,
+hallmark_pi3k,Reactome,RAC1,0,,
+hallmark_pi3k,Reactome,RAF1,0,,
+hallmark_pi3k,Reactome,RALB,0,,
+hallmark_pi3k,Reactome,RIPK1,0,,
+hallmark_pi3k,Reactome,RIT1,0,,
+hallmark_pi3k,Reactome,RPS6KA1,0,,
+hallmark_pi3k,Reactome,RPS6KA3,0,,
+hallmark_pi3k,Reactome,RPTOR,0,,
+hallmark_pi3k,Reactome,SFN,0,,
+hallmark_pi3k,Reactome,SLA,0,,
+hallmark_pi3k,Reactome,SLC2A1,0,,
+hallmark_pi3k,Reactome,SMAD2,0,,
+hallmark_pi3k,Reactome,SQSTM1,0,,
+hallmark_pi3k,Reactome,STAT2,0,,
+hallmark_pi3k,Reactome,TBK1,0,,
+hallmark_pi3k,Reactome,THEM4,0,,
+hallmark_pi3k,Reactome,TIAM1,0,,
+hallmark_pi3k,Reactome,TNFRSF1A,0,,
+hallmark_pi3k,Reactome,TRAF2,0,,
+hallmark_pi3k,Reactome,TRIB3,0,,
+hallmark_pi3k,Reactome,TSC2,0,,
+hallmark_pi3k,Reactome,UBE2D3,0,,
+hallmark_pi3k,Reactome,UBE2N,0,,
+hallmark_pi3k,Reactome,VAV3,0,,
+hallmark_pi3k,Reactome,YWHAB,0,,
+hallmark_pi3k,KEGG (directed),ACACA,0,0,0
+hallmark_pi3k,KEGG (directed),ACTR2,0,0,0
+hallmark_pi3k,KEGG (directed),ACTR3,0,0,0
+hallmark_pi3k,KEGG (directed),ADCY2,0,0,0
+hallmark_pi3k,KEGG (directed),AKT1,0,0,0
+hallmark_pi3k,KEGG (directed),AKT1S1,0,0,0
+hallmark_pi3k,KEGG (directed),AP2M1,0,0,0
+hallmark_pi3k,KEGG (directed),ARF1,0,0,0
+hallmark_pi3k,KEGG (directed),ARHGDIA,0,0,0
+hallmark_pi3k,KEGG (directed),ARPC3,0,0,0
+hallmark_pi3k,KEGG (directed),ATF1,0,0,0
+hallmark_pi3k,KEGG (directed),CAB39,0,0,0
+hallmark_pi3k,KEGG (directed),CAB39L,0,0,0
+hallmark_pi3k,KEGG (directed),CALR,0,0,0
+hallmark_pi3k,KEGG (directed),CAMK4,0,0,0
+hallmark_pi3k,KEGG (directed),CDK1,0,0,0
+hallmark_pi3k,KEGG (directed),CDK2,0,0,0
+hallmark_pi3k,KEGG (directed),CDK4,0,0,0
+hallmark_pi3k,KEGG (directed),CDKN1A,0,0,0
+hallmark_pi3k,KEGG (directed),CDKN1B,0,0,0
+hallmark_pi3k,KEGG (directed),CFL1,0,0,0
+hallmark_pi3k,KEGG (directed),CLTC,0,0,0
+hallmark_pi3k,KEGG (directed),CSNK2B,0,0,0
+hallmark_pi3k,KEGG (directed),CXCR4,0,0,0
+hallmark_pi3k,KEGG (directed),DAPP1,0,0,0
+hallmark_pi3k,KEGG (directed),DDIT3,0,0,0
+hallmark_pi3k,KEGG (directed),DUSP3,0,0,0
+hallmark_pi3k,KEGG (directed),E2F1,0,0,0
+hallmark_pi3k,KEGG (directed),ECSIT,0,0,0
+hallmark_pi3k,KEGG (directed),EGFR,0,0,0
+hallmark_pi3k,KEGG (directed),EIF4E,0,0,0
+hallmark_pi3k,KEGG (directed),FASLG,0,0,0
+hallmark_pi3k,KEGG (directed),FGF17,0,0,0
+hallmark_pi3k,KEGG (directed),FGF22,0,0,0
+hallmark_pi3k,KEGG (directed),FGF6,0,0,0
+hallmark_pi3k,KEGG (directed),GNA14,0,0,0
+hallmark_pi3k,KEGG (directed),GNGT1,0,0,0
+hallmark_pi3k,KEGG (directed),GRB2,0,0,0
+hallmark_pi3k,KEGG (directed),GRK2,0,0,0
+hallmark_pi3k,KEGG (directed),GSK3B,0,0,0
+hallmark_pi3k,KEGG (directed),HRAS,2,0,2
+hallmark_pi3k,KEGG (directed),HSP90B1,0,0,0
+hallmark_pi3k,KEGG (directed),IL2RG,0,0,0
+hallmark_pi3k,KEGG (directed),IL4,0,0,0
+hallmark_pi3k,KEGG (directed),IRAK4,0,0,0
+hallmark_pi3k,KEGG (directed),ITPR2,0,0,0
+hallmark_pi3k,KEGG (directed),LCK,0,0,0
+hallmark_pi3k,KEGG (directed),MAP2K3,0,0,0
+hallmark_pi3k,KEGG (directed),MAP2K6,0,0,0
+hallmark_pi3k,KEGG (directed),MAP3K7,0,0,0
+hallmark_pi3k,KEGG (directed),MAPK1,0,0,0
+hallmark_pi3k,KEGG (directed),MAPK10,0,0,0
+hallmark_pi3k,KEGG (directed),MAPK8,0,0,0
+hallmark_pi3k,KEGG (directed),MAPK9,0,0,0
+hallmark_pi3k,KEGG (directed),MAPKAP1,0,0,0
+hallmark_pi3k,KEGG (directed),MKNK1,0,0,0
+hallmark_pi3k,KEGG (directed),MKNK2,0,0,0
+hallmark_pi3k,KEGG (directed),MYD88,0,0,0
+hallmark_pi3k,KEGG (directed),NCK1,0,0,0
+hallmark_pi3k,KEGG (directed),NFKBIB,0,0,0
+hallmark_pi3k,KEGG (directed),NGF,0,0,0
+hallmark_pi3k,KEGG (directed),NOD1,0,0,0
+hallmark_pi3k,KEGG (directed),PAK4,0,0,0
+hallmark_pi3k,KEGG (directed),PDK1,0,0,0
+hallmark_pi3k,KEGG (directed),PFN1,0,0,0
+hallmark_pi3k,KEGG (directed),PIK3R3,2,2,0
+hallmark_pi3k,KEGG (directed),PIKFYVE,0,0,0
+hallmark_pi3k,KEGG (directed),PIN1,0,0,0
+hallmark_pi3k,KEGG (directed),PITX2,0,0,0
+hallmark_pi3k,KEGG (directed),PLA2G12A,0,0,0
+hallmark_pi3k,KEGG (directed),PLCB1,0,0,0
+hallmark_pi3k,KEGG (directed),PLCG1,0,0,0
+hallmark_pi3k,KEGG (directed),PPP1CA,0,0,0
+hallmark_pi3k,KEGG (directed),PPP2R1B,0,0,0
+hallmark_pi3k,KEGG (directed),PRKAA2,0,0,0
+hallmark_pi3k,KEGG (directed),PRKAG1,0,0,0
+hallmark_pi3k,KEGG (directed),PRKAR2A,0,0,0
+hallmark_pi3k,KEGG (directed),PRKCB,0,0,0
+hallmark_pi3k,KEGG (directed),PTEN,0,0,0
+hallmark_pi3k,KEGG (directed),PTPN11,0,0,0
+hallmark_pi3k,KEGG (directed),RAC1,1,0,1
+hallmark_pi3k,KEGG (directed),RAF1,1,1,0
+hallmark_pi3k,KEGG (directed),RALB,0,0,0
+hallmark_pi3k,KEGG (directed),RIPK1,0,0,0
+hallmark_pi3k,KEGG (directed),RIT1,0,0,0
+hallmark_pi3k,KEGG (directed),RPS6KA1,0,0,0
+hallmark_pi3k,KEGG (directed),RPS6KA3,0,0,0
+hallmark_pi3k,KEGG (directed),RPTOR,0,0,0
+hallmark_pi3k,KEGG (directed),SFN,0,0,0
+hallmark_pi3k,KEGG (directed),SLA,0,0,0
+hallmark_pi3k,KEGG (directed),SLC2A1,0,0,0
+hallmark_pi3k,KEGG (directed),SMAD2,0,0,0
+hallmark_pi3k,KEGG (directed),SQSTM1,0,0,0
+hallmark_pi3k,KEGG (directed),STAT2,0,0,0
+hallmark_pi3k,KEGG (directed),TBK1,0,0,0
+hallmark_pi3k,KEGG (directed),THEM4,0,0,0
+hallmark_pi3k,KEGG (directed),TIAM1,0,0,0
+hallmark_pi3k,KEGG (directed),TNFRSF1A,0,0,0
+hallmark_pi3k,KEGG (directed),TRAF2,0,0,0
+hallmark_pi3k,KEGG (directed),TRIB3,0,0,0
+hallmark_pi3k,KEGG (directed),TSC2,0,0,0
+hallmark_pi3k,KEGG (directed),UBE2D3,0,0,0
+hallmark_pi3k,KEGG (directed),UBE2N,0,0,0
+hallmark_pi3k,KEGG (directed),VAV3,0,0,0
+hallmark_pi3k,KEGG (directed),YWHAB,0,0,0
+hallmark_pi3k,KEGG (undirected),ACACA,0,,
+hallmark_pi3k,KEGG (undirected),ACTR2,0,,
+hallmark_pi3k,KEGG (undirected),ACTR3,0,,
+hallmark_pi3k,KEGG (undirected),ADCY2,0,,
+hallmark_pi3k,KEGG (undirected),AKT1,0,,
+hallmark_pi3k,KEGG (undirected),AKT1S1,0,,
+hallmark_pi3k,KEGG (undirected),AP2M1,0,,
+hallmark_pi3k,KEGG (undirected),ARF1,0,,
+hallmark_pi3k,KEGG (undirected),ARHGDIA,0,,
+hallmark_pi3k,KEGG (undirected),ARPC3,0,,
+hallmark_pi3k,KEGG (undirected),ATF1,0,,
+hallmark_pi3k,KEGG (undirected),CAB39,0,,
+hallmark_pi3k,KEGG (undirected),CAB39L,0,,
+hallmark_pi3k,KEGG (undirected),CALR,0,,
+hallmark_pi3k,KEGG (undirected),CAMK4,0,,
+hallmark_pi3k,KEGG (undirected),CDK1,0,,
+hallmark_pi3k,KEGG (undirected),CDK2,0,,
+hallmark_pi3k,KEGG (undirected),CDK4,0,,
+hallmark_pi3k,KEGG (undirected),CDKN1A,0,,
+hallmark_pi3k,KEGG (undirected),CDKN1B,0,,
+hallmark_pi3k,KEGG (undirected),CFL1,0,,
+hallmark_pi3k,KEGG (undirected),CLTC,0,,
+hallmark_pi3k,KEGG (undirected),CSNK2B,0,,
+hallmark_pi3k,KEGG (undirected),CXCR4,0,,
+hallmark_pi3k,KEGG (undirected),DAPP1,0,,
+hallmark_pi3k,KEGG (undirected),DDIT3,0,,
+hallmark_pi3k,KEGG (undirected),DUSP3,0,,
+hallmark_pi3k,KEGG (undirected),E2F1,0,,
+hallmark_pi3k,KEGG (undirected),ECSIT,0,,
+hallmark_pi3k,KEGG (undirected),EGFR,0,,
+hallmark_pi3k,KEGG (undirected),EIF4E,0,,
+hallmark_pi3k,KEGG (undirected),FASLG,0,,
+hallmark_pi3k,KEGG (undirected),FGF17,0,,
+hallmark_pi3k,KEGG (undirected),FGF22,0,,
+hallmark_pi3k,KEGG (undirected),FGF6,0,,
+hallmark_pi3k,KEGG (undirected),GNA14,0,,
+hallmark_pi3k,KEGG (undirected),GNGT1,0,,
+hallmark_pi3k,KEGG (undirected),GRB2,0,,
+hallmark_pi3k,KEGG (undirected),GRK2,0,,
+hallmark_pi3k,KEGG (undirected),GSK3B,0,,
+hallmark_pi3k,KEGG (undirected),HRAS,2,,
+hallmark_pi3k,KEGG (undirected),HSP90B1,0,,
+hallmark_pi3k,KEGG (undirected),IL2RG,0,,
+hallmark_pi3k,KEGG (undirected),IL4,0,,
+hallmark_pi3k,KEGG (undirected),IRAK4,0,,
+hallmark_pi3k,KEGG (undirected),ITPR2,0,,
+hallmark_pi3k,KEGG (undirected),LCK,0,,
+hallmark_pi3k,KEGG (undirected),MAP2K3,0,,
+hallmark_pi3k,KEGG (undirected),MAP2K6,0,,
+hallmark_pi3k,KEGG (undirected),MAP3K7,0,,
+hallmark_pi3k,KEGG (undirected),MAPK1,0,,
+hallmark_pi3k,KEGG (undirected),MAPK10,0,,
+hallmark_pi3k,KEGG (undirected),MAPK8,0,,
+hallmark_pi3k,KEGG (undirected),MAPK9,0,,
+hallmark_pi3k,KEGG (undirected),MAPKAP1,0,,
+hallmark_pi3k,KEGG (undirected),MKNK1,0,,
+hallmark_pi3k,KEGG (undirected),MKNK2,0,,
+hallmark_pi3k,KEGG (undirected),MYD88,0,,
+hallmark_pi3k,KEGG (undirected),NCK1,0,,
+hallmark_pi3k,KEGG (undirected),NFKBIB,0,,
+hallmark_pi3k,KEGG (undirected),NGF,0,,
+hallmark_pi3k,KEGG (undirected),NOD1,0,,
+hallmark_pi3k,KEGG (undirected),PAK4,0,,
+hallmark_pi3k,KEGG (undirected),PDK1,0,,
+hallmark_pi3k,KEGG (undirected),PFN1,0,,
+hallmark_pi3k,KEGG (undirected),PIK3R3,2,,
+hallmark_pi3k,KEGG (undirected),PIKFYVE,0,,
+hallmark_pi3k,KEGG (undirected),PIN1,0,,
+hallmark_pi3k,KEGG (undirected),PITX2,0,,
+hallmark_pi3k,KEGG (undirected),PLA2G12A,0,,
+hallmark_pi3k,KEGG (undirected),PLCB1,0,,
+hallmark_pi3k,KEGG (undirected),PLCG1,0,,
+hallmark_pi3k,KEGG (undirected),PPP1CA,0,,
+hallmark_pi3k,KEGG (undirected),PPP2R1B,0,,
+hallmark_pi3k,KEGG (undirected),PRKAA2,0,,
+hallmark_pi3k,KEGG (undirected),PRKAG1,0,,
+hallmark_pi3k,KEGG (undirected),PRKAR2A,0,,
+hallmark_pi3k,KEGG (undirected),PRKCB,0,,
+hallmark_pi3k,KEGG (undirected),PTEN,0,,
+hallmark_pi3k,KEGG (undirected),PTPN11,0,,
+hallmark_pi3k,KEGG (undirected),RAC1,1,,
+hallmark_pi3k,KEGG (undirected),RAF1,1,,
+hallmark_pi3k,KEGG (undirected),RALB,0,,
+hallmark_pi3k,KEGG (undirected),RIPK1,0,,
+hallmark_pi3k,KEGG (undirected),RIT1,0,,
+hallmark_pi3k,KEGG (undirected),RPS6KA1,0,,
+hallmark_pi3k,KEGG (undirected),RPS6KA3,0,,
+hallmark_pi3k,KEGG (undirected),RPTOR,0,,
+hallmark_pi3k,KEGG (undirected),SFN,0,,
+hallmark_pi3k,KEGG (undirected),SLA,0,,
+hallmark_pi3k,KEGG (undirected),SLC2A1,0,,
+hallmark_pi3k,KEGG (undirected),SMAD2,0,,
+hallmark_pi3k,KEGG (undirected),SQSTM1,0,,
+hallmark_pi3k,KEGG (undirected),STAT2,0,,
+hallmark_pi3k,KEGG (undirected),TBK1,0,,
+hallmark_pi3k,KEGG (undirected),THEM4,0,,
+hallmark_pi3k,KEGG (undirected),TIAM1,0,,
+hallmark_pi3k,KEGG (undirected),TNFRSF1A,0,,
+hallmark_pi3k,KEGG (undirected),TRAF2,0,,
+hallmark_pi3k,KEGG (undirected),TRIB3,0,,
+hallmark_pi3k,KEGG (undirected),TSC2,0,,
+hallmark_pi3k,KEGG (undirected),UBE2D3,0,,
+hallmark_pi3k,KEGG (undirected),UBE2N,0,,
+hallmark_pi3k,KEGG (undirected),VAV3,0,,
+hallmark_pi3k,KEGG (undirected),YWHAB,0,,
+hallmark_pi3k,STRING ≥0.400,ACACA,10,,
+hallmark_pi3k,STRING ≥0.400,ACTR2,12,,
+hallmark_pi3k,STRING ≥0.400,ACTR3,10,,
+hallmark_pi3k,STRING ≥0.400,ADCY2,6,,
+hallmark_pi3k,STRING ≥0.400,AKT1,69,,
+hallmark_pi3k,STRING ≥0.400,AKT1S1,16,,
+hallmark_pi3k,STRING ≥0.400,AP2M1,9,,
+hallmark_pi3k,STRING ≥0.400,ARF1,7,,
+hallmark_pi3k,STRING ≥0.400,ARHGDIA,15,,
+hallmark_pi3k,STRING ≥0.400,ARPC3,10,,
+hallmark_pi3k,STRING ≥0.400,ATF1,4,,
+hallmark_pi3k,STRING ≥0.400,CAB39,4,,
+hallmark_pi3k,STRING ≥0.400,CAB39L,3,,
+hallmark_pi3k,STRING ≥0.400,CALR,12,,
+hallmark_pi3k,STRING ≥0.400,CAMK4,4,,
+hallmark_pi3k,STRING ≥0.400,CDK1,18,,
+hallmark_pi3k,STRING ≥0.400,CDK2,17,,
+hallmark_pi3k,STRING ≥0.400,CDK4,17,,
+hallmark_pi3k,STRING ≥0.400,CDKN1A,20,,
+hallmark_pi3k,STRING ≥0.400,CDKN1B,22,,
+hallmark_pi3k,STRING ≥0.400,CFL1,19,,
+hallmark_pi3k,STRING ≥0.400,CLTC,24,,
+hallmark_pi3k,STRING ≥0.400,CSNK2B,9,,
+hallmark_pi3k,STRING ≥0.400,CXCR4,23,,
+hallmark_pi3k,STRING ≥0.400,DAPP1,3,,
+hallmark_pi3k,STRING ≥0.400,DDIT3,11,,
+hallmark_pi3k,STRING ≥0.400,DUSP3,5,,
+hallmark_pi3k,STRING ≥0.400,E2F1,14,,
+hallmark_pi3k,STRING ≥0.400,ECSIT,4,,
+hallmark_pi3k,STRING ≥0.400,EGFR,55,,
+hallmark_pi3k,STRING ≥0.400,EIF4E,17,,
+hallmark_pi3k,STRING ≥0.400,FASLG,16,,
+hallmark_pi3k,STRING ≥0.400,FGF17,15,,
+hallmark_pi3k,STRING ≥0.400,FGF22,15,,
+hallmark_pi3k,STRING ≥0.400,FGF6,15,,
+hallmark_pi3k,STRING ≥0.400,GNA14,7,,
+hallmark_pi3k,STRING ≥0.400,GNGT1,17,,
+hallmark_pi3k,STRING ≥0.400,GRB2,39,,
+hallmark_pi3k,STRING ≥0.400,GRK2,8,,
+hallmark_pi3k,STRING ≥0.400,GSK3B,45,,
+hallmark_pi3k,STRING ≥0.400,HRAS,36,,
+hallmark_pi3k,STRING ≥0.400,HSP90B1,7,,
+hallmark_pi3k,STRING ≥0.400,IL2RG,6,,
+hallmark_pi3k,STRING ≥0.400,IL4,21,,
+hallmark_pi3k,STRING ≥0.400,IRAK4,9,,
+hallmark_pi3k,STRING ≥0.400,ITPR2,8,,
+hallmark_pi3k,STRING ≥0.400,LCK,23,,
+hallmark_pi3k,STRING ≥0.400,MAP2K3,15,,
+hallmark_pi3k,STRING ≥0.400,MAP2K6,11,,
+hallmark_pi3k,STRING ≥0.400,MAP3K7,20,,
+hallmark_pi3k,STRING ≥0.400,MAPK1,48,,
+hallmark_pi3k,STRING ≥0.400,MAPK10,3,,
+hallmark_pi3k,STRING ≥0.400,MAPK8,33,,
+hallmark_pi3k,STRING ≥0.400,MAPK9,18,,
+hallmark_pi3k,STRING ≥0.400,MAPKAP1,14,,
+hallmark_pi3k,STRING ≥0.400,MKNK1,3,,
+hallmark_pi3k,STRING ≥0.400,MKNK2,5,,
+hallmark_pi3k,STRING ≥0.400,MYD88,27,,
+hallmark_pi3k,STRING ≥0.400,NCK1,16,,
+hallmark_pi3k,STRING ≥0.400,NFKBIB,8,,
+hallmark_pi3k,STRING ≥0.400,NGF,21,,
+hallmark_pi3k,STRING ≥0.400,NOD1,13,,
+hallmark_pi3k,STRING ≥0.400,PAK4,10,,
+hallmark_pi3k,STRING ≥0.400,PDK1,6,,
+hallmark_pi3k,STRING ≥0.400,PFN1,16,,
+hallmark_pi3k,STRING ≥0.400,PIK3R3,23,,
+hallmark_pi3k,STRING ≥0.400,PIKFYVE,8,,
+hallmark_pi3k,STRING ≥0.400,PIN1,8,,
+hallmark_pi3k,STRING ≥0.400,PITX2,0,,
+hallmark_pi3k,STRING ≥0.400,PLA2G12A,1,,
+hallmark_pi3k,STRING ≥0.400,PLCB1,14,,
+hallmark_pi3k,STRING ≥0.400,PLCG1,25,,
+hallmark_pi3k,STRING ≥0.400,PPP1CA,26,,
+hallmark_pi3k,STRING ≥0.400,PPP2R1B,14,,
+hallmark_pi3k,STRING ≥0.400,PRKAA2,14,,
+hallmark_pi3k,STRING ≥0.400,PRKAG1,10,,
+hallmark_pi3k,STRING ≥0.400,PRKAR2A,7,,
+hallmark_pi3k,STRING ≥0.400,PRKCB,24,,
+hallmark_pi3k,STRING ≥0.400,PTEN,47,,
+hallmark_pi3k,STRING ≥0.400,PTPN11,29,,
+hallmark_pi3k,STRING ≥0.400,RAC1,31,,
+hallmark_pi3k,STRING ≥0.400,RAF1,21,,
+hallmark_pi3k,STRING ≥0.400,RALB,6,,
+hallmark_pi3k,STRING ≥0.400,RIPK1,15,,
+hallmark_pi3k,STRING ≥0.400,RIT1,4,,
+hallmark_pi3k,STRING ≥0.400,RPS6KA1,22,,
+hallmark_pi3k,STRING ≥0.400,RPS6KA3,19,,
+hallmark_pi3k,STRING ≥0.400,RPTOR,24,,
+hallmark_pi3k,STRING ≥0.400,SFN,15,,
+hallmark_pi3k,STRING ≥0.400,SLA,3,,
+hallmark_pi3k,STRING ≥0.400,SLC2A1,11,,
+hallmark_pi3k,STRING ≥0.400,SMAD2,21,,
+hallmark_pi3k,STRING ≥0.400,SQSTM1,31,,
+hallmark_pi3k,STRING ≥0.400,STAT2,7,,
+hallmark_pi3k,STRING ≥0.400,TBK1,19,,
+hallmark_pi3k,STRING ≥0.400,THEM4,5,,
+hallmark_pi3k,STRING ≥0.400,TIAM1,9,,
+hallmark_pi3k,STRING ≥0.400,TNFRSF1A,23,,
+hallmark_pi3k,STRING ≥0.400,TRAF2,25,,
+hallmark_pi3k,STRING ≥0.400,TRIB3,7,,
+hallmark_pi3k,STRING ≥0.400,TSC2,29,,
+hallmark_pi3k,STRING ≥0.400,UBE2D3,8,,
+hallmark_pi3k,STRING ≥0.400,UBE2N,19,,
+hallmark_pi3k,STRING ≥0.400,VAV3,9,,
+hallmark_pi3k,STRING ≥0.400,YWHAB,32,,
+hallmark_pi3k,STRING ≥0.700,ACACA,2,,
+hallmark_pi3k,STRING ≥0.700,ACTR2,7,,
+hallmark_pi3k,STRING ≥0.700,ACTR3,3,,
+hallmark_pi3k,STRING ≥0.700,ADCY2,3,,
+hallmark_pi3k,STRING ≥0.700,AKT1,39,,
+hallmark_pi3k,STRING ≥0.700,AKT1S1,9,,
+hallmark_pi3k,STRING ≥0.700,AP2M1,2,,
+hallmark_pi3k,STRING ≥0.700,ARF1,1,,
+hallmark_pi3k,STRING ≥0.700,ARHGDIA,5,,
+hallmark_pi3k,STRING ≥0.700,ARPC3,3,,
+hallmark_pi3k,STRING ≥0.700,ATF1,1,,
+hallmark_pi3k,STRING ≥0.700,CAB39,3,,
+hallmark_pi3k,STRING ≥0.700,CAB39L,3,,
+hallmark_pi3k,STRING ≥0.700,CALR,1,,
+hallmark_pi3k,STRING ≥0.700,CAMK4,2,,
+hallmark_pi3k,STRING ≥0.700,CDK1,13,,
+hallmark_pi3k,STRING ≥0.700,CDK2,5,,
+hallmark_pi3k,STRING ≥0.700,CDK4,10,,
+hallmark_pi3k,STRING ≥0.700,CDKN1A,9,,
+hallmark_pi3k,STRING ≥0.700,CDKN1B,12,,
+hallmark_pi3k,STRING ≥0.700,CFL1,4,,
+hallmark_pi3k,STRING ≥0.700,CLTC,6,,
+hallmark_pi3k,STRING ≥0.700,CSNK2B,4,,
+hallmark_pi3k,STRING ≥0.700,CXCR4,4,,
+hallmark_pi3k,STRING ≥0.700,DAPP1,2,,
+hallmark_pi3k,STRING ≥0.700,DDIT3,2,,
+hallmark_pi3k,STRING ≥0.700,DUSP3,4,,
+hallmark_pi3k,STRING ≥0.700,E2F1,7,,
+hallmark_pi3k,STRING ≥0.700,ECSIT,0,,
+hallmark_pi3k,STRING ≥0.700,EGFR,32,,
+hallmark_pi3k,STRING ≥0.700,EIF4E,7,,
+hallmark_pi3k,STRING ≥0.700,FASLG,6,,
+hallmark_pi3k,STRING ≥0.700,FGF17,2,,
+hallmark_pi3k,STRING ≥0.700,FGF22,1,,
+hallmark_pi3k,STRING ≥0.700,FGF6,1,,
+hallmark_pi3k,STRING ≥0.700,GNA14,3,,
+hallmark_pi3k,STRING ≥0.700,GNGT1,3,,
+hallmark_pi3k,STRING ≥0.700,GRB2,17,,
+hallmark_pi3k,STRING ≥0.700,GRK2,3,,
+hallmark_pi3k,STRING ≥0.700,GSK3B,12,,
+hallmark_pi3k,STRING ≥0.700,HRAS,18,,
+hallmark_pi3k,STRING ≥0.700,HSP90B1,4,,
+hallmark_pi3k,STRING ≥0.700,IL2RG,2,,
+hallmark_pi3k,STRING ≥0.700,IL4,3,,
+hallmark_pi3k,STRING ≥0.700,IRAK4,5,,
+hallmark_pi3k,STRING ≥0.700,ITPR2,3,,
+hallmark_pi3k,STRING ≥0.700,LCK,10,,
+hallmark_pi3k,STRING ≥0.700,MAP2K3,9,,
+hallmark_pi3k,STRING ≥0.700,MAP2K6,8,,
+hallmark_pi3k,STRING ≥0.700,MAP3K7,16,,
+hallmark_pi3k,STRING ≥0.700,MAPK1,26,,
+hallmark_pi3k,STRING ≥0.700,MAPK10,3,,
+hallmark_pi3k,STRING ≥0.700,MAPK8,17,,
+hallmark_pi3k,STRING ≥0.700,MAPK9,12,,
+hallmark_pi3k,STRING ≥0.700,MAPKAP1,7,,
+hallmark_pi3k,STRING ≥0.700,MKNK1,3,,
+hallmark_pi3k,STRING ≥0.700,MKNK2,3,,
+hallmark_pi3k,STRING ≥0.700,MYD88,9,,
+hallmark_pi3k,STRING ≥0.700,NCK1,7,,
+hallmark_pi3k,STRING ≥0.700,NFKBIB,2,,
+hallmark_pi3k,STRING ≥0.700,NGF,5,,
+hallmark_pi3k,STRING ≥0.700,NOD1,1,,
+hallmark_pi3k,STRING ≥0.700,PAK4,4,,
+hallmark_pi3k,STRING ≥0.700,PDK1,3,,
+hallmark_pi3k,STRING ≥0.700,PFN1,5,,
+hallmark_pi3k,STRING ≥0.700,PIK3R3,15,,
+hallmark_pi3k,STRING ≥0.700,PIKFYVE,4,,
+hallmark_pi3k,STRING ≥0.700,PIN1,4,,
+hallmark_pi3k,STRING ≥0.700,PITX2,0,,
+hallmark_pi3k,STRING ≥0.700,PLA2G12A,0,,
+hallmark_pi3k,STRING ≥0.700,PLCB1,8,,
+hallmark_pi3k,STRING ≥0.700,PLCG1,16,,
+hallmark_pi3k,STRING ≥0.700,PPP1CA,8,,
+hallmark_pi3k,STRING ≥0.700,PPP2R1B,5,,
+hallmark_pi3k,STRING ≥0.700,PRKAA2,9,,
+hallmark_pi3k,STRING ≥0.700,PRKAG1,9,,
+hallmark_pi3k,STRING ≥0.700,PRKAR2A,4,,
+hallmark_pi3k,STRING ≥0.700,PRKCB,11,,
+hallmark_pi3k,STRING ≥0.700,PTEN,18,,
+hallmark_pi3k,STRING ≥0.700,PTPN11,10,,
+hallmark_pi3k,STRING ≥0.700,RAC1,17,,
+hallmark_pi3k,STRING ≥0.700,RAF1,14,,
+hallmark_pi3k,STRING ≥0.700,RALB,4,,
+hallmark_pi3k,STRING ≥0.700,RIPK1,9,,
+hallmark_pi3k,STRING ≥0.700,RIT1,0,,
+hallmark_pi3k,STRING ≥0.700,RPS6KA1,12,,
+hallmark_pi3k,STRING ≥0.700,RPS6KA3,8,,
+hallmark_pi3k,STRING ≥0.700,RPTOR,19,,
+hallmark_pi3k,STRING ≥0.700,SFN,8,,
+hallmark_pi3k,STRING ≥0.700,SLA,3,,
+hallmark_pi3k,STRING ≥0.700,SLC2A1,2,,
+hallmark_pi3k,STRING ≥0.700,SMAD2,4,,
+hallmark_pi3k,STRING ≥0.700,SQSTM1,11,,
+hallmark_pi3k,STRING ≥0.700,STAT2,2,,
+hallmark_pi3k,STRING ≥0.700,TBK1,11,,
+hallmark_pi3k,STRING ≥0.700,THEM4,1,,
+hallmark_pi3k,STRING ≥0.700,TIAM1,5,,
+hallmark_pi3k,STRING ≥0.700,TNFRSF1A,12,,
+hallmark_pi3k,STRING ≥0.700,TRAF2,16,,
+hallmark_pi3k,STRING ≥0.700,TRIB3,4,,
+hallmark_pi3k,STRING ≥0.700,TSC2,18,,
+hallmark_pi3k,STRING ≥0.700,UBE2D3,1,,
+hallmark_pi3k,STRING ≥0.700,UBE2N,6,,
+hallmark_pi3k,STRING ≥0.700,VAV3,6,,
+hallmark_pi3k,STRING ≥0.700,YWHAB,12,,
+kegg_hsa04151,Reactome,AKT1,0,,
+kegg_hsa04151,Reactome,AKT2,0,,
+kegg_hsa04151,Reactome,AKT3,0,,
+kegg_hsa04151,Reactome,ANGPT1,0,,
+kegg_hsa04151,Reactome,ANGPT2,0,,
+kegg_hsa04151,Reactome,ANGPT4,0,,
+kegg_hsa04151,Reactome,AREG,0,,
+kegg_hsa04151,Reactome,ARTN,0,,
+kegg_hsa04151,Reactome,ATF2,0,,
+kegg_hsa04151,Reactome,ATF4,0,,
+kegg_hsa04151,Reactome,ATF6B,0,,
+kegg_hsa04151,Reactome,BAD,0,,
+kegg_hsa04151,Reactome,BCL2,0,,
+kegg_hsa04151,Reactome,BCL2L1,0,,
+kegg_hsa04151,Reactome,BCL2L11,0,,
+kegg_hsa04151,Reactome,BDNF,0,,
+kegg_hsa04151,Reactome,BRCA1,0,,
+kegg_hsa04151,Reactome,CASP9,0,,
+kegg_hsa04151,Reactome,CCND1,0,,
+kegg_hsa04151,Reactome,CCND2,0,,
+kegg_hsa04151,Reactome,CCND3,0,,
+kegg_hsa04151,Reactome,CCNE1,0,,
+kegg_hsa04151,Reactome,CCNE2,0,,
+kegg_hsa04151,Reactome,CD19,0,,
+kegg_hsa04151,Reactome,CDC37,0,,
+kegg_hsa04151,Reactome,CDK2,0,,
+kegg_hsa04151,Reactome,CDK4,0,,
+kegg_hsa04151,Reactome,CDK6,0,,
+kegg_hsa04151,Reactome,CDKN1A,0,,
+kegg_hsa04151,Reactome,CDKN1B,0,,
+kegg_hsa04151,Reactome,CHAD,0,,
+kegg_hsa04151,Reactome,CHRM1,0,,
+kegg_hsa04151,Reactome,CHRM2,0,,
+kegg_hsa04151,Reactome,CHUK,0,,
+kegg_hsa04151,Reactome,COL1A1,0,,
+kegg_hsa04151,Reactome,COL1A2,0,,
+kegg_hsa04151,Reactome,COL2A1,0,,
+kegg_hsa04151,Reactome,COL4A1,0,,
+kegg_hsa04151,Reactome,COL4A2,0,,
+kegg_hsa04151,Reactome,COL4A3,0,,
+kegg_hsa04151,Reactome,COL4A4,0,,
+kegg_hsa04151,Reactome,COL4A5,0,,
+kegg_hsa04151,Reactome,COL4A6,0,,
+kegg_hsa04151,Reactome,COL6A1,0,,
+kegg_hsa04151,Reactome,COL6A2,0,,
+kegg_hsa04151,Reactome,COL6A3,0,,
+kegg_hsa04151,Reactome,COL6A5,0,,
+kegg_hsa04151,Reactome,COL6A6,0,,
+kegg_hsa04151,Reactome,COL9A1,0,,
+kegg_hsa04151,Reactome,COL9A2,0,,
+kegg_hsa04151,Reactome,COL9A3,0,,
+kegg_hsa04151,Reactome,COMP,0,,
+kegg_hsa04151,Reactome,CREB1,0,,
+kegg_hsa04151,Reactome,CREB3,0,,
+kegg_hsa04151,Reactome,CREB3L1,0,,
+kegg_hsa04151,Reactome,CREB3L2,0,,
+kegg_hsa04151,Reactome,CREB3L3,0,,
+kegg_hsa04151,Reactome,CREB3L4,0,,
+kegg_hsa04151,Reactome,CREB5,0,,
+kegg_hsa04151,Reactome,CRTC2,0,,
+kegg_hsa04151,Reactome,CSF1,0,,
+kegg_hsa04151,Reactome,CSF1R,0,,
+kegg_hsa04151,Reactome,CSF3,0,,
+kegg_hsa04151,Reactome,CSF3R,0,,
+kegg_hsa04151,Reactome,CSH1,0,,
+kegg_hsa04151,Reactome,CSH2,0,,
+kegg_hsa04151,Reactome,CSHL1,0,,
+kegg_hsa04151,Reactome,DDIT4,0,,
+kegg_hsa04151,Reactome,EFNA1,0,,
+kegg_hsa04151,Reactome,EFNA2,0,,
+kegg_hsa04151,Reactome,EFNA3,0,,
+kegg_hsa04151,Reactome,EFNA4,0,,
+kegg_hsa04151,Reactome,EFNA5,0,,
+kegg_hsa04151,Reactome,EGF,0,,
+kegg_hsa04151,Reactome,EGFR,0,,
+kegg_hsa04151,Reactome,EIF4B,0,,
+kegg_hsa04151,Reactome,EIF4E,0,,
+kegg_hsa04151,Reactome,EIF4E1B,0,,
+kegg_hsa04151,Reactome,EIF4E2,0,,
+kegg_hsa04151,Reactome,EIF4EBP1,0,,
+kegg_hsa04151,Reactome,EPHA2,0,,
+kegg_hsa04151,Reactome,EPO,0,,
+kegg_hsa04151,Reactome,EPOR,0,,
+kegg_hsa04151,Reactome,ERBB2,0,,
+kegg_hsa04151,Reactome,ERBB3,0,,
+kegg_hsa04151,Reactome,ERBB4,0,,
+kegg_hsa04151,Reactome,EREG,0,,
+kegg_hsa04151,Reactome,F2R,0,,
+kegg_hsa04151,Reactome,FASLG,0,,
+kegg_hsa04151,Reactome,FGF1,0,,
+kegg_hsa04151,Reactome,FGF10,0,,
+kegg_hsa04151,Reactome,FGF16,0,,
+kegg_hsa04151,Reactome,FGF17,0,,
+kegg_hsa04151,Reactome,FGF18,0,,
+kegg_hsa04151,Reactome,FGF19,0,,
+kegg_hsa04151,Reactome,FGF2,0,,
+kegg_hsa04151,Reactome,FGF20,0,,
+kegg_hsa04151,Reactome,FGF21,0,,
+kegg_hsa04151,Reactome,FGF22,0,,
+kegg_hsa04151,Reactome,FGF23,0,,
+kegg_hsa04151,Reactome,FGF3,0,,
+kegg_hsa04151,Reactome,FGF4,0,,
+kegg_hsa04151,Reactome,FGF5,0,,
+kegg_hsa04151,Reactome,FGF6,0,,
+kegg_hsa04151,Reactome,FGF7,0,,
+kegg_hsa04151,Reactome,FGF8,0,,
+kegg_hsa04151,Reactome,FGF9,0,,
+kegg_hsa04151,Reactome,FGFR1,0,,
+kegg_hsa04151,Reactome,FGFR2,0,,
+kegg_hsa04151,Reactome,FGFR3,0,,
+kegg_hsa04151,Reactome,FGFR4,0,,
+kegg_hsa04151,Reactome,FLT1,0,,
+kegg_hsa04151,Reactome,FLT3,0,,
+kegg_hsa04151,Reactome,FLT3LG,0,,
+kegg_hsa04151,Reactome,FLT4,0,,
+kegg_hsa04151,Reactome,FN1,0,,
+kegg_hsa04151,Reactome,FOXO3,0,,
+kegg_hsa04151,Reactome,G6PC1,0,,
+kegg_hsa04151,Reactome,G6PC2,0,,
+kegg_hsa04151,Reactome,G6PC3,0,,
+kegg_hsa04151,Reactome,GDNF,0,,
+kegg_hsa04151,Reactome,GH1,0,,
+kegg_hsa04151,Reactome,GH2,0,,
+kegg_hsa04151,Reactome,GHR,0,,
+kegg_hsa04151,Reactome,GNB1,0,,
+kegg_hsa04151,Reactome,GNB2,0,,
+kegg_hsa04151,Reactome,GNB3,0,,
+kegg_hsa04151,Reactome,GNB4,0,,
+kegg_hsa04151,Reactome,GNB5,0,,
+kegg_hsa04151,Reactome,GNG10,0,,
+kegg_hsa04151,Reactome,GNG11,0,,
+kegg_hsa04151,Reactome,GNG12,0,,
+kegg_hsa04151,Reactome,GNG13,0,,
+kegg_hsa04151,Reactome,GNG2,0,,
+kegg_hsa04151,Reactome,GNG3,0,,
+kegg_hsa04151,Reactome,GNG4,0,,
+kegg_hsa04151,Reactome,GNG5,0,,
+kegg_hsa04151,Reactome,GNG7,0,,
+kegg_hsa04151,Reactome,GNG8,0,,
+kegg_hsa04151,Reactome,GNGT1,0,,
+kegg_hsa04151,Reactome,GNGT2,0,,
+kegg_hsa04151,Reactome,GRB2,0,,
+kegg_hsa04151,Reactome,GSK3B,0,,
+kegg_hsa04151,Reactome,GYS1,0,,
+kegg_hsa04151,Reactome,GYS2,0,,
+kegg_hsa04151,Reactome,HGF,0,,
+kegg_hsa04151,Reactome,HRAS,0,,
+kegg_hsa04151,Reactome,HSP90AA1,0,,
+kegg_hsa04151,Reactome,HSP90AB1,0,,
+kegg_hsa04151,Reactome,HSP90B1,0,,
+kegg_hsa04151,Reactome,IBSP,0,,
+kegg_hsa04151,Reactome,IFNA1,0,,
+kegg_hsa04151,Reactome,IFNA10,0,,
+kegg_hsa04151,Reactome,IFNA13,0,,
+kegg_hsa04151,Reactome,IFNA14,0,,
+kegg_hsa04151,Reactome,IFNA16,0,,
+kegg_hsa04151,Reactome,IFNA17,0,,
+kegg_hsa04151,Reactome,IFNA2,0,,
+kegg_hsa04151,Reactome,IFNA21,0,,
+kegg_hsa04151,Reactome,IFNA4,0,,
+kegg_hsa04151,Reactome,IFNA5,0,,
+kegg_hsa04151,Reactome,IFNA6,0,,
+kegg_hsa04151,Reactome,IFNA7,0,,
+kegg_hsa04151,Reactome,IFNA8,0,,
+kegg_hsa04151,Reactome,IFNAR1,0,,
+kegg_hsa04151,Reactome,IFNAR2,0,,
+kegg_hsa04151,Reactome,IFNB1,0,,
+kegg_hsa04151,Reactome,IGF1,0,,
+kegg_hsa04151,Reactome,IGF1R,0,,
+kegg_hsa04151,Reactome,IGF2,0,,
+kegg_hsa04151,Reactome,IKBKB,0,,
+kegg_hsa04151,Reactome,IKBKG,0,,
+kegg_hsa04151,Reactome,IL2,1,,
+kegg_hsa04151,Reactome,IL2RA,0,,
+kegg_hsa04151,Reactome,IL2RB,0,,
+kegg_hsa04151,Reactome,IL2RG,0,,
+kegg_hsa04151,Reactome,IL3,0,,
+kegg_hsa04151,Reactome,IL3RA,0,,
+kegg_hsa04151,Reactome,IL4,0,,
+kegg_hsa04151,Reactome,IL4R,0,,
+kegg_hsa04151,Reactome,IL6,0,,
+kegg_hsa04151,Reactome,IL6R,0,,
+kegg_hsa04151,Reactome,IL7,0,,
+kegg_hsa04151,Reactome,IL7R,0,,
+kegg_hsa04151,Reactome,INS,0,,
+kegg_hsa04151,Reactome,INSR,0,,
+kegg_hsa04151,Reactome,IRS1,0,,
+kegg_hsa04151,Reactome,ITGA1,0,,
+kegg_hsa04151,Reactome,ITGA10,0,,
+kegg_hsa04151,Reactome,ITGA11,0,,
+kegg_hsa04151,Reactome,ITGA2,0,,
+kegg_hsa04151,Reactome,ITGA2B,0,,
+kegg_hsa04151,Reactome,ITGA3,0,,
+kegg_hsa04151,Reactome,ITGA4,0,,
+kegg_hsa04151,Reactome,ITGA5,0,,
+kegg_hsa04151,Reactome,ITGA6,0,,
+kegg_hsa04151,Reactome,ITGA7,0,,
+kegg_hsa04151,Reactome,ITGA8,0,,
+kegg_hsa04151,Reactome,ITGA9,0,,
+kegg_hsa04151,Reactome,ITGAV,0,,
+kegg_hsa04151,Reactome,ITGB1,0,,
+kegg_hsa04151,Reactome,ITGB3,0,,
+kegg_hsa04151,Reactome,ITGB4,0,,
+kegg_hsa04151,Reactome,ITGB5,0,,
+kegg_hsa04151,Reactome,ITGB6,0,,
+kegg_hsa04151,Reactome,ITGB7,0,,
+kegg_hsa04151,Reactome,ITGB8,0,,
+kegg_hsa04151,Reactome,JAK1,0,,
+kegg_hsa04151,Reactome,JAK2,0,,
+kegg_hsa04151,Reactome,JAK3,0,,
+kegg_hsa04151,Reactome,KDR,0,,
+kegg_hsa04151,Reactome,KIT,0,,
+kegg_hsa04151,Reactome,KITLG,0,,
+kegg_hsa04151,Reactome,KRAS,0,,
+kegg_hsa04151,Reactome,LAMA1,0,,
+kegg_hsa04151,Reactome,LAMA2,0,,
+kegg_hsa04151,Reactome,LAMA3,0,,
+kegg_hsa04151,Reactome,LAMA4,0,,
+kegg_hsa04151,Reactome,LAMA5,0,,
+kegg_hsa04151,Reactome,LAMB1,0,,
+kegg_hsa04151,Reactome,LAMB2,0,,
+kegg_hsa04151,Reactome,LAMB3,0,,
+kegg_hsa04151,Reactome,LAMB4,0,,
+kegg_hsa04151,Reactome,LAMC1,0,,
+kegg_hsa04151,Reactome,LAMC2,0,,
+kegg_hsa04151,Reactome,LAMC3,0,,
+kegg_hsa04151,Reactome,LPAR1,0,,
+kegg_hsa04151,Reactome,LPAR2,0,,
+kegg_hsa04151,Reactome,LPAR3,0,,
+kegg_hsa04151,Reactome,LPAR4,0,,
+kegg_hsa04151,Reactome,LPAR5,0,,
+kegg_hsa04151,Reactome,LPAR6,0,,
+kegg_hsa04151,Reactome,MAGI1,0,,
+kegg_hsa04151,Reactome,MAGI2,0,,
+kegg_hsa04151,Reactome,MAP2K1,0,,
+kegg_hsa04151,Reactome,MAP2K2,0,,
+kegg_hsa04151,Reactome,MAPK1,0,,
+kegg_hsa04151,Reactome,MAPK3,0,,
+kegg_hsa04151,Reactome,MCL1,0,,
+kegg_hsa04151,Reactome,MDM2,0,,
+kegg_hsa04151,Reactome,MET,0,,
+kegg_hsa04151,Reactome,MLST8,0,,
+kegg_hsa04151,Reactome,MTCP1,0,,
+kegg_hsa04151,Reactome,MTOR,0,,
+kegg_hsa04151,Reactome,MYB,0,,
+kegg_hsa04151,Reactome,MYC,0,,
+kegg_hsa04151,Reactome,NFKB1,0,,
+kegg_hsa04151,Reactome,NGF,0,,
+kegg_hsa04151,Reactome,NGFR,0,,
+kegg_hsa04151,Reactome,NOS3,0,,
+kegg_hsa04151,Reactome,NR4A1,0,,
+kegg_hsa04151,Reactome,NRAS,0,,
+kegg_hsa04151,Reactome,NRTN,0,,
+kegg_hsa04151,Reactome,NTF3,0,,
+kegg_hsa04151,Reactome,NTF4,0,,
+kegg_hsa04151,Reactome,NTRK1,0,,
+kegg_hsa04151,Reactome,NTRK2,0,,
+kegg_hsa04151,Reactome,OSM,0,,
+kegg_hsa04151,Reactome,OSMR,0,,
+kegg_hsa04151,Reactome,PCK1,0,,
+kegg_hsa04151,Reactome,PCK2,0,,
+kegg_hsa04151,Reactome,PDGFA,0,,
+kegg_hsa04151,Reactome,PDGFB,0,,
+kegg_hsa04151,Reactome,PDGFC,0,,
+kegg_hsa04151,Reactome,PDGFD,0,,
+kegg_hsa04151,Reactome,PDGFRA,0,,
+kegg_hsa04151,Reactome,PDGFRB,0,,
+kegg_hsa04151,Reactome,PDPK1,0,,
+kegg_hsa04151,Reactome,PGF,0,,
+kegg_hsa04151,Reactome,PHLPP1,0,,
+kegg_hsa04151,Reactome,PHLPP2,0,,
+kegg_hsa04151,Reactome,PIK3AP1,0,,
+kegg_hsa04151,Reactome,PIK3CA,0,,
+kegg_hsa04151,Reactome,PIK3CB,0,,
+kegg_hsa04151,Reactome,PIK3CD,0,,
+kegg_hsa04151,Reactome,PIK3CG,0,,
+kegg_hsa04151,Reactome,PIK3R1,0,,
+kegg_hsa04151,Reactome,PIK3R2,0,,
+kegg_hsa04151,Reactome,PIK3R3,0,,
+kegg_hsa04151,Reactome,PIK3R5,0,,
+kegg_hsa04151,Reactome,PIK3R6,0,,
+kegg_hsa04151,Reactome,PKN1,0,,
+kegg_hsa04151,Reactome,PKN2,0,,
+kegg_hsa04151,Reactome,PKN3,0,,
+kegg_hsa04151,Reactome,PPP2CA,0,,
+kegg_hsa04151,Reactome,PPP2CB,0,,
+kegg_hsa04151,Reactome,PPP2R1A,0,,
+kegg_hsa04151,Reactome,PPP2R1B,0,,
+kegg_hsa04151,Reactome,PPP2R2A,0,,
+kegg_hsa04151,Reactome,PPP2R2B,0,,
+kegg_hsa04151,Reactome,PPP2R2C,0,,
+kegg_hsa04151,Reactome,PPP2R2D,0,,
+kegg_hsa04151,Reactome,PPP2R3A,0,,
+kegg_hsa04151,Reactome,PPP2R3B,0,,
+kegg_hsa04151,Reactome,PPP2R3C,0,,
+kegg_hsa04151,Reactome,PPP2R5A,0,,
+kegg_hsa04151,Reactome,PPP2R5B,0,,
+kegg_hsa04151,Reactome,PPP2R5C,0,,
+kegg_hsa04151,Reactome,PPP2R5D,0,,
+kegg_hsa04151,Reactome,PPP2R5E,0,,
+kegg_hsa04151,Reactome,PRKAA1,0,,
+kegg_hsa04151,Reactome,PRKAA2,0,,
+kegg_hsa04151,Reactome,PRKCA,0,,
+kegg_hsa04151,Reactome,PRL,0,,
+kegg_hsa04151,Reactome,PRLR,0,,
+kegg_hsa04151,Reactome,PSPN,0,,
+kegg_hsa04151,Reactome,PTEN,0,,
+kegg_hsa04151,Reactome,PTK2,0,,
+kegg_hsa04151,Reactome,RAC1,0,,
+kegg_hsa04151,Reactome,RAF1,0,,
+kegg_hsa04151,Reactome,RBL2,0,,
+kegg_hsa04151,Reactome,RELA,1,,
+kegg_hsa04151,Reactome,RELN,0,,
+kegg_hsa04151,Reactome,RET,0,,
+kegg_hsa04151,Reactome,RHEB,0,,
+kegg_hsa04151,Reactome,RPS6,0,,
+kegg_hsa04151,Reactome,RPS6KB1,0,,
+kegg_hsa04151,Reactome,RPS6KB2,0,,
+kegg_hsa04151,Reactome,RPTOR,0,,
+kegg_hsa04151,Reactome,RXRA,0,,
+kegg_hsa04151,Reactome,SGK1,0,,
+kegg_hsa04151,Reactome,SGK2,0,,
+kegg_hsa04151,Reactome,SGK3,0,,
+kegg_hsa04151,Reactome,SOS1,0,,
+kegg_hsa04151,Reactome,SOS2,0,,
+kegg_hsa04151,Reactome,SPP1,0,,
+kegg_hsa04151,Reactome,STK11,0,,
+kegg_hsa04151,Reactome,SYK,0,,
+kegg_hsa04151,Reactome,TCL1A,0,,
+kegg_hsa04151,Reactome,TCL1B,0,,
+kegg_hsa04151,Reactome,TEK,0,,
+kegg_hsa04151,Reactome,TGFA,0,,
+kegg_hsa04151,Reactome,THBS1,0,,
+kegg_hsa04151,Reactome,THBS2,0,,
+kegg_hsa04151,Reactome,THBS3,0,,
+kegg_hsa04151,Reactome,THBS4,0,,
+kegg_hsa04151,Reactome,THEM4,0,,
+kegg_hsa04151,Reactome,TLR2,0,,
+kegg_hsa04151,Reactome,TLR4,0,,
+kegg_hsa04151,Reactome,TNC,0,,
+kegg_hsa04151,Reactome,TNN,0,,
+kegg_hsa04151,Reactome,TNR,0,,
+kegg_hsa04151,Reactome,TNXB,0,,
+kegg_hsa04151,Reactome,TP53,0,,
+kegg_hsa04151,Reactome,TSC1,0,,
+kegg_hsa04151,Reactome,TSC2,0,,
+kegg_hsa04151,Reactome,VEGFA,0,,
+kegg_hsa04151,Reactome,VEGFB,0,,
+kegg_hsa04151,Reactome,VEGFC,0,,
+kegg_hsa04151,Reactome,VEGFD,0,,
+kegg_hsa04151,Reactome,VTN,0,,
+kegg_hsa04151,Reactome,VWF,0,,
+kegg_hsa04151,Reactome,YWHAB,0,,
+kegg_hsa04151,Reactome,YWHAE,0,,
+kegg_hsa04151,Reactome,YWHAG,0,,
+kegg_hsa04151,Reactome,YWHAH,0,,
+kegg_hsa04151,Reactome,YWHAQ,0,,
+kegg_hsa04151,Reactome,YWHAZ,0,,
+kegg_hsa04151,KEGG (directed),AKT1,0,0,0
+kegg_hsa04151,KEGG (directed),AKT2,0,0,0
+kegg_hsa04151,KEGG (directed),AKT3,36,16,20
+kegg_hsa04151,KEGG (directed),ANGPT1,17,0,17
+kegg_hsa04151,KEGG (directed),ANGPT2,17,0,17
+kegg_hsa04151,KEGG (directed),ANGPT4,17,0,17
+kegg_hsa04151,KEGG (directed),AREG,17,0,17
+kegg_hsa04151,KEGG (directed),ARTN,17,0,17
+kegg_hsa04151,KEGG (directed),ATF2,0,0,0
+kegg_hsa04151,KEGG (directed),ATF4,3,1,2
+kegg_hsa04151,KEGG (directed),ATF6B,3,1,2
+kegg_hsa04151,KEGG (directed),BAD,8,6,2
+kegg_hsa04151,KEGG (directed),BCL2,10,10,0
+kegg_hsa04151,KEGG (directed),BCL2L1,2,2,0
+kegg_hsa04151,KEGG (directed),BCL2L11,1,1,0
+kegg_hsa04151,KEGG (directed),BDNF,17,0,17
+kegg_hsa04151,KEGG (directed),BRCA1,1,1,0
+kegg_hsa04151,KEGG (directed),CASP9,1,1,0
+kegg_hsa04151,KEGG (directed),CCND1,1,1,0
+kegg_hsa04151,KEGG (directed),CCND2,0,0,0
+kegg_hsa04151,KEGG (directed),CCND3,0,0,0
+kegg_hsa04151,KEGG (directed),CCNE1,0,0,0
+kegg_hsa04151,KEGG (directed),CCNE2,0,0,0
+kegg_hsa04151,KEGG (directed),CD19,1,1,0
+kegg_hsa04151,KEGG (directed),CDC37,0,0,0
+kegg_hsa04151,KEGG (directed),CDK2,0,0,0
+kegg_hsa04151,KEGG (directed),CDK4,0,0,0
+kegg_hsa04151,KEGG (directed),CDK6,0,0,0
+kegg_hsa04151,KEGG (directed),CDKN1A,1,1,0
+kegg_hsa04151,KEGG (directed),CDKN1B,2,2,0
+kegg_hsa04151,KEGG (directed),CHAD,0,0,0
+kegg_hsa04151,KEGG (directed),CHRM1,0,0,0
+kegg_hsa04151,KEGG (directed),CHRM2,0,0,0
+kegg_hsa04151,KEGG (directed),CHUK,2,1,1
+kegg_hsa04151,KEGG (directed),COL1A1,0,0,0
+kegg_hsa04151,KEGG (directed),COL1A2,0,0,0
+kegg_hsa04151,KEGG (directed),COL2A1,0,0,0
+kegg_hsa04151,KEGG (directed),COL4A1,0,0,0
+kegg_hsa04151,KEGG (directed),COL4A2,0,0,0
+kegg_hsa04151,KEGG (directed),COL4A3,0,0,0
+kegg_hsa04151,KEGG (directed),COL4A4,0,0,0
+kegg_hsa04151,KEGG (directed),COL4A5,0,0,0
+kegg_hsa04151,KEGG (directed),COL4A6,0,0,0
+kegg_hsa04151,KEGG (directed),COL6A1,0,0,0
+kegg_hsa04151,KEGG (directed),COL6A2,0,0,0
+kegg_hsa04151,KEGG (directed),COL6A3,0,0,0
+kegg_hsa04151,KEGG (directed),COL6A5,0,0,0
+kegg_hsa04151,KEGG (directed),COL6A6,0,0,0
+kegg_hsa04151,KEGG (directed),COL9A1,0,0,0
+kegg_hsa04151,KEGG (directed),COL9A2,0,0,0
+kegg_hsa04151,KEGG (directed),COL9A3,0,0,0
+kegg_hsa04151,KEGG (directed),COMP,0,0,0
+kegg_hsa04151,KEGG (directed),CREB1,0,0,0
+kegg_hsa04151,KEGG (directed),CREB3,3,1,2
+kegg_hsa04151,KEGG (directed),CREB3L1,3,1,2
+kegg_hsa04151,KEGG (directed),CREB3L2,3,1,2
+kegg_hsa04151,KEGG (directed),CREB3L3,3,1,2
+kegg_hsa04151,KEGG (directed),CREB3L4,3,1,2
+kegg_hsa04151,KEGG (directed),CREB5,3,1,2
+kegg_hsa04151,KEGG (directed),CRTC2,1,0,1
+kegg_hsa04151,KEGG (directed),CSF1,17,0,17
+kegg_hsa04151,KEGG (directed),CSF1R,56,54,2
+kegg_hsa04151,KEGG (directed),CSF3,0,0,0
+kegg_hsa04151,KEGG (directed),CSF3R,0,0,0
+kegg_hsa04151,KEGG (directed),CSH1,0,0,0
+kegg_hsa04151,KEGG (directed),CSH2,0,0,0
+kegg_hsa04151,KEGG (directed),CSHL1,0,0,0
+kegg_hsa04151,KEGG (directed),DDIT4,0,0,0
+kegg_hsa04151,KEGG (directed),EFNA1,17,0,17
+kegg_hsa04151,KEGG (directed),EFNA2,17,0,17
+kegg_hsa04151,KEGG (directed),EFNA3,17,0,17
+kegg_hsa04151,KEGG (directed),EFNA4,17,0,17
+kegg_hsa04151,KEGG (directed),EFNA5,17,0,17
+kegg_hsa04151,KEGG (directed),EGF,17,0,17
+kegg_hsa04151,KEGG (directed),EGFR,0,0,0
+kegg_hsa04151,KEGG (directed),EIF4B,1,1,0
+kegg_hsa04151,KEGG (directed),EIF4E,1,1,0
+kegg_hsa04151,KEGG (directed),EIF4E1B,0,0,0
+kegg_hsa04151,KEGG (directed),EIF4E2,0,0,0
+kegg_hsa04151,KEGG (directed),EIF4EBP1,1,0,1
+kegg_hsa04151,KEGG (directed),EPHA2,56,54,2
+kegg_hsa04151,KEGG (directed),EPO,0,0,0
+kegg_hsa04151,KEGG (directed),EPOR,0,0,0
+kegg_hsa04151,KEGG (directed),ERBB2,0,0,0
+kegg_hsa04151,KEGG (directed),ERBB3,56,54,2
+kegg_hsa04151,KEGG (directed),ERBB4,0,0,0
+kegg_hsa04151,KEGG (directed),EREG,17,0,17
+kegg_hsa04151,KEGG (directed),F2R,0,0,0
+kegg_hsa04151,KEGG (directed),FASLG,1,1,0
+kegg_hsa04151,KEGG (directed),FGF1,17,0,17
+kegg_hsa04151,KEGG (directed),FGF10,17,0,17
+kegg_hsa04151,KEGG (directed),FGF16,17,0,17
+kegg_hsa04151,KEGG (directed),FGF17,17,0,17
+kegg_hsa04151,KEGG (directed),FGF18,17,0,17
+kegg_hsa04151,KEGG (directed),FGF19,17,0,17
+kegg_hsa04151,KEGG (directed),FGF2,17,0,17
+kegg_hsa04151,KEGG (directed),FGF20,17,0,17
+kegg_hsa04151,KEGG (directed),FGF21,17,0,17
+kegg_hsa04151,KEGG (directed),FGF22,17,0,17
+kegg_hsa04151,KEGG (directed),FGF23,17,0,17
+kegg_hsa04151,KEGG (directed),FGF3,17,0,17
+kegg_hsa04151,KEGG (directed),FGF4,17,0,17
+kegg_hsa04151,KEGG (directed),FGF5,17,0,17
+kegg_hsa04151,KEGG (directed),FGF6,17,0,17
+kegg_hsa04151,KEGG (directed),FGF7,17,0,17
+kegg_hsa04151,KEGG (directed),FGF8,17,0,17
+kegg_hsa04151,KEGG (directed),FGF9,17,0,17
+kegg_hsa04151,KEGG (directed),FGFR1,0,0,0
+kegg_hsa04151,KEGG (directed),FGFR2,0,0,0
+kegg_hsa04151,KEGG (directed),FGFR3,0,0,0
+kegg_hsa04151,KEGG (directed),FGFR4,0,0,0
+kegg_hsa04151,KEGG (directed),FLT1,0,0,0
+kegg_hsa04151,KEGG (directed),FLT3,56,54,2
+kegg_hsa04151,KEGG (directed),FLT3LG,17,0,17
+kegg_hsa04151,KEGG (directed),FLT4,56,54,2
+kegg_hsa04151,KEGG (directed),FN1,0,0,0
+kegg_hsa04151,KEGG (directed),FOXO3,12,6,6
+kegg_hsa04151,KEGG (directed),G6PC1,1,1,0
+kegg_hsa04151,KEGG (directed),G6PC2,0,0,0
+kegg_hsa04151,KEGG (directed),G6PC3,0,0,0
+kegg_hsa04151,KEGG (directed),GDNF,17,0,17
+kegg_hsa04151,KEGG (directed),GH1,0,0,0
+kegg_hsa04151,KEGG (directed),GH2,0,0,0
+kegg_hsa04151,KEGG (directed),GHR,0,0,0
+kegg_hsa04151,KEGG (directed),GNB1,0,0,0
+kegg_hsa04151,KEGG (directed),GNB2,0,0,0
+kegg_hsa04151,KEGG (directed),GNB3,0,0,0
+kegg_hsa04151,KEGG (directed),GNB4,0,0,0
+kegg_hsa04151,KEGG (directed),GNB5,0,0,0
+kegg_hsa04151,KEGG (directed),GNG10,0,0,0
+kegg_hsa04151,KEGG (directed),GNG11,0,0,0
+kegg_hsa04151,KEGG (directed),GNG12,0,0,0
+kegg_hsa04151,KEGG (directed),GNG13,0,0,0
+kegg_hsa04151,KEGG (directed),GNG2,0,0,0
+kegg_hsa04151,KEGG (directed),GNG3,0,0,0
+kegg_hsa04151,KEGG (directed),GNG4,0,0,0
+kegg_hsa04151,KEGG (directed),GNG5,0,0,0
+kegg_hsa04151,KEGG (directed),GNG7,0,0,0
+kegg_hsa04151,KEGG (directed),GNG8,0,0,0
+kegg_hsa04151,KEGG (directed),GNGT1,0,0,0
+kegg_hsa04151,KEGG (directed),GNGT2,0,0,0
+kegg_hsa04151,KEGG (directed),GRB2,18,17,1
+kegg_hsa04151,KEGG (directed),GSK3B,4,1,3
+kegg_hsa04151,KEGG (directed),GYS1,1,1,0
+kegg_hsa04151,KEGG (directed),GYS2,0,0,0
+kegg_hsa04151,KEGG (directed),HGF,17,0,17
+kegg_hsa04151,KEGG (directed),HRAS,8,1,7
+kegg_hsa04151,KEGG (directed),HSP90AA1,0,0,0
+kegg_hsa04151,KEGG (directed),HSP90AB1,0,0,0
+kegg_hsa04151,KEGG (directed),HSP90B1,0,0,0
+kegg_hsa04151,KEGG (directed),IBSP,0,0,0
+kegg_hsa04151,KEGG (directed),IFNA1,0,0,0
+kegg_hsa04151,KEGG (directed),IFNA10,0,0,0
+kegg_hsa04151,KEGG (directed),IFNA13,0,0,0
+kegg_hsa04151,KEGG (directed),IFNA14,0,0,0
+kegg_hsa04151,KEGG (directed),IFNA16,0,0,0
+kegg_hsa04151,KEGG (directed),IFNA17,0,0,0
+kegg_hsa04151,KEGG (directed),IFNA2,0,0,0
+kegg_hsa04151,KEGG (directed),IFNA21,0,0,0
+kegg_hsa04151,KEGG (directed),IFNA4,0,0,0
+kegg_hsa04151,KEGG (directed),IFNA5,0,0,0
+kegg_hsa04151,KEGG (directed),IFNA6,0,0,0
+kegg_hsa04151,KEGG (directed),IFNA7,0,0,0
+kegg_hsa04151,KEGG (directed),IFNA8,0,0,0
+kegg_hsa04151,KEGG (directed),IFNAR1,0,0,0
+kegg_hsa04151,KEGG (directed),IFNAR2,0,0,0
+kegg_hsa04151,KEGG (directed),IFNB1,0,0,0
+kegg_hsa04151,KEGG (directed),IGF1,17,0,17
+kegg_hsa04151,KEGG (directed),IGF1R,56,54,2
+kegg_hsa04151,KEGG (directed),IGF2,17,0,17
+kegg_hsa04151,KEGG (directed),IKBKB,0,0,0
+kegg_hsa04151,KEGG (directed),IKBKG,0,0,0
+kegg_hsa04151,KEGG (directed),IL2,0,0,0
+kegg_hsa04151,KEGG (directed),IL2RA,0,0,0
+kegg_hsa04151,KEGG (directed),IL2RB,0,0,0
+kegg_hsa04151,KEGG (directed),IL2RG,0,0,0
+kegg_hsa04151,KEGG (directed),IL3,0,0,0
+kegg_hsa04151,KEGG (directed),IL3RA,0,0,0
+kegg_hsa04151,KEGG (directed),IL4,0,0,0
+kegg_hsa04151,KEGG (directed),IL4R,0,0,0
+kegg_hsa04151,KEGG (directed),IL6,0,0,0
+kegg_hsa04151,KEGG (directed),IL6R,0,0,0
+kegg_hsa04151,KEGG (directed),IL7,0,0,0
+kegg_hsa04151,KEGG (directed),IL7R,0,0,0
+kegg_hsa04151,KEGG (directed),INS,17,0,17
+kegg_hsa04151,KEGG (directed),INSR,56,54,2
+kegg_hsa04151,KEGG (directed),IRS1,23,17,6
+kegg_hsa04151,KEGG (directed),ITGA1,0,0,0
+kegg_hsa04151,KEGG (directed),ITGA10,0,0,0
+kegg_hsa04151,KEGG (directed),ITGA11,0,0,0
+kegg_hsa04151,KEGG (directed),ITGA2,0,0,0
+kegg_hsa04151,KEGG (directed),ITGA2B,0,0,0
+kegg_hsa04151,KEGG (directed),ITGA3,0,0,0
+kegg_hsa04151,KEGG (directed),ITGA4,0,0,0
+kegg_hsa04151,KEGG (directed),ITGA5,0,0,0
+kegg_hsa04151,KEGG (directed),ITGA6,0,0,0
+kegg_hsa04151,KEGG (directed),ITGA7,0,0,0
+kegg_hsa04151,KEGG (directed),ITGA8,0,0,0
+kegg_hsa04151,KEGG (directed),ITGA9,0,0,0
+kegg_hsa04151,KEGG (directed),ITGAV,0,0,0
+kegg_hsa04151,KEGG (directed),ITGB1,0,0,0
+kegg_hsa04151,KEGG (directed),ITGB3,0,0,0
+kegg_hsa04151,KEGG (directed),ITGB4,0,0,0
+kegg_hsa04151,KEGG (directed),ITGB5,0,0,0
+kegg_hsa04151,KEGG (directed),ITGB6,0,0,0
+kegg_hsa04151,KEGG (directed),ITGB7,0,0,0
+kegg_hsa04151,KEGG (directed),ITGB8,0,0,0
+kegg_hsa04151,KEGG (directed),JAK1,6,0,6
+kegg_hsa04151,KEGG (directed),JAK2,0,0,0
+kegg_hsa04151,KEGG (directed),JAK3,0,0,0
+kegg_hsa04151,KEGG (directed),KDR,56,54,2
+kegg_hsa04151,KEGG (directed),KIT,56,54,2
+kegg_hsa04151,KEGG (directed),KITLG,17,0,17
+kegg_hsa04151,KEGG (directed),KRAS,8,1,7
+kegg_hsa04151,KEGG (directed),LAMA1,0,0,0
+kegg_hsa04151,KEGG (directed),LAMA2,0,0,0
+kegg_hsa04151,KEGG (directed),LAMA3,0,0,0
+kegg_hsa04151,KEGG (directed),LAMA4,0,0,0
+kegg_hsa04151,KEGG (directed),LAMA5,0,0,0
+kegg_hsa04151,KEGG (directed),LAMB1,0,0,0
+kegg_hsa04151,KEGG (directed),LAMB2,0,0,0
+kegg_hsa04151,KEGG (directed),LAMB3,0,0,0
+kegg_hsa04151,KEGG (directed),LAMB4,0,0,0
+kegg_hsa04151,KEGG (directed),LAMC1,0,0,0
+kegg_hsa04151,KEGG (directed),LAMC2,0,0,0
+kegg_hsa04151,KEGG (directed),LAMC3,0,0,0
+kegg_hsa04151,KEGG (directed),LPAR1,0,0,0
+kegg_hsa04151,KEGG (directed),LPAR2,0,0,0
+kegg_hsa04151,KEGG (directed),LPAR3,0,0,0
+kegg_hsa04151,KEGG (directed),LPAR4,0,0,0
+kegg_hsa04151,KEGG (directed),LPAR5,0,0,0
+kegg_hsa04151,KEGG (directed),LPAR6,0,0,0
+kegg_hsa04151,KEGG (directed),MAGI1,1,0,1
+kegg_hsa04151,KEGG (directed),MAGI2,1,0,1
+kegg_hsa04151,KEGG (directed),MAP2K1,2,1,1
+kegg_hsa04151,KEGG (directed),MAP2K2,0,0,0
+kegg_hsa04151,KEGG (directed),MAPK1,1,1,0
+kegg_hsa04151,KEGG (directed),MAPK3,0,0,0
+kegg_hsa04151,KEGG (directed),MCL1,8,8,0
+kegg_hsa04151,KEGG (directed),MDM2,2,1,1
+kegg_hsa04151,KEGG (directed),MET,56,54,2
+kegg_hsa04151,KEGG (directed),MLST8,0,0,0
+kegg_hsa04151,KEGG (directed),MTCP1,1,0,1
+kegg_hsa04151,KEGG (directed),MTOR,1,0,1
+kegg_hsa04151,KEGG (directed),MYB,1,1,0
+kegg_hsa04151,KEGG (directed),MYC,1,1,0
+kegg_hsa04151,KEGG (directed),NFKB1,3,1,2
+kegg_hsa04151,KEGG (directed),NGF,17,0,17
+kegg_hsa04151,KEGG (directed),NGFR,56,54,2
+kegg_hsa04151,KEGG (directed),NOS3,1,1,0
+kegg_hsa04151,KEGG (directed),NR4A1,3,1,2
+kegg_hsa04151,KEGG (directed),NRAS,8,1,7
+kegg_hsa04151,KEGG (directed),NRTN,17,0,17
+kegg_hsa04151,KEGG (directed),NTF3,17,0,17
+kegg_hsa04151,KEGG (directed),NTF4,17,0,17
+kegg_hsa04151,KEGG (directed),NTRK1,56,54,2
+kegg_hsa04151,KEGG (directed),NTRK2,56,54,2
+kegg_hsa04151,KEGG (directed),OSM,0,0,0
+kegg_hsa04151,KEGG (directed),OSMR,0,0,0
+kegg_hsa04151,KEGG (directed),PCK1,1,1,0
+kegg_hsa04151,KEGG (directed),PCK2,0,0,0
+kegg_hsa04151,KEGG (directed),PDGFA,17,0,17
+kegg_hsa04151,KEGG (directed),PDGFB,17,0,17
+kegg_hsa04151,KEGG (directed),PDGFC,17,0,17
+kegg_hsa04151,KEGG (directed),PDGFD,17,0,17
+kegg_hsa04151,KEGG (directed),PDGFRA,56,54,2
+kegg_hsa04151,KEGG (directed),PDGFRB,56,54,2
+kegg_hsa04151,KEGG (directed),PDPK1,9,0,9
+kegg_hsa04151,KEGG (directed),PGF,17,0,17
+kegg_hsa04151,KEGG (directed),PHLPP1,0,0,0
+kegg_hsa04151,KEGG (directed),PHLPP2,1,0,1
+kegg_hsa04151,KEGG (directed),PIK3AP1,0,0,0
+kegg_hsa04151,KEGG (directed),PIK3CA,7,7,0
+kegg_hsa04151,KEGG (directed),PIK3CB,7,7,0
+kegg_hsa04151,KEGG (directed),PIK3CD,7,7,0
+kegg_hsa04151,KEGG (directed),PIK3CG,0,0,0
+kegg_hsa04151,KEGG (directed),PIK3R1,7,7,0
+kegg_hsa04151,KEGG (directed),PIK3R2,7,7,0
+kegg_hsa04151,KEGG (directed),PIK3R3,7,7,0
+kegg_hsa04151,KEGG (directed),PIK3R5,0,0,0
+kegg_hsa04151,KEGG (directed),PIK3R6,0,0,0
+kegg_hsa04151,KEGG (directed),PKN1,1,1,0
+kegg_hsa04151,KEGG (directed),PKN2,1,1,0
+kegg_hsa04151,KEGG (directed),PKN3,1,1,0
+kegg_hsa04151,KEGG (directed),PPP2CA,0,0,0
+kegg_hsa04151,KEGG (directed),PPP2CB,0,0,0
+kegg_hsa04151,KEGG (directed),PPP2R1A,0,0,0
+kegg_hsa04151,KEGG (directed),PPP2R1B,0,0,0
+kegg_hsa04151,KEGG (directed),PPP2R2A,1,0,1
+kegg_hsa04151,KEGG (directed),PPP2R2B,1,0,1
+kegg_hsa04151,KEGG (directed),PPP2R2C,1,0,1
+kegg_hsa04151,KEGG (directed),PPP2R2D,1,0,1
+kegg_hsa04151,KEGG (directed),PPP2R3A,1,0,1
+kegg_hsa04151,KEGG (directed),PPP2R3B,1,0,1
+kegg_hsa04151,KEGG (directed),PPP2R3C,0,0,0
+kegg_hsa04151,KEGG (directed),PPP2R5A,1,0,1
+kegg_hsa04151,KEGG (directed),PPP2R5B,1,0,1
+kegg_hsa04151,KEGG (directed),PPP2R5C,1,0,1
+kegg_hsa04151,KEGG (directed),PPP2R5D,1,0,1
+kegg_hsa04151,KEGG (directed),PPP2R5E,1,0,1
+kegg_hsa04151,KEGG (directed),PRKAA1,1,1,0
+kegg_hsa04151,KEGG (directed),PRKAA2,0,0,0
+kegg_hsa04151,KEGG (directed),PRKCA,1,1,0
+kegg_hsa04151,KEGG (directed),PRL,0,0,0
+kegg_hsa04151,KEGG (directed),PRLR,0,0,0
+kegg_hsa04151,KEGG (directed),PSPN,17,0,17
+kegg_hsa04151,KEGG (directed),PTEN,2,2,0
+kegg_hsa04151,KEGG (directed),PTK2,6,0,6
+kegg_hsa04151,KEGG (directed),RAC1,7,1,6
+kegg_hsa04151,KEGG (directed),RAF1,5,4,1
+kegg_hsa04151,KEGG (directed),RBL2,1,1,0
+kegg_hsa04151,KEGG (directed),RELA,0,0,0
+kegg_hsa04151,KEGG (directed),RELN,0,0,0
+kegg_hsa04151,KEGG (directed),RET,56,54,2
+kegg_hsa04151,KEGG (directed),RHEB,0,0,0
+kegg_hsa04151,KEGG (directed),RPS6,1,1,0
+kegg_hsa04151,KEGG (directed),RPS6KB1,4,2,2
+kegg_hsa04151,KEGG (directed),RPS6KB2,0,0,0
+kegg_hsa04151,KEGG (directed),RPTOR,0,0,0
+kegg_hsa04151,KEGG (directed),RXRA,1,1,0
+kegg_hsa04151,KEGG (directed),SGK1,1,1,0
+kegg_hsa04151,KEGG (directed),SGK2,1,1,0
+kegg_hsa04151,KEGG (directed),SGK3,1,1,0
+kegg_hsa04151,KEGG (directed),SOS1,4,1,3
+kegg_hsa04151,KEGG (directed),SOS2,0,0,0
+kegg_hsa04151,KEGG (directed),SPP1,0,0,0
+kegg_hsa04151,KEGG (directed),STK11,1,0,1
+kegg_hsa04151,KEGG (directed),SYK,1,0,1
+kegg_hsa04151,KEGG (directed),TCL1A,0,0,0
+kegg_hsa04151,KEGG (directed),TCL1B,0,0,0
+kegg_hsa04151,KEGG (directed),TEK,56,54,2
+kegg_hsa04151,KEGG (directed),TGFA,17,0,17
+kegg_hsa04151,KEGG (directed),THBS1,0,0,0
+kegg_hsa04151,KEGG (directed),THBS2,0,0,0
+kegg_hsa04151,KEGG (directed),THBS3,0,0,0
+kegg_hsa04151,KEGG (directed),THBS4,0,0,0
+kegg_hsa04151,KEGG (directed),THEM4,1,0,1
+kegg_hsa04151,KEGG (directed),TLR2,1,0,1
+kegg_hsa04151,KEGG (directed),TLR4,0,0,0
+kegg_hsa04151,KEGG (directed),TNC,0,0,0
+kegg_hsa04151,KEGG (directed),TNN,0,0,0
+kegg_hsa04151,KEGG (directed),TNR,0,0,0
+kegg_hsa04151,KEGG (directed),TNXB,0,0,0
+kegg_hsa04151,KEGG (directed),TP53,1,1,0
+kegg_hsa04151,KEGG (directed),TSC1,0,0,0
+kegg_hsa04151,KEGG (directed),TSC2,0,0,0
+kegg_hsa04151,KEGG (directed),VEGFA,17,0,17
+kegg_hsa04151,KEGG (directed),VEGFB,17,0,17
+kegg_hsa04151,KEGG (directed),VEGFC,17,0,17
+kegg_hsa04151,KEGG (directed),VEGFD,17,0,17
+kegg_hsa04151,KEGG (directed),VTN,0,0,0
+kegg_hsa04151,KEGG (directed),VWF,0,0,0
+kegg_hsa04151,KEGG (directed),YWHAB,2,0,2
+kegg_hsa04151,KEGG (directed),YWHAE,2,0,2
+kegg_hsa04151,KEGG (directed),YWHAG,0,0,0
+kegg_hsa04151,KEGG (directed),YWHAH,2,0,2
+kegg_hsa04151,KEGG (directed),YWHAQ,2,0,2
+kegg_hsa04151,KEGG (directed),YWHAZ,2,0,2
+kegg_hsa04151,KEGG (undirected),AKT1,0,,
+kegg_hsa04151,KEGG (undirected),AKT2,0,,
+kegg_hsa04151,KEGG (undirected),AKT3,36,,
+kegg_hsa04151,KEGG (undirected),ANGPT1,17,,
+kegg_hsa04151,KEGG (undirected),ANGPT2,17,,
+kegg_hsa04151,KEGG (undirected),ANGPT4,17,,
+kegg_hsa04151,KEGG (undirected),AREG,17,,
+kegg_hsa04151,KEGG (undirected),ARTN,17,,
+kegg_hsa04151,KEGG (undirected),ATF2,0,,
+kegg_hsa04151,KEGG (undirected),ATF4,3,,
+kegg_hsa04151,KEGG (undirected),ATF6B,3,,
+kegg_hsa04151,KEGG (undirected),BAD,8,,
+kegg_hsa04151,KEGG (undirected),BCL2,10,,
+kegg_hsa04151,KEGG (undirected),BCL2L1,2,,
+kegg_hsa04151,KEGG (undirected),BCL2L11,1,,
+kegg_hsa04151,KEGG (undirected),BDNF,17,,
+kegg_hsa04151,KEGG (undirected),BRCA1,1,,
+kegg_hsa04151,KEGG (undirected),CASP9,1,,
+kegg_hsa04151,KEGG (undirected),CCND1,1,,
+kegg_hsa04151,KEGG (undirected),CCND2,0,,
+kegg_hsa04151,KEGG (undirected),CCND3,0,,
+kegg_hsa04151,KEGG (undirected),CCNE1,0,,
+kegg_hsa04151,KEGG (undirected),CCNE2,0,,
+kegg_hsa04151,KEGG (undirected),CD19,1,,
+kegg_hsa04151,KEGG (undirected),CDC37,0,,
+kegg_hsa04151,KEGG (undirected),CDK2,0,,
+kegg_hsa04151,KEGG (undirected),CDK4,0,,
+kegg_hsa04151,KEGG (undirected),CDK6,0,,
+kegg_hsa04151,KEGG (undirected),CDKN1A,1,,
+kegg_hsa04151,KEGG (undirected),CDKN1B,2,,
+kegg_hsa04151,KEGG (undirected),CHAD,0,,
+kegg_hsa04151,KEGG (undirected),CHRM1,0,,
+kegg_hsa04151,KEGG (undirected),CHRM2,0,,
+kegg_hsa04151,KEGG (undirected),CHUK,2,,
+kegg_hsa04151,KEGG (undirected),COL1A1,0,,
+kegg_hsa04151,KEGG (undirected),COL1A2,0,,
+kegg_hsa04151,KEGG (undirected),COL2A1,0,,
+kegg_hsa04151,KEGG (undirected),COL4A1,0,,
+kegg_hsa04151,KEGG (undirected),COL4A2,0,,
+kegg_hsa04151,KEGG (undirected),COL4A3,0,,
+kegg_hsa04151,KEGG (undirected),COL4A4,0,,
+kegg_hsa04151,KEGG (undirected),COL4A5,0,,
+kegg_hsa04151,KEGG (undirected),COL4A6,0,,
+kegg_hsa04151,KEGG (undirected),COL6A1,0,,
+kegg_hsa04151,KEGG (undirected),COL6A2,0,,
+kegg_hsa04151,KEGG (undirected),COL6A3,0,,
+kegg_hsa04151,KEGG (undirected),COL6A5,0,,
+kegg_hsa04151,KEGG (undirected),COL6A6,0,,
+kegg_hsa04151,KEGG (undirected),COL9A1,0,,
+kegg_hsa04151,KEGG (undirected),COL9A2,0,,
+kegg_hsa04151,KEGG (undirected),COL9A3,0,,
+kegg_hsa04151,KEGG (undirected),COMP,0,,
+kegg_hsa04151,KEGG (undirected),CREB1,0,,
+kegg_hsa04151,KEGG (undirected),CREB3,3,,
+kegg_hsa04151,KEGG (undirected),CREB3L1,3,,
+kegg_hsa04151,KEGG (undirected),CREB3L2,3,,
+kegg_hsa04151,KEGG (undirected),CREB3L3,3,,
+kegg_hsa04151,KEGG (undirected),CREB3L4,3,,
+kegg_hsa04151,KEGG (undirected),CREB5,3,,
+kegg_hsa04151,KEGG (undirected),CRTC2,1,,
+kegg_hsa04151,KEGG (undirected),CSF1,17,,
+kegg_hsa04151,KEGG (undirected),CSF1R,56,,
+kegg_hsa04151,KEGG (undirected),CSF3,0,,
+kegg_hsa04151,KEGG (undirected),CSF3R,0,,
+kegg_hsa04151,KEGG (undirected),CSH1,0,,
+kegg_hsa04151,KEGG (undirected),CSH2,0,,
+kegg_hsa04151,KEGG (undirected),CSHL1,0,,
+kegg_hsa04151,KEGG (undirected),DDIT4,0,,
+kegg_hsa04151,KEGG (undirected),EFNA1,17,,
+kegg_hsa04151,KEGG (undirected),EFNA2,17,,
+kegg_hsa04151,KEGG (undirected),EFNA3,17,,
+kegg_hsa04151,KEGG (undirected),EFNA4,17,,
+kegg_hsa04151,KEGG (undirected),EFNA5,17,,
+kegg_hsa04151,KEGG (undirected),EGF,17,,
+kegg_hsa04151,KEGG (undirected),EGFR,0,,
+kegg_hsa04151,KEGG (undirected),EIF4B,1,,
+kegg_hsa04151,KEGG (undirected),EIF4E,1,,
+kegg_hsa04151,KEGG (undirected),EIF4E1B,0,,
+kegg_hsa04151,KEGG (undirected),EIF4E2,0,,
+kegg_hsa04151,KEGG (undirected),EIF4EBP1,1,,
+kegg_hsa04151,KEGG (undirected),EPHA2,56,,
+kegg_hsa04151,KEGG (undirected),EPO,0,,
+kegg_hsa04151,KEGG (undirected),EPOR,0,,
+kegg_hsa04151,KEGG (undirected),ERBB2,0,,
+kegg_hsa04151,KEGG (undirected),ERBB3,56,,
+kegg_hsa04151,KEGG (undirected),ERBB4,0,,
+kegg_hsa04151,KEGG (undirected),EREG,17,,
+kegg_hsa04151,KEGG (undirected),F2R,0,,
+kegg_hsa04151,KEGG (undirected),FASLG,1,,
+kegg_hsa04151,KEGG (undirected),FGF1,17,,
+kegg_hsa04151,KEGG (undirected),FGF10,17,,
+kegg_hsa04151,KEGG (undirected),FGF16,17,,
+kegg_hsa04151,KEGG (undirected),FGF17,17,,
+kegg_hsa04151,KEGG (undirected),FGF18,17,,
+kegg_hsa04151,KEGG (undirected),FGF19,17,,
+kegg_hsa04151,KEGG (undirected),FGF2,17,,
+kegg_hsa04151,KEGG (undirected),FGF20,17,,
+kegg_hsa04151,KEGG (undirected),FGF21,17,,
+kegg_hsa04151,KEGG (undirected),FGF22,17,,
+kegg_hsa04151,KEGG (undirected),FGF23,17,,
+kegg_hsa04151,KEGG (undirected),FGF3,17,,
+kegg_hsa04151,KEGG (undirected),FGF4,17,,
+kegg_hsa04151,KEGG (undirected),FGF5,17,,
+kegg_hsa04151,KEGG (undirected),FGF6,17,,
+kegg_hsa04151,KEGG (undirected),FGF7,17,,
+kegg_hsa04151,KEGG (undirected),FGF8,17,,
+kegg_hsa04151,KEGG (undirected),FGF9,17,,
+kegg_hsa04151,KEGG (undirected),FGFR1,0,,
+kegg_hsa04151,KEGG (undirected),FGFR2,0,,
+kegg_hsa04151,KEGG (undirected),FGFR3,0,,
+kegg_hsa04151,KEGG (undirected),FGFR4,0,,
+kegg_hsa04151,KEGG (undirected),FLT1,0,,
+kegg_hsa04151,KEGG (undirected),FLT3,56,,
+kegg_hsa04151,KEGG (undirected),FLT3LG,17,,
+kegg_hsa04151,KEGG (undirected),FLT4,56,,
+kegg_hsa04151,KEGG (undirected),FN1,0,,
+kegg_hsa04151,KEGG (undirected),FOXO3,12,,
+kegg_hsa04151,KEGG (undirected),G6PC1,1,,
+kegg_hsa04151,KEGG (undirected),G6PC2,0,,
+kegg_hsa04151,KEGG (undirected),G6PC3,0,,
+kegg_hsa04151,KEGG (undirected),GDNF,17,,
+kegg_hsa04151,KEGG (undirected),GH1,0,,
+kegg_hsa04151,KEGG (undirected),GH2,0,,
+kegg_hsa04151,KEGG (undirected),GHR,0,,
+kegg_hsa04151,KEGG (undirected),GNB1,0,,
+kegg_hsa04151,KEGG (undirected),GNB2,0,,
+kegg_hsa04151,KEGG (undirected),GNB3,0,,
+kegg_hsa04151,KEGG (undirected),GNB4,0,,
+kegg_hsa04151,KEGG (undirected),GNB5,0,,
+kegg_hsa04151,KEGG (undirected),GNG10,0,,
+kegg_hsa04151,KEGG (undirected),GNG11,0,,
+kegg_hsa04151,KEGG (undirected),GNG12,0,,
+kegg_hsa04151,KEGG (undirected),GNG13,0,,
+kegg_hsa04151,KEGG (undirected),GNG2,0,,
+kegg_hsa04151,KEGG (undirected),GNG3,0,,
+kegg_hsa04151,KEGG (undirected),GNG4,0,,
+kegg_hsa04151,KEGG (undirected),GNG5,0,,
+kegg_hsa04151,KEGG (undirected),GNG7,0,,
+kegg_hsa04151,KEGG (undirected),GNG8,0,,
+kegg_hsa04151,KEGG (undirected),GNGT1,0,,
+kegg_hsa04151,KEGG (undirected),GNGT2,0,,
+kegg_hsa04151,KEGG (undirected),GRB2,18,,
+kegg_hsa04151,KEGG (undirected),GSK3B,4,,
+kegg_hsa04151,KEGG (undirected),GYS1,1,,
+kegg_hsa04151,KEGG (undirected),GYS2,0,,
+kegg_hsa04151,KEGG (undirected),HGF,17,,
+kegg_hsa04151,KEGG (undirected),HRAS,8,,
+kegg_hsa04151,KEGG (undirected),HSP90AA1,0,,
+kegg_hsa04151,KEGG (undirected),HSP90AB1,0,,
+kegg_hsa04151,KEGG (undirected),HSP90B1,0,,
+kegg_hsa04151,KEGG (undirected),IBSP,0,,
+kegg_hsa04151,KEGG (undirected),IFNA1,0,,
+kegg_hsa04151,KEGG (undirected),IFNA10,0,,
+kegg_hsa04151,KEGG (undirected),IFNA13,0,,
+kegg_hsa04151,KEGG (undirected),IFNA14,0,,
+kegg_hsa04151,KEGG (undirected),IFNA16,0,,
+kegg_hsa04151,KEGG (undirected),IFNA17,0,,
+kegg_hsa04151,KEGG (undirected),IFNA2,0,,
+kegg_hsa04151,KEGG (undirected),IFNA21,0,,
+kegg_hsa04151,KEGG (undirected),IFNA4,0,,
+kegg_hsa04151,KEGG (undirected),IFNA5,0,,
+kegg_hsa04151,KEGG (undirected),IFNA6,0,,
+kegg_hsa04151,KEGG (undirected),IFNA7,0,,
+kegg_hsa04151,KEGG (undirected),IFNA8,0,,
+kegg_hsa04151,KEGG (undirected),IFNAR1,0,,
+kegg_hsa04151,KEGG (undirected),IFNAR2,0,,
+kegg_hsa04151,KEGG (undirected),IFNB1,0,,
+kegg_hsa04151,KEGG (undirected),IGF1,17,,
+kegg_hsa04151,KEGG (undirected),IGF1R,56,,
+kegg_hsa04151,KEGG (undirected),IGF2,17,,
+kegg_hsa04151,KEGG (undirected),IKBKB,0,,
+kegg_hsa04151,KEGG (undirected),IKBKG,0,,
+kegg_hsa04151,KEGG (undirected),IL2,0,,
+kegg_hsa04151,KEGG (undirected),IL2RA,0,,
+kegg_hsa04151,KEGG (undirected),IL2RB,0,,
+kegg_hsa04151,KEGG (undirected),IL2RG,0,,
+kegg_hsa04151,KEGG (undirected),IL3,0,,
+kegg_hsa04151,KEGG (undirected),IL3RA,0,,
+kegg_hsa04151,KEGG (undirected),IL4,0,,
+kegg_hsa04151,KEGG (undirected),IL4R,0,,
+kegg_hsa04151,KEGG (undirected),IL6,0,,
+kegg_hsa04151,KEGG (undirected),IL6R,0,,
+kegg_hsa04151,KEGG (undirected),IL7,0,,
+kegg_hsa04151,KEGG (undirected),IL7R,0,,
+kegg_hsa04151,KEGG (undirected),INS,17,,
+kegg_hsa04151,KEGG (undirected),INSR,56,,
+kegg_hsa04151,KEGG (undirected),IRS1,23,,
+kegg_hsa04151,KEGG (undirected),ITGA1,0,,
+kegg_hsa04151,KEGG (undirected),ITGA10,0,,
+kegg_hsa04151,KEGG (undirected),ITGA11,0,,
+kegg_hsa04151,KEGG (undirected),ITGA2,0,,
+kegg_hsa04151,KEGG (undirected),ITGA2B,0,,
+kegg_hsa04151,KEGG (undirected),ITGA3,0,,
+kegg_hsa04151,KEGG (undirected),ITGA4,0,,
+kegg_hsa04151,KEGG (undirected),ITGA5,0,,
+kegg_hsa04151,KEGG (undirected),ITGA6,0,,
+kegg_hsa04151,KEGG (undirected),ITGA7,0,,
+kegg_hsa04151,KEGG (undirected),ITGA8,0,,
+kegg_hsa04151,KEGG (undirected),ITGA9,0,,
+kegg_hsa04151,KEGG (undirected),ITGAV,0,,
+kegg_hsa04151,KEGG (undirected),ITGB1,0,,
+kegg_hsa04151,KEGG (undirected),ITGB3,0,,
+kegg_hsa04151,KEGG (undirected),ITGB4,0,,
+kegg_hsa04151,KEGG (undirected),ITGB5,0,,
+kegg_hsa04151,KEGG (undirected),ITGB6,0,,
+kegg_hsa04151,KEGG (undirected),ITGB7,0,,
+kegg_hsa04151,KEGG (undirected),ITGB8,0,,
+kegg_hsa04151,KEGG (undirected),JAK1,6,,
+kegg_hsa04151,KEGG (undirected),JAK2,0,,
+kegg_hsa04151,KEGG (undirected),JAK3,0,,
+kegg_hsa04151,KEGG (undirected),KDR,56,,
+kegg_hsa04151,KEGG (undirected),KIT,56,,
+kegg_hsa04151,KEGG (undirected),KITLG,17,,
+kegg_hsa04151,KEGG (undirected),KRAS,8,,
+kegg_hsa04151,KEGG (undirected),LAMA1,0,,
+kegg_hsa04151,KEGG (undirected),LAMA2,0,,
+kegg_hsa04151,KEGG (undirected),LAMA3,0,,
+kegg_hsa04151,KEGG (undirected),LAMA4,0,,
+kegg_hsa04151,KEGG (undirected),LAMA5,0,,
+kegg_hsa04151,KEGG (undirected),LAMB1,0,,
+kegg_hsa04151,KEGG (undirected),LAMB2,0,,
+kegg_hsa04151,KEGG (undirected),LAMB3,0,,
+kegg_hsa04151,KEGG (undirected),LAMB4,0,,
+kegg_hsa04151,KEGG (undirected),LAMC1,0,,
+kegg_hsa04151,KEGG (undirected),LAMC2,0,,
+kegg_hsa04151,KEGG (undirected),LAMC3,0,,
+kegg_hsa04151,KEGG (undirected),LPAR1,0,,
+kegg_hsa04151,KEGG (undirected),LPAR2,0,,
+kegg_hsa04151,KEGG (undirected),LPAR3,0,,
+kegg_hsa04151,KEGG (undirected),LPAR4,0,,
+kegg_hsa04151,KEGG (undirected),LPAR5,0,,
+kegg_hsa04151,KEGG (undirected),LPAR6,0,,
+kegg_hsa04151,KEGG (undirected),MAGI1,1,,
+kegg_hsa04151,KEGG (undirected),MAGI2,1,,
+kegg_hsa04151,KEGG (undirected),MAP2K1,2,,
+kegg_hsa04151,KEGG (undirected),MAP2K2,0,,
+kegg_hsa04151,KEGG (undirected),MAPK1,1,,
+kegg_hsa04151,KEGG (undirected),MAPK3,0,,
+kegg_hsa04151,KEGG (undirected),MCL1,8,,
+kegg_hsa04151,KEGG (undirected),MDM2,2,,
+kegg_hsa04151,KEGG (undirected),MET,56,,
+kegg_hsa04151,KEGG (undirected),MLST8,0,,
+kegg_hsa04151,KEGG (undirected),MTCP1,1,,
+kegg_hsa04151,KEGG (undirected),MTOR,1,,
+kegg_hsa04151,KEGG (undirected),MYB,1,,
+kegg_hsa04151,KEGG (undirected),MYC,1,,
+kegg_hsa04151,KEGG (undirected),NFKB1,3,,
+kegg_hsa04151,KEGG (undirected),NGF,17,,
+kegg_hsa04151,KEGG (undirected),NGFR,56,,
+kegg_hsa04151,KEGG (undirected),NOS3,1,,
+kegg_hsa04151,KEGG (undirected),NR4A1,3,,
+kegg_hsa04151,KEGG (undirected),NRAS,8,,
+kegg_hsa04151,KEGG (undirected),NRTN,17,,
+kegg_hsa04151,KEGG (undirected),NTF3,17,,
+kegg_hsa04151,KEGG (undirected),NTF4,17,,
+kegg_hsa04151,KEGG (undirected),NTRK1,56,,
+kegg_hsa04151,KEGG (undirected),NTRK2,56,,
+kegg_hsa04151,KEGG (undirected),OSM,0,,
+kegg_hsa04151,KEGG (undirected),OSMR,0,,
+kegg_hsa04151,KEGG (undirected),PCK1,1,,
+kegg_hsa04151,KEGG (undirected),PCK2,0,,
+kegg_hsa04151,KEGG (undirected),PDGFA,17,,
+kegg_hsa04151,KEGG (undirected),PDGFB,17,,
+kegg_hsa04151,KEGG (undirected),PDGFC,17,,
+kegg_hsa04151,KEGG (undirected),PDGFD,17,,
+kegg_hsa04151,KEGG (undirected),PDGFRA,56,,
+kegg_hsa04151,KEGG (undirected),PDGFRB,56,,
+kegg_hsa04151,KEGG (undirected),PDPK1,9,,
+kegg_hsa04151,KEGG (undirected),PGF,17,,
+kegg_hsa04151,KEGG (undirected),PHLPP1,0,,
+kegg_hsa04151,KEGG (undirected),PHLPP2,1,,
+kegg_hsa04151,KEGG (undirected),PIK3AP1,0,,
+kegg_hsa04151,KEGG (undirected),PIK3CA,7,,
+kegg_hsa04151,KEGG (undirected),PIK3CB,7,,
+kegg_hsa04151,KEGG (undirected),PIK3CD,7,,
+kegg_hsa04151,KEGG (undirected),PIK3CG,0,,
+kegg_hsa04151,KEGG (undirected),PIK3R1,7,,
+kegg_hsa04151,KEGG (undirected),PIK3R2,7,,
+kegg_hsa04151,KEGG (undirected),PIK3R3,7,,
+kegg_hsa04151,KEGG (undirected),PIK3R5,0,,
+kegg_hsa04151,KEGG (undirected),PIK3R6,0,,
+kegg_hsa04151,KEGG (undirected),PKN1,1,,
+kegg_hsa04151,KEGG (undirected),PKN2,1,,
+kegg_hsa04151,KEGG (undirected),PKN3,1,,
+kegg_hsa04151,KEGG (undirected),PPP2CA,0,,
+kegg_hsa04151,KEGG (undirected),PPP2CB,0,,
+kegg_hsa04151,KEGG (undirected),PPP2R1A,0,,
+kegg_hsa04151,KEGG (undirected),PPP2R1B,0,,
+kegg_hsa04151,KEGG (undirected),PPP2R2A,1,,
+kegg_hsa04151,KEGG (undirected),PPP2R2B,1,,
+kegg_hsa04151,KEGG (undirected),PPP2R2C,1,,
+kegg_hsa04151,KEGG (undirected),PPP2R2D,1,,
+kegg_hsa04151,KEGG (undirected),PPP2R3A,1,,
+kegg_hsa04151,KEGG (undirected),PPP2R3B,1,,
+kegg_hsa04151,KEGG (undirected),PPP2R3C,0,,
+kegg_hsa04151,KEGG (undirected),PPP2R5A,1,,
+kegg_hsa04151,KEGG (undirected),PPP2R5B,1,,
+kegg_hsa04151,KEGG (undirected),PPP2R5C,1,,
+kegg_hsa04151,KEGG (undirected),PPP2R5D,1,,
+kegg_hsa04151,KEGG (undirected),PPP2R5E,1,,
+kegg_hsa04151,KEGG (undirected),PRKAA1,1,,
+kegg_hsa04151,KEGG (undirected),PRKAA2,0,,
+kegg_hsa04151,KEGG (undirected),PRKCA,1,,
+kegg_hsa04151,KEGG (undirected),PRL,0,,
+kegg_hsa04151,KEGG (undirected),PRLR,0,,
+kegg_hsa04151,KEGG (undirected),PSPN,17,,
+kegg_hsa04151,KEGG (undirected),PTEN,2,,
+kegg_hsa04151,KEGG (undirected),PTK2,6,,
+kegg_hsa04151,KEGG (undirected),RAC1,7,,
+kegg_hsa04151,KEGG (undirected),RAF1,5,,
+kegg_hsa04151,KEGG (undirected),RBL2,1,,
+kegg_hsa04151,KEGG (undirected),RELA,0,,
+kegg_hsa04151,KEGG (undirected),RELN,0,,
+kegg_hsa04151,KEGG (undirected),RET,56,,
+kegg_hsa04151,KEGG (undirected),RHEB,0,,
+kegg_hsa04151,KEGG (undirected),RPS6,1,,
+kegg_hsa04151,KEGG (undirected),RPS6KB1,4,,
+kegg_hsa04151,KEGG (undirected),RPS6KB2,0,,
+kegg_hsa04151,KEGG (undirected),RPTOR,0,,
+kegg_hsa04151,KEGG (undirected),RXRA,1,,
+kegg_hsa04151,KEGG (undirected),SGK1,1,,
+kegg_hsa04151,KEGG (undirected),SGK2,1,,
+kegg_hsa04151,KEGG (undirected),SGK3,1,,
+kegg_hsa04151,KEGG (undirected),SOS1,4,,
+kegg_hsa04151,KEGG (undirected),SOS2,0,,
+kegg_hsa04151,KEGG (undirected),SPP1,0,,
+kegg_hsa04151,KEGG (undirected),STK11,1,,
+kegg_hsa04151,KEGG (undirected),SYK,1,,
+kegg_hsa04151,KEGG (undirected),TCL1A,0,,
+kegg_hsa04151,KEGG (undirected),TCL1B,0,,
+kegg_hsa04151,KEGG (undirected),TEK,56,,
+kegg_hsa04151,KEGG (undirected),TGFA,17,,
+kegg_hsa04151,KEGG (undirected),THBS1,0,,
+kegg_hsa04151,KEGG (undirected),THBS2,0,,
+kegg_hsa04151,KEGG (undirected),THBS3,0,,
+kegg_hsa04151,KEGG (undirected),THBS4,0,,
+kegg_hsa04151,KEGG (undirected),THEM4,1,,
+kegg_hsa04151,KEGG (undirected),TLR2,1,,
+kegg_hsa04151,KEGG (undirected),TLR4,0,,
+kegg_hsa04151,KEGG (undirected),TNC,0,,
+kegg_hsa04151,KEGG (undirected),TNN,0,,
+kegg_hsa04151,KEGG (undirected),TNR,0,,
+kegg_hsa04151,KEGG (undirected),TNXB,0,,
+kegg_hsa04151,KEGG (undirected),TP53,1,,
+kegg_hsa04151,KEGG (undirected),TSC1,0,,
+kegg_hsa04151,KEGG (undirected),TSC2,0,,
+kegg_hsa04151,KEGG (undirected),VEGFA,17,,
+kegg_hsa04151,KEGG (undirected),VEGFB,17,,
+kegg_hsa04151,KEGG (undirected),VEGFC,17,,
+kegg_hsa04151,KEGG (undirected),VEGFD,17,,
+kegg_hsa04151,KEGG (undirected),VTN,0,,
+kegg_hsa04151,KEGG (undirected),VWF,0,,
+kegg_hsa04151,KEGG (undirected),YWHAB,2,,
+kegg_hsa04151,KEGG (undirected),YWHAE,2,,
+kegg_hsa04151,KEGG (undirected),YWHAG,0,,
+kegg_hsa04151,KEGG (undirected),YWHAH,2,,
+kegg_hsa04151,KEGG (undirected),YWHAQ,2,,
+kegg_hsa04151,KEGG (undirected),YWHAZ,2,,
+kegg_hsa04151,STRING ≥0.400,AKT1,248,,
+kegg_hsa04151,STRING ≥0.400,AKT2,121,,
+kegg_hsa04151,STRING ≥0.400,AKT3,118,,
+kegg_hsa04151,STRING ≥0.400,ANGPT1,79,,
+kegg_hsa04151,STRING ≥0.400,ANGPT2,80,,
+kegg_hsa04151,STRING ≥0.400,ANGPT4,27,,
+kegg_hsa04151,STRING ≥0.400,AREG,58,,
+kegg_hsa04151,STRING ≥0.400,ARTN,44,,
+kegg_hsa04151,STRING ≥0.400,ATF2,25,,
+kegg_hsa04151,STRING ≥0.400,ATF4,43,,
+kegg_hsa04151,STRING ≥0.400,ATF6B,18,,
+kegg_hsa04151,STRING ≥0.400,BAD,31,,
+kegg_hsa04151,STRING ≥0.400,BCL2,152,,
+kegg_hsa04151,STRING ≥0.400,BCL2L1,86,,
+kegg_hsa04151,STRING ≥0.400,BCL2L11,66,,
+kegg_hsa04151,STRING ≥0.400,BDNF,100,,
+kegg_hsa04151,STRING ≥0.400,BRCA1,67,,
+kegg_hsa04151,STRING ≥0.400,CASP9,62,,
+kegg_hsa04151,STRING ≥0.400,CCND1,120,,
+kegg_hsa04151,STRING ≥0.400,CCND2,45,,
+kegg_hsa04151,STRING ≥0.400,CCND3,35,,
+kegg_hsa04151,STRING ≥0.400,CCNE1,38,,
+kegg_hsa04151,STRING ≥0.400,CCNE2,18,,
+kegg_hsa04151,STRING ≥0.400,CD19,68,,
+kegg_hsa04151,STRING ≥0.400,CDC37,45,,
+kegg_hsa04151,STRING ≥0.400,CDK2,54,,
+kegg_hsa04151,STRING ≥0.400,CDK4,62,,
+kegg_hsa04151,STRING ≥0.400,CDK6,47,,
+kegg_hsa04151,STRING ≥0.400,CDKN1A,66,,
+kegg_hsa04151,STRING ≥0.400,CDKN1B,71,,
+kegg_hsa04151,STRING ≥0.400,CHAD,30,,
+kegg_hsa04151,STRING ≥0.400,CHRM1,13,,
+kegg_hsa04151,STRING ≥0.400,CHRM2,28,,
+kegg_hsa04151,STRING ≥0.400,CHUK,44,,
+kegg_hsa04151,STRING ≥0.400,COL1A1,95,,
+kegg_hsa04151,STRING ≥0.400,COL1A2,68,,
+kegg_hsa04151,STRING ≥0.400,COL2A1,52,,
+kegg_hsa04151,STRING ≥0.400,COL4A1,59,,
+kegg_hsa04151,STRING ≥0.400,COL4A2,57,,
+kegg_hsa04151,STRING ≥0.400,COL4A3,50,,
+kegg_hsa04151,STRING ≥0.400,COL4A4,48,,
+kegg_hsa04151,STRING ≥0.400,COL4A5,51,,
+kegg_hsa04151,STRING ≥0.400,COL4A6,42,,
+kegg_hsa04151,STRING ≥0.400,COL6A1,60,,
+kegg_hsa04151,STRING ≥0.400,COL6A2,58,,
+kegg_hsa04151,STRING ≥0.400,COL6A3,57,,
+kegg_hsa04151,STRING ≥0.400,COL6A5,45,,
+kegg_hsa04151,STRING ≥0.400,COL6A6,46,,
+kegg_hsa04151,STRING ≥0.400,COL9A1,48,,
+kegg_hsa04151,STRING ≥0.400,COL9A2,47,,
+kegg_hsa04151,STRING ≥0.400,COL9A3,46,,
+kegg_hsa04151,STRING ≥0.400,COMP,37,,
+kegg_hsa04151,STRING ≥0.400,CREB1,97,,
+kegg_hsa04151,STRING ≥0.400,CREB3,20,,
+kegg_hsa04151,STRING ≥0.400,CREB3L1,19,,
+kegg_hsa04151,STRING ≥0.400,CREB3L2,19,,
+kegg_hsa04151,STRING ≥0.400,CREB3L3,21,,
+kegg_hsa04151,STRING ≥0.400,CREB3L4,17,,
+kegg_hsa04151,STRING ≥0.400,CREB5,18,,
+kegg_hsa04151,STRING ≥0.400,CRTC2,32,,
+kegg_hsa04151,STRING ≥0.400,CSF1,95,,
+kegg_hsa04151,STRING ≥0.400,CSF1R,97,,
+kegg_hsa04151,STRING ≥0.400,CSF3,105,,
+kegg_hsa04151,STRING ≥0.400,CSF3R,48,,
+kegg_hsa04151,STRING ≥0.400,CSH1,33,,
+kegg_hsa04151,STRING ≥0.400,CSH2,33,,
+kegg_hsa04151,STRING ≥0.400,CSHL1,24,,
+kegg_hsa04151,STRING ≥0.400,DDIT4,34,,
+kegg_hsa04151,STRING ≥0.400,EFNA1,35,,
+kegg_hsa04151,STRING ≥0.400,EFNA2,30,,
+kegg_hsa04151,STRING ≥0.400,EFNA3,37,,
+kegg_hsa04151,STRING ≥0.400,EFNA4,35,,
+kegg_hsa04151,STRING ≥0.400,EFNA5,39,,
+kegg_hsa04151,STRING ≥0.400,EGF,165,,
+kegg_hsa04151,STRING ≥0.400,EGFR,184,,
+kegg_hsa04151,STRING ≥0.400,EIF4B,23,,
+kegg_hsa04151,STRING ≥0.400,EIF4E,50,,
+kegg_hsa04151,STRING ≥0.400,EIF4E1B,4,,
+kegg_hsa04151,STRING ≥0.400,EIF4E2,8,,
+kegg_hsa04151,STRING ≥0.400,EIF4EBP1,51,,
+kegg_hsa04151,STRING ≥0.400,EPHA2,95,,
+kegg_hsa04151,STRING ≥0.400,EPO,104,,
+kegg_hsa04151,STRING ≥0.400,EPOR,55,,
+kegg_hsa04151,STRING ≥0.400,ERBB2,150,,
+kegg_hsa04151,STRING ≥0.400,ERBB3,97,,
+kegg_hsa04151,STRING ≥0.400,ERBB4,87,,
+kegg_hsa04151,STRING ≥0.400,EREG,46,,
+kegg_hsa04151,STRING ≥0.400,F2R,25,,
+kegg_hsa04151,STRING ≥0.400,FASLG,50,,
+kegg_hsa04151,STRING ≥0.400,FGF1,84,,
+kegg_hsa04151,STRING ≥0.400,FGF10,101,,
+kegg_hsa04151,STRING ≥0.400,FGF16,99,,
+kegg_hsa04151,STRING ≥0.400,FGF17,101,,
+kegg_hsa04151,STRING ≥0.400,FGF18,103,,
+kegg_hsa04151,STRING ≥0.400,FGF19,65,,
+kegg_hsa04151,STRING ≥0.400,FGF2,131,,
+kegg_hsa04151,STRING ≥0.400,FGF20,99,,
+kegg_hsa04151,STRING ≥0.400,FGF21,60,,
+kegg_hsa04151,STRING ≥0.400,FGF22,99,,
+kegg_hsa04151,STRING ≥0.400,FGF23,65,,
+kegg_hsa04151,STRING ≥0.400,FGF3,100,,
+kegg_hsa04151,STRING ≥0.400,FGF4,99,,
+kegg_hsa04151,STRING ≥0.400,FGF5,98,,
+kegg_hsa04151,STRING ≥0.400,FGF6,99,,
+kegg_hsa04151,STRING ≥0.400,FGF7,105,,
+kegg_hsa04151,STRING ≥0.400,FGF8,102,,
+kegg_hsa04151,STRING ≥0.400,FGF9,101,,
+kegg_hsa04151,STRING ≥0.400,FGFR1,101,,
+kegg_hsa04151,STRING ≥0.400,FGFR2,90,,
+kegg_hsa04151,STRING ≥0.400,FGFR3,93,,
+kegg_hsa04151,STRING ≥0.400,FGFR4,84,,
+kegg_hsa04151,STRING ≥0.400,FLT1,96,,
+kegg_hsa04151,STRING ≥0.400,FLT3,105,,
+kegg_hsa04151,STRING ≥0.400,FLT3LG,63,,
+kegg_hsa04151,STRING ≥0.400,FLT4,90,,
+kegg_hsa04151,STRING ≥0.400,FN1,153,,
+kegg_hsa04151,STRING ≥0.400,FOXO3,92,,
+kegg_hsa04151,STRING ≥0.400,G6PC1,27,,
+kegg_hsa04151,STRING ≥0.400,G6PC2,16,,
+kegg_hsa04151,STRING ≥0.400,G6PC3,19,,
+kegg_hsa04151,STRING ≥0.400,GDNF,80,,
+kegg_hsa04151,STRING ≥0.400,GH1,30,,
+kegg_hsa04151,STRING ≥0.400,GH2,15,,
+kegg_hsa04151,STRING ≥0.400,GHR,48,,
+kegg_hsa04151,STRING ≥0.400,GNB1,60,,
+kegg_hsa04151,STRING ≥0.400,GNB2,54,,
+kegg_hsa04151,STRING ≥0.400,GNB3,50,,
+kegg_hsa04151,STRING ≥0.400,GNB4,51,,
+kegg_hsa04151,STRING ≥0.400,GNB5,50,,
+kegg_hsa04151,STRING ≥0.400,GNG10,46,,
+kegg_hsa04151,STRING ≥0.400,GNG11,46,,
+kegg_hsa04151,STRING ≥0.400,GNG12,48,,
+kegg_hsa04151,STRING ≥0.400,GNG13,46,,
+kegg_hsa04151,STRING ≥0.400,GNG2,51,,
+kegg_hsa04151,STRING ≥0.400,GNG3,46,,
+kegg_hsa04151,STRING ≥0.400,GNG4,47,,
+kegg_hsa04151,STRING ≥0.400,GNG5,46,,
+kegg_hsa04151,STRING ≥0.400,GNG7,46,,
+kegg_hsa04151,STRING ≥0.400,GNG8,46,,
+kegg_hsa04151,STRING ≥0.400,GNGT1,46,,
+kegg_hsa04151,STRING ≥0.400,GNGT2,47,,
+kegg_hsa04151,STRING ≥0.400,GRB2,135,,
+kegg_hsa04151,STRING ≥0.400,GSK3B,130,,
+kegg_hsa04151,STRING ≥0.400,GYS1,12,,
+kegg_hsa04151,STRING ≥0.400,GYS2,12,,
+kegg_hsa04151,STRING ≥0.400,HGF,138,,
+kegg_hsa04151,STRING ≥0.400,HRAS,155,,
+kegg_hsa04151,STRING ≥0.400,HSP90AA1,102,,
+kegg_hsa04151,STRING ≥0.400,HSP90AB1,89,,
+kegg_hsa04151,STRING ≥0.400,HSP90B1,35,,
+kegg_hsa04151,STRING ≥0.400,IBSP,35,,
+kegg_hsa04151,STRING ≥0.400,IFNA1,71,,
+kegg_hsa04151,STRING ≥0.400,IFNA10,46,,
+kegg_hsa04151,STRING ≥0.400,IFNA13,40,,
+kegg_hsa04151,STRING ≥0.400,IFNA14,47,,
+kegg_hsa04151,STRING ≥0.400,IFNA16,47,,
+kegg_hsa04151,STRING ≥0.400,IFNA17,42,,
+kegg_hsa04151,STRING ≥0.400,IFNA2,50,,
+kegg_hsa04151,STRING ≥0.400,IFNA21,48,,
+kegg_hsa04151,STRING ≥0.400,IFNA4,46,,
+kegg_hsa04151,STRING ≥0.400,IFNA5,47,,
+kegg_hsa04151,STRING ≥0.400,IFNA6,48,,
+kegg_hsa04151,STRING ≥0.400,IFNA7,47,,
+kegg_hsa04151,STRING ≥0.400,IFNA8,48,,
+kegg_hsa04151,STRING ≥0.400,IFNAR1,44,,
+kegg_hsa04151,STRING ≥0.400,IFNAR2,36,,
+kegg_hsa04151,STRING ≥0.400,IFNB1,64,,
+kegg_hsa04151,STRING ≥0.400,IGF1,150,,
+kegg_hsa04151,STRING ≥0.400,IGF1R,124,,
+kegg_hsa04151,STRING ≥0.400,IGF2,83,,
+kegg_hsa04151,STRING ≥0.400,IKBKB,50,,
+kegg_hsa04151,STRING ≥0.400,IKBKG,43,,
+kegg_hsa04151,STRING ≥0.400,IL2,117,,
+kegg_hsa04151,STRING ≥0.400,IL2RA,58,,
+kegg_hsa04151,STRING ≥0.400,IL2RB,57,,
+kegg_hsa04151,STRING ≥0.400,IL2RG,58,,
+kegg_hsa04151,STRING ≥0.400,IL3,80,,
+kegg_hsa04151,STRING ≥0.400,IL3RA,56,,
+kegg_hsa04151,STRING ≥0.400,IL4,110,,
+kegg_hsa04151,STRING ≥0.400,IL4R,44,,
+kegg_hsa04151,STRING ≥0.400,IL6,179,,
+kegg_hsa04151,STRING ≥0.400,IL6R,60,,
+kegg_hsa04151,STRING ≥0.400,IL7,77,,
+kegg_hsa04151,STRING ≥0.400,IL7R,71,,
+kegg_hsa04151,STRING ≥0.400,INS,175,,
+kegg_hsa04151,STRING ≥0.400,INSR,133,,
+kegg_hsa04151,STRING ≥0.400,IRS1,112,,
+kegg_hsa04151,STRING ≥0.400,ITGA1,70,,
+kegg_hsa04151,STRING ≥0.400,ITGA10,65,,
+kegg_hsa04151,STRING ≥0.400,ITGA11,66,,
+kegg_hsa04151,STRING ≥0.400,ITGA2,87,,
+kegg_hsa04151,STRING ≥0.400,ITGA2B,96,,
+kegg_hsa04151,STRING ≥0.400,ITGA3,74,,
+kegg_hsa04151,STRING ≥0.400,ITGA4,76,,
+kegg_hsa04151,STRING ≥0.400,ITGA5,108,,
+kegg_hsa04151,STRING ≥0.400,ITGA6,85,,
+kegg_hsa04151,STRING ≥0.400,ITGA7,67,,
+kegg_hsa04151,STRING ≥0.400,ITGA8,68,,
+kegg_hsa04151,STRING ≥0.400,ITGA9,70,,
+kegg_hsa04151,STRING ≥0.400,ITGAV,94,,
+kegg_hsa04151,STRING ≥0.400,ITGB1,157,,
+kegg_hsa04151,STRING ≥0.400,ITGB3,104,,
+kegg_hsa04151,STRING ≥0.400,ITGB4,77,,
+kegg_hsa04151,STRING ≥0.400,ITGB5,68,,
+kegg_hsa04151,STRING ≥0.400,ITGB6,68,,
+kegg_hsa04151,STRING ≥0.400,ITGB7,68,,
+kegg_hsa04151,STRING ≥0.400,ITGB8,69,,
+kegg_hsa04151,STRING ≥0.400,JAK1,100,,
+kegg_hsa04151,STRING ≥0.400,JAK2,127,,
+kegg_hsa04151,STRING ≥0.400,JAK3,75,,
+kegg_hsa04151,STRING ≥0.400,KDR,124,,
+kegg_hsa04151,STRING ≥0.400,KIT,139,,
+kegg_hsa04151,STRING ≥0.400,KITLG,89,,
+kegg_hsa04151,STRING ≥0.400,KRAS,181,,
+kegg_hsa04151,STRING ≥0.400,LAMA1,49,,
+kegg_hsa04151,STRING ≥0.400,LAMA2,51,,
+kegg_hsa04151,STRING ≥0.400,LAMA3,42,,
+kegg_hsa04151,STRING ≥0.400,LAMA4,49,,
+kegg_hsa04151,STRING ≥0.400,LAMA5,49,,
+kegg_hsa04151,STRING ≥0.400,LAMB1,53,,
+kegg_hsa04151,STRING ≥0.400,LAMB2,47,,
+kegg_hsa04151,STRING ≥0.400,LAMB3,45,,
+kegg_hsa04151,STRING ≥0.400,LAMB4,31,,
+kegg_hsa04151,STRING ≥0.400,LAMC1,54,,
+kegg_hsa04151,STRING ≥0.400,LAMC2,45,,
+kegg_hsa04151,STRING ≥0.400,LAMC3,35,,
+kegg_hsa04151,STRING ≥0.400,LPAR1,31,,
+kegg_hsa04151,STRING ≥0.400,LPAR2,28,,
+kegg_hsa04151,STRING ≥0.400,LPAR3,29,,
+kegg_hsa04151,STRING ≥0.400,LPAR4,12,,
+kegg_hsa04151,STRING ≥0.400,LPAR5,30,,
+kegg_hsa04151,STRING ≥0.400,LPAR6,14,,
+kegg_hsa04151,STRING ≥0.400,MAGI1,5,,
+kegg_hsa04151,STRING ≥0.400,MAGI2,5,,
+kegg_hsa04151,STRING ≥0.400,MAP2K1,84,,
+kegg_hsa04151,STRING ≥0.400,MAP2K2,47,,
+kegg_hsa04151,STRING ≥0.400,MAPK1,147,,
+kegg_hsa04151,STRING ≥0.400,MAPK3,179,,
+kegg_hsa04151,STRING ≥0.400,MCL1,69,,
+kegg_hsa04151,STRING ≥0.400,MDM2,92,,
+kegg_hsa04151,STRING ≥0.400,MET,118,,
+kegg_hsa04151,STRING ≥0.400,MLST8,42,,
+kegg_hsa04151,STRING ≥0.400,MTCP1,5,,
+kegg_hsa04151,STRING ≥0.400,MTOR,190,,
+kegg_hsa04151,STRING ≥0.400,MYB,37,,
+kegg_hsa04151,STRING ≥0.400,MYC,153,,
+kegg_hsa04151,STRING ≥0.400,NFKB1,138,,
+kegg_hsa04151,STRING ≥0.400,NGF,101,,
+kegg_hsa04151,STRING ≥0.400,NGFR,91,,
+kegg_hsa04151,STRING ≥0.400,NOS3,67,,
+kegg_hsa04151,STRING ≥0.400,NR4A1,23,,
+kegg_hsa04151,STRING ≥0.400,NRAS,156,,
+kegg_hsa04151,STRING ≥0.400,NRTN,44,,
+kegg_hsa04151,STRING ≥0.400,NTF3,66,,
+kegg_hsa04151,STRING ≥0.400,NTF4,45,,
+kegg_hsa04151,STRING ≥0.400,NTRK1,90,,
+kegg_hsa04151,STRING ≥0.400,NTRK2,79,,
+kegg_hsa04151,STRING ≥0.400,OSM,50,,
+kegg_hsa04151,STRING ≥0.400,OSMR,34,,
+kegg_hsa04151,STRING ≥0.400,PCK1,19,,
+kegg_hsa04151,STRING ≥0.400,PCK2,13,,
+kegg_hsa04151,STRING ≥0.400,PDGFA,91,,
+kegg_hsa04151,STRING ≥0.400,PDGFB,101,,
+kegg_hsa04151,STRING ≥0.400,PDGFC,40,,
+kegg_hsa04151,STRING ≥0.400,PDGFD,35,,
+kegg_hsa04151,STRING ≥0.400,PDGFRA,109,,
+kegg_hsa04151,STRING ≥0.400,PDGFRB,115,,
+kegg_hsa04151,STRING ≥0.400,PDPK1,89,,
+kegg_hsa04151,STRING ≥0.400,PGF,85,,
+kegg_hsa04151,STRING ≥0.400,PHLPP1,24,,
+kegg_hsa04151,STRING ≥0.400,PHLPP2,15,,
+kegg_hsa04151,STRING ≥0.400,PIK3AP1,14,,
+kegg_hsa04151,STRING ≥0.400,PIK3CA,219,,
+kegg_hsa04151,STRING ≥0.400,PIK3CB,209,,
+kegg_hsa04151,STRING ≥0.400,PIK3CD,202,,
+kegg_hsa04151,STRING ≥0.400,PIK3CG,210,,
+kegg_hsa04151,STRING ≥0.400,PIK3R1,164,,
+kegg_hsa04151,STRING ≥0.400,PIK3R2,116,,
+kegg_hsa04151,STRING ≥0.400,PIK3R3,87,,
+kegg_hsa04151,STRING ≥0.400,PIK3R5,49,,
+kegg_hsa04151,STRING ≥0.400,PIK3R6,44,,
+kegg_hsa04151,STRING ≥0.400,PKN1,12,,
+kegg_hsa04151,STRING ≥0.400,PKN2,9,,
+kegg_hsa04151,STRING ≥0.400,PKN3,5,,
+kegg_hsa04151,STRING ≥0.400,PPP2CA,66,,
+kegg_hsa04151,STRING ≥0.400,PPP2CB,54,,
+kegg_hsa04151,STRING ≥0.400,PPP2R1A,55,,
+kegg_hsa04151,STRING ≥0.400,PPP2R1B,49,,
+kegg_hsa04151,STRING ≥0.400,PPP2R2A,32,,
+kegg_hsa04151,STRING ≥0.400,PPP2R2B,25,,
+kegg_hsa04151,STRING ≥0.400,PPP2R2C,21,,
+kegg_hsa04151,STRING ≥0.400,PPP2R2D,22,,
+kegg_hsa04151,STRING ≥0.400,PPP2R3A,19,,
+kegg_hsa04151,STRING ≥0.400,PPP2R3B,20,,
+kegg_hsa04151,STRING ≥0.400,PPP2R3C,19,,
+kegg_hsa04151,STRING ≥0.400,PPP2R5A,32,,
+kegg_hsa04151,STRING ≥0.400,PPP2R5B,31,,
+kegg_hsa04151,STRING ≥0.400,PPP2R5C,39,,
+kegg_hsa04151,STRING ≥0.400,PPP2R5D,31,,
+kegg_hsa04151,STRING ≥0.400,PPP2R5E,30,,
+kegg_hsa04151,STRING ≥0.400,PRKAA1,59,,
+kegg_hsa04151,STRING ≥0.400,PRKAA2,42,,
+kegg_hsa04151,STRING ≥0.400,PRKCA,98,,
+kegg_hsa04151,STRING ≥0.400,PRL,50,,
+kegg_hsa04151,STRING ≥0.400,PRLR,42,,
+kegg_hsa04151,STRING ≥0.400,PSPN,44,,
+kegg_hsa04151,STRING ≥0.400,PTEN,140,,
+kegg_hsa04151,STRING ≥0.400,PTK2,134,,
+kegg_hsa04151,STRING ≥0.400,RAC1,66,,
+kegg_hsa04151,STRING ≥0.400,RAF1,82,,
+kegg_hsa04151,STRING ≥0.400,RBL2,23,,
+kegg_hsa04151,STRING ≥0.400,RELA,91,,
+kegg_hsa04151,STRING ≥0.400,RELN,27,,
+kegg_hsa04151,STRING ≥0.400,RET,91,,
+kegg_hsa04151,STRING ≥0.400,RHEB,44,,
+kegg_hsa04151,STRING ≥0.400,RPS6,46,,
+kegg_hsa04151,STRING ≥0.400,RPS6KB1,79,,
+kegg_hsa04151,STRING ≥0.400,RPS6KB2,43,,
+kegg_hsa04151,STRING ≥0.400,RPTOR,59,,
+kegg_hsa04151,STRING ≥0.400,RXRA,17,,
+kegg_hsa04151,STRING ≥0.400,SGK1,38,,
+kegg_hsa04151,STRING ≥0.400,SGK2,16,,
+kegg_hsa04151,STRING ≥0.400,SGK3,14,,
+kegg_hsa04151,STRING ≥0.400,SOS1,127,,
+kegg_hsa04151,STRING ≥0.400,SOS2,35,,
+kegg_hsa04151,STRING ≥0.400,SPP1,109,,
+kegg_hsa04151,STRING ≥0.400,STK11,61,,
+kegg_hsa04151,STRING ≥0.400,SYK,60,,
+kegg_hsa04151,STRING ≥0.400,TCL1A,14,,
+kegg_hsa04151,STRING ≥0.400,TCL1B,11,,
+kegg_hsa04151,STRING ≥0.400,TEK,94,,
+kegg_hsa04151,STRING ≥0.400,TGFA,86,,
+kegg_hsa04151,STRING ≥0.400,THBS1,104,,
+kegg_hsa04151,STRING ≥0.400,THBS2,60,,
+kegg_hsa04151,STRING ≥0.400,THBS3,42,,
+kegg_hsa04151,STRING ≥0.400,THBS4,47,,
+kegg_hsa04151,STRING ≥0.400,THEM4,6,,
+kegg_hsa04151,STRING ≥0.400,TLR2,56,,
+kegg_hsa04151,STRING ≥0.400,TLR4,92,,
+kegg_hsa04151,STRING ≥0.400,TNC,34,,
+kegg_hsa04151,STRING ≥0.400,TNN,31,,
+kegg_hsa04151,STRING ≥0.400,TNR,31,,
+kegg_hsa04151,STRING ≥0.400,TNXB,37,,
+kegg_hsa04151,STRING ≥0.400,TP53,181,,
+kegg_hsa04151,STRING ≥0.400,TSC1,45,,
+kegg_hsa04151,STRING ≥0.400,TSC2,76,,
+kegg_hsa04151,STRING ≥0.400,VEGFA,64,,
+kegg_hsa04151,STRING ≥0.400,VEGFB,56,,
+kegg_hsa04151,STRING ≥0.400,VEGFC,74,,
+kegg_hsa04151,STRING ≥0.400,VEGFD,63,,
+kegg_hsa04151,STRING ≥0.400,VTN,69,,
+kegg_hsa04151,STRING ≥0.400,VWF,97,,
+kegg_hsa04151,STRING ≥0.400,YWHAB,65,,
+kegg_hsa04151,STRING ≥0.400,YWHAE,46,,
+kegg_hsa04151,STRING ≥0.400,YWHAG,39,,
+kegg_hsa04151,STRING ≥0.400,YWHAH,34,,
+kegg_hsa04151,STRING ≥0.400,YWHAQ,44,,
+kegg_hsa04151,STRING ≥0.400,YWHAZ,62,,
+kegg_hsa04151,STRING ≥0.700,AKT1,127,,
+kegg_hsa04151,STRING ≥0.700,AKT2,71,,
+kegg_hsa04151,STRING ≥0.700,AKT3,66,,
+kegg_hsa04151,STRING ≥0.700,ANGPT1,31,,
+kegg_hsa04151,STRING ≥0.700,ANGPT2,32,,
+kegg_hsa04151,STRING ≥0.700,ANGPT4,11,,
+kegg_hsa04151,STRING ≥0.700,AREG,28,,
+kegg_hsa04151,STRING ≥0.700,ARTN,5,,
+kegg_hsa04151,STRING ≥0.700,ATF2,16,,
+kegg_hsa04151,STRING ≥0.700,ATF4,17,,
+kegg_hsa04151,STRING ≥0.700,ATF6B,11,,
+kegg_hsa04151,STRING ≥0.700,BAD,18,,
+kegg_hsa04151,STRING ≥0.700,BCL2,66,,
+kegg_hsa04151,STRING ≥0.700,BCL2L1,31,,
+kegg_hsa04151,STRING ≥0.700,BCL2L11,15,,
+kegg_hsa04151,STRING ≥0.700,BDNF,45,,
+kegg_hsa04151,STRING ≥0.700,BRCA1,22,,
+kegg_hsa04151,STRING ≥0.700,CASP9,19,,
+kegg_hsa04151,STRING ≥0.700,CCND1,39,,
+kegg_hsa04151,STRING ≥0.700,CCND2,14,,
+kegg_hsa04151,STRING ≥0.700,CCND3,10,,
+kegg_hsa04151,STRING ≥0.700,CCNE1,13,,
+kegg_hsa04151,STRING ≥0.700,CCNE2,9,,
+kegg_hsa04151,STRING ≥0.700,CD19,19,,
+kegg_hsa04151,STRING ≥0.700,CDC37,20,,
+kegg_hsa04151,STRING ≥0.700,CDK2,20,,
+kegg_hsa04151,STRING ≥0.700,CDK4,30,,
+kegg_hsa04151,STRING ≥0.700,CDK6,17,,
+kegg_hsa04151,STRING ≥0.700,CDKN1A,28,,
+kegg_hsa04151,STRING ≥0.700,CDKN1B,31,,
+kegg_hsa04151,STRING ≥0.700,CHAD,9,,
+kegg_hsa04151,STRING ≥0.700,CHRM1,10,,
+kegg_hsa04151,STRING ≥0.700,CHRM2,15,,
+kegg_hsa04151,STRING ≥0.700,CHUK,20,,
+kegg_hsa04151,STRING ≥0.700,COL1A1,37,,
+kegg_hsa04151,STRING ≥0.700,COL1A2,28,,
+kegg_hsa04151,STRING ≥0.700,COL2A1,23,,
+kegg_hsa04151,STRING ≥0.700,COL4A1,33,,
+kegg_hsa04151,STRING ≥0.700,COL4A2,33,,
+kegg_hsa04151,STRING ≥0.700,COL4A3,22,,
+kegg_hsa04151,STRING ≥0.700,COL4A4,22,,
+kegg_hsa04151,STRING ≥0.700,COL4A5,22,,
+kegg_hsa04151,STRING ≥0.700,COL4A6,20,,
+kegg_hsa04151,STRING ≥0.700,COL6A1,34,,
+kegg_hsa04151,STRING ≥0.700,COL6A2,33,,
+kegg_hsa04151,STRING ≥0.700,COL6A3,28,,
+kegg_hsa04151,STRING ≥0.700,COL6A5,16,,
+kegg_hsa04151,STRING ≥0.700,COL6A6,16,,
+kegg_hsa04151,STRING ≥0.700,COL9A1,8,,
+kegg_hsa04151,STRING ≥0.700,COL9A2,8,,
+kegg_hsa04151,STRING ≥0.700,COL9A3,9,,
+kegg_hsa04151,STRING ≥0.700,COMP,13,,
+kegg_hsa04151,STRING ≥0.700,CREB1,36,,
+kegg_hsa04151,STRING ≥0.700,CREB3,16,,
+kegg_hsa04151,STRING ≥0.700,CREB3L1,14,,
+kegg_hsa04151,STRING ≥0.700,CREB3L2,14,,
+kegg_hsa04151,STRING ≥0.700,CREB3L3,15,,
+kegg_hsa04151,STRING ≥0.700,CREB3L4,15,,
+kegg_hsa04151,STRING ≥0.700,CREB5,16,,
+kegg_hsa04151,STRING ≥0.700,CRTC2,19,,
+kegg_hsa04151,STRING ≥0.700,CSF1,31,,
+kegg_hsa04151,STRING ≥0.700,CSF1R,52,,
+kegg_hsa04151,STRING ≥0.700,CSF3,31,,
+kegg_hsa04151,STRING ≥0.700,CSF3R,33,,
+kegg_hsa04151,STRING ≥0.700,CSH1,12,,
+kegg_hsa04151,STRING ≥0.700,CSH2,12,,
+kegg_hsa04151,STRING ≥0.700,CSHL1,8,,
+kegg_hsa04151,STRING ≥0.700,DDIT4,8,,
+kegg_hsa04151,STRING ≥0.700,EFNA1,23,,
+kegg_hsa04151,STRING ≥0.700,EFNA2,16,,
+kegg_hsa04151,STRING ≥0.700,EFNA3,20,,
+kegg_hsa04151,STRING ≥0.700,EFNA4,14,,
+kegg_hsa04151,STRING ≥0.700,EFNA5,19,,
+kegg_hsa04151,STRING ≥0.700,EGF,78,,
+kegg_hsa04151,STRING ≥0.700,EGFR,112,,
+kegg_hsa04151,STRING ≥0.700,EIF4B,9,,
+kegg_hsa04151,STRING ≥0.700,EIF4E,17,,
+kegg_hsa04151,STRING ≥0.700,EIF4E1B,4,,
+kegg_hsa04151,STRING ≥0.700,EIF4E2,4,,
+kegg_hsa04151,STRING ≥0.700,EIF4EBP1,23,,
+kegg_hsa04151,STRING ≥0.700,EPHA2,54,,
+kegg_hsa04151,STRING ≥0.700,EPO,26,,
+kegg_hsa04151,STRING ≥0.700,EPOR,22,,
+kegg_hsa04151,STRING ≥0.700,ERBB2,100,,
+kegg_hsa04151,STRING ≥0.700,ERBB3,67,,
+kegg_hsa04151,STRING ≥0.700,ERBB4,60,,
+kegg_hsa04151,STRING ≥0.700,EREG,22,,
+kegg_hsa04151,STRING ≥0.700,F2R,12,,
+kegg_hsa04151,STRING ≥0.700,FASLG,14,,
+kegg_hsa04151,STRING ≥0.700,FGF1,29,,
+kegg_hsa04151,STRING ≥0.700,FGF10,35,,
+kegg_hsa04151,STRING ≥0.700,FGF16,34,,
+kegg_hsa04151,STRING ≥0.700,FGF17,40,,
+kegg_hsa04151,STRING ≥0.700,FGF18,39,,
+kegg_hsa04151,STRING ≥0.700,FGF19,31,,
+kegg_hsa04151,STRING ≥0.700,FGF2,55,,
+kegg_hsa04151,STRING ≥0.700,FGF20,35,,
+kegg_hsa04151,STRING ≥0.700,FGF21,24,,
+kegg_hsa04151,STRING ≥0.700,FGF22,34,,
+kegg_hsa04151,STRING ≥0.700,FGF23,27,,
+kegg_hsa04151,STRING ≥0.700,FGF3,36,,
+kegg_hsa04151,STRING ≥0.700,FGF4,35,,
+kegg_hsa04151,STRING ≥0.700,FGF5,34,,
+kegg_hsa04151,STRING ≥0.700,FGF6,33,,
+kegg_hsa04151,STRING ≥0.700,FGF7,35,,
+kegg_hsa04151,STRING ≥0.700,FGF8,39,,
+kegg_hsa04151,STRING ≥0.700,FGF9,36,,
+kegg_hsa04151,STRING ≥0.700,FGFR1,70,,
+kegg_hsa04151,STRING ≥0.700,FGFR2,67,,
+kegg_hsa04151,STRING ≥0.700,FGFR3,69,,
+kegg_hsa04151,STRING ≥0.700,FGFR4,56,,
+kegg_hsa04151,STRING ≥0.700,FLT1,56,,
+kegg_hsa04151,STRING ≥0.700,FLT3,59,,
+kegg_hsa04151,STRING ≥0.700,FLT3LG,20,,
+kegg_hsa04151,STRING ≥0.700,FLT4,56,,
+kegg_hsa04151,STRING ≥0.700,FN1,57,,
+kegg_hsa04151,STRING ≥0.700,FOXO3,44,,
+kegg_hsa04151,STRING ≥0.700,G6PC1,8,,
+kegg_hsa04151,STRING ≥0.700,G6PC2,5,,
+kegg_hsa04151,STRING ≥0.700,G6PC3,5,,
+kegg_hsa04151,STRING ≥0.700,GDNF,31,,
+kegg_hsa04151,STRING ≥0.700,GH1,12,,
+kegg_hsa04151,STRING ≥0.700,GH2,7,,
+kegg_hsa04151,STRING ≥0.700,GHR,19,,
+kegg_hsa04151,STRING ≥0.700,GNB1,40,,
+kegg_hsa04151,STRING ≥0.700,GNB2,25,,
+kegg_hsa04151,STRING ≥0.700,GNB3,24,,
+kegg_hsa04151,STRING ≥0.700,GNB4,27,,
+kegg_hsa04151,STRING ≥0.700,GNB5,26,,
+kegg_hsa04151,STRING ≥0.700,GNG10,17,,
+kegg_hsa04151,STRING ≥0.700,GNG11,21,,
+kegg_hsa04151,STRING ≥0.700,GNG12,26,,
+kegg_hsa04151,STRING ≥0.700,GNG13,18,,
+kegg_hsa04151,STRING ≥0.700,GNG2,30,,
+kegg_hsa04151,STRING ≥0.700,GNG3,18,,
+kegg_hsa04151,STRING ≥0.700,GNG4,22,,
+kegg_hsa04151,STRING ≥0.700,GNG5,23,,
+kegg_hsa04151,STRING ≥0.700,GNG7,21,,
+kegg_hsa04151,STRING ≥0.700,GNG8,17,,
+kegg_hsa04151,STRING ≥0.700,GNGT1,19,,
+kegg_hsa04151,STRING ≥0.700,GNGT2,22,,
+kegg_hsa04151,STRING ≥0.700,GRB2,69,,
+kegg_hsa04151,STRING ≥0.700,GSK3B,51,,
+kegg_hsa04151,STRING ≥0.700,GYS1,4,,
+kegg_hsa04151,STRING ≥0.700,GYS2,5,,
+kegg_hsa04151,STRING ≥0.700,HGF,56,,
+kegg_hsa04151,STRING ≥0.700,HRAS,52,,
+kegg_hsa04151,STRING ≥0.700,HSP90AA1,51,,
+kegg_hsa04151,STRING ≥0.700,HSP90AB1,33,,
+kegg_hsa04151,STRING ≥0.700,HSP90B1,13,,
+kegg_hsa04151,STRING ≥0.700,IBSP,12,,
+kegg_hsa04151,STRING ≥0.700,IFNA1,34,,
+kegg_hsa04151,STRING ≥0.700,IFNA10,18,,
+kegg_hsa04151,STRING ≥0.700,IFNA13,18,,
+kegg_hsa04151,STRING ≥0.700,IFNA14,20,,
+kegg_hsa04151,STRING ≥0.700,IFNA16,19,,
+kegg_hsa04151,STRING ≥0.700,IFNA17,23,,
+kegg_hsa04151,STRING ≥0.700,IFNA2,20,,
+kegg_hsa04151,STRING ≥0.700,IFNA21,23,,
+kegg_hsa04151,STRING ≥0.700,IFNA4,22,,
+kegg_hsa04151,STRING ≥0.700,IFNA5,22,,
+kegg_hsa04151,STRING ≥0.700,IFNA6,17,,
+kegg_hsa04151,STRING ≥0.700,IFNA7,17,,
+kegg_hsa04151,STRING ≥0.700,IFNA8,16,,
+kegg_hsa04151,STRING ≥0.700,IFNAR1,27,,
+kegg_hsa04151,STRING ≥0.700,IFNAR2,24,,
+kegg_hsa04151,STRING ≥0.700,IFNB1,21,,
+kegg_hsa04151,STRING ≥0.700,IGF1,76,,
+kegg_hsa04151,STRING ≥0.700,IGF1R,78,,
+kegg_hsa04151,STRING ≥0.700,IGF2,30,,
+kegg_hsa04151,STRING ≥0.700,IKBKB,28,,
+kegg_hsa04151,STRING ≥0.700,IKBKG,16,,
+kegg_hsa04151,STRING ≥0.700,IL2,53,,
+kegg_hsa04151,STRING ≥0.700,IL2RA,32,,
+kegg_hsa04151,STRING ≥0.700,IL2RB,19,,
+kegg_hsa04151,STRING ≥0.700,IL2RG,25,,
+kegg_hsa04151,STRING ≥0.700,IL3,27,,
+kegg_hsa04151,STRING ≥0.700,IL3RA,30,,
+kegg_hsa04151,STRING ≥0.700,IL4,34,,
+kegg_hsa04151,STRING ≥0.700,IL4R,18,,
+kegg_hsa04151,STRING ≥0.700,IL6,81,,
+kegg_hsa04151,STRING ≥0.700,IL6R,23,,
+kegg_hsa04151,STRING ≥0.700,IL7,28,,
+kegg_hsa04151,STRING ≥0.700,IL7R,34,,
+kegg_hsa04151,STRING ≥0.700,INS,85,,
+kegg_hsa04151,STRING ≥0.700,INSR,57,,
+kegg_hsa04151,STRING ≥0.700,IRS1,59,,
+kegg_hsa04151,STRING ≥0.700,ITGA1,55,,
+kegg_hsa04151,STRING ≥0.700,ITGA10,50,,
+kegg_hsa04151,STRING ≥0.700,ITGA11,57,,
+kegg_hsa04151,STRING ≥0.700,ITGA2,65,,
+kegg_hsa04151,STRING ≥0.700,ITGA2B,42,,
+kegg_hsa04151,STRING ≥0.700,ITGA3,57,,
+kegg_hsa04151,STRING ≥0.700,ITGA4,49,,
+kegg_hsa04151,STRING ≥0.700,ITGA5,57,,
+kegg_hsa04151,STRING ≥0.700,ITGA6,49,,
+kegg_hsa04151,STRING ≥0.700,ITGA7,54,,
+kegg_hsa04151,STRING ≥0.700,ITGA8,63,,
+kegg_hsa04151,STRING ≥0.700,ITGA9,55,,
+kegg_hsa04151,STRING ≥0.700,ITGAV,64,,
+kegg_hsa04151,STRING ≥0.700,ITGB1,79,,
+kegg_hsa04151,STRING ≥0.700,ITGB3,69,,
+kegg_hsa04151,STRING ≥0.700,ITGB4,57,,
+kegg_hsa04151,STRING ≥0.700,ITGB5,52,,
+kegg_hsa04151,STRING ≥0.700,ITGB6,58,,
+kegg_hsa04151,STRING ≥0.700,ITGB7,33,,
+kegg_hsa04151,STRING ≥0.700,ITGB8,50,,
+kegg_hsa04151,STRING ≥0.700,JAK1,64,,
+kegg_hsa04151,STRING ≥0.700,JAK2,85,,
+kegg_hsa04151,STRING ≥0.700,JAK3,51,,
+kegg_hsa04151,STRING ≥0.700,KDR,74,,
+kegg_hsa04151,STRING ≥0.700,KIT,72,,
+kegg_hsa04151,STRING ≥0.700,KITLG,32,,
+kegg_hsa04151,STRING ≥0.700,KRAS,77,,
+kegg_hsa04151,STRING ≥0.700,LAMA1,25,,
+kegg_hsa04151,STRING ≥0.700,LAMA2,27,,
+kegg_hsa04151,STRING ≥0.700,LAMA3,24,,
+kegg_hsa04151,STRING ≥0.700,LAMA4,27,,
+kegg_hsa04151,STRING ≥0.700,LAMA5,23,,
+kegg_hsa04151,STRING ≥0.700,LAMB1,36,,
+kegg_hsa04151,STRING ≥0.700,LAMB2,26,,
+kegg_hsa04151,STRING ≥0.700,LAMB3,26,,
+kegg_hsa04151,STRING ≥0.700,LAMB4,10,,
+kegg_hsa04151,STRING ≥0.700,LAMC1,33,,
+kegg_hsa04151,STRING ≥0.700,LAMC2,26,,
+kegg_hsa04151,STRING ≥0.700,LAMC3,23,,
+kegg_hsa04151,STRING ≥0.700,LPAR1,11,,
+kegg_hsa04151,STRING ≥0.700,LPAR2,9,,
+kegg_hsa04151,STRING ≥0.700,LPAR3,9,,
+kegg_hsa04151,STRING ≥0.700,LPAR4,9,,
+kegg_hsa04151,STRING ≥0.700,LPAR5,9,,
+kegg_hsa04151,STRING ≥0.700,LPAR6,11,,
+kegg_hsa04151,STRING ≥0.700,MAGI1,2,,
+kegg_hsa04151,STRING ≥0.700,MAGI2,2,,
+kegg_hsa04151,STRING ≥0.700,MAP2K1,30,,
+kegg_hsa04151,STRING ≥0.700,MAP2K2,16,,
+kegg_hsa04151,STRING ≥0.700,MAPK1,68,,
+kegg_hsa04151,STRING ≥0.700,MAPK3,88,,
+kegg_hsa04151,STRING ≥0.700,MCL1,24,,
+kegg_hsa04151,STRING ≥0.700,MDM2,37,,
+kegg_hsa04151,STRING ≥0.700,MET,71,,
+kegg_hsa04151,STRING ≥0.700,MLST8,17,,
+kegg_hsa04151,STRING ≥0.700,MTCP1,5,,
+kegg_hsa04151,STRING ≥0.700,MTOR,70,,
+kegg_hsa04151,STRING ≥0.700,MYB,3,,
+kegg_hsa04151,STRING ≥0.700,MYC,50,,
+kegg_hsa04151,STRING ≥0.700,NFKB1,62,,
+kegg_hsa04151,STRING ≥0.700,NGF,40,,
+kegg_hsa04151,STRING ≥0.700,NGFR,58,,
+kegg_hsa04151,STRING ≥0.700,NOS3,15,,
+kegg_hsa04151,STRING ≥0.700,NR4A1,9,,
+kegg_hsa04151,STRING ≥0.700,NRAS,50,,
+kegg_hsa04151,STRING ≥0.700,NRTN,10,,
+kegg_hsa04151,STRING ≥0.700,NTF3,21,,
+kegg_hsa04151,STRING ≥0.700,NTF4,12,,
+kegg_hsa04151,STRING ≥0.700,NTRK1,65,,
+kegg_hsa04151,STRING ≥0.700,NTRK2,53,,
+kegg_hsa04151,STRING ≥0.700,OSM,15,,
+kegg_hsa04151,STRING ≥0.700,OSMR,10,,
+kegg_hsa04151,STRING ≥0.700,PCK1,7,,
+kegg_hsa04151,STRING ≥0.700,PCK2,5,,
+kegg_hsa04151,STRING ≥0.700,PDGFA,34,,
+kegg_hsa04151,STRING ≥0.700,PDGFB,42,,
+kegg_hsa04151,STRING ≥0.700,PDGFC,33,,
+kegg_hsa04151,STRING ≥0.700,PDGFD,27,,
+kegg_hsa04151,STRING ≥0.700,PDGFRA,69,,
+kegg_hsa04151,STRING ≥0.700,PDGFRB,73,,
+kegg_hsa04151,STRING ≥0.700,PDPK1,34,,
+kegg_hsa04151,STRING ≥0.700,PGF,29,,
+kegg_hsa04151,STRING ≥0.700,PHLPP1,6,,
+kegg_hsa04151,STRING ≥0.700,PHLPP2,6,,
+kegg_hsa04151,STRING ≥0.700,PIK3AP1,9,,
+kegg_hsa04151,STRING ≥0.700,PIK3CA,136,,
+kegg_hsa04151,STRING ≥0.700,PIK3CB,116,,
+kegg_hsa04151,STRING ≥0.700,PIK3CD,99,,
+kegg_hsa04151,STRING ≥0.700,PIK3CG,89,,
+kegg_hsa04151,STRING ≥0.700,PIK3R1,72,,
+kegg_hsa04151,STRING ≥0.700,PIK3R2,52,,
+kegg_hsa04151,STRING ≥0.700,PIK3R3,50,,
+kegg_hsa04151,STRING ≥0.700,PIK3R5,24,,
+kegg_hsa04151,STRING ≥0.700,PIK3R6,20,,
+kegg_hsa04151,STRING ≥0.700,PKN1,5,,
+kegg_hsa04151,STRING ≥0.700,PKN2,6,,
+kegg_hsa04151,STRING ≥0.700,PKN3,3,,
+kegg_hsa04151,STRING ≥0.700,PPP2CA,39,,
+kegg_hsa04151,STRING ≥0.700,PPP2CB,33,,
+kegg_hsa04151,STRING ≥0.700,PPP2R1A,35,,
+kegg_hsa04151,STRING ≥0.700,PPP2R1B,26,,
+kegg_hsa04151,STRING ≥0.700,PPP2R2A,21,,
+kegg_hsa04151,STRING ≥0.700,PPP2R2B,18,,
+kegg_hsa04151,STRING ≥0.700,PPP2R2C,18,,
+kegg_hsa04151,STRING ≥0.700,PPP2R2D,19,,
+kegg_hsa04151,STRING ≥0.700,PPP2R3A,16,,
+kegg_hsa04151,STRING ≥0.700,PPP2R3B,15,,
+kegg_hsa04151,STRING ≥0.700,PPP2R3C,5,,
+kegg_hsa04151,STRING ≥0.700,PPP2R5A,18,,
+kegg_hsa04151,STRING ≥0.700,PPP2R5B,19,,
+kegg_hsa04151,STRING ≥0.700,PPP2R5C,22,,
+kegg_hsa04151,STRING ≥0.700,PPP2R5D,20,,
+kegg_hsa04151,STRING ≥0.700,PPP2R5E,19,,
+kegg_hsa04151,STRING ≥0.700,PRKAA1,20,,
+kegg_hsa04151,STRING ≥0.700,PRKAA2,18,,
+kegg_hsa04151,STRING ≥0.700,PRKCA,32,,
+kegg_hsa04151,STRING ≥0.700,PRL,17,,
+kegg_hsa04151,STRING ≥0.700,PRLR,18,,
+kegg_hsa04151,STRING ≥0.700,PSPN,5,,
+kegg_hsa04151,STRING ≥0.700,PTEN,65,,
+kegg_hsa04151,STRING ≥0.700,PTK2,74,,
+kegg_hsa04151,STRING ≥0.700,RAC1,24,,
+kegg_hsa04151,STRING ≥0.700,RAF1,46,,
+kegg_hsa04151,STRING ≥0.700,RBL2,14,,
+kegg_hsa04151,STRING ≥0.700,RELA,40,,
+kegg_hsa04151,STRING ≥0.700,RELN,12,,
+kegg_hsa04151,STRING ≥0.700,RET,60,,
+kegg_hsa04151,STRING ≥0.700,RHEB,18,,
+kegg_hsa04151,STRING ≥0.700,RPS6,19,,
+kegg_hsa04151,STRING ≥0.700,RPS6KB1,35,,
+kegg_hsa04151,STRING ≥0.700,RPS6KB2,24,,
+kegg_hsa04151,STRING ≥0.700,RPTOR,34,,
+kegg_hsa04151,STRING ≥0.700,RXRA,3,,
+kegg_hsa04151,STRING ≥0.700,SGK1,14,,
+kegg_hsa04151,STRING ≥0.700,SGK2,8,,
+kegg_hsa04151,STRING ≥0.700,SGK3,5,,
+kegg_hsa04151,STRING ≥0.700,SOS1,36,,
+kegg_hsa04151,STRING ≥0.700,SOS2,13,,
+kegg_hsa04151,STRING ≥0.700,SPP1,28,,
+kegg_hsa04151,STRING ≥0.700,STK11,19,,
+kegg_hsa04151,STRING ≥0.700,SYK,23,,
+kegg_hsa04151,STRING ≥0.700,TCL1A,6,,
+kegg_hsa04151,STRING ≥0.700,TCL1B,5,,
+kegg_hsa04151,STRING ≥0.700,TEK,50,,
+kegg_hsa04151,STRING ≥0.700,TGFA,37,,
+kegg_hsa04151,STRING ≥0.700,THBS1,32,,
+kegg_hsa04151,STRING ≥0.700,THBS2,31,,
+kegg_hsa04151,STRING ≥0.700,THBS3,21,,
+kegg_hsa04151,STRING ≥0.700,THBS4,18,,
+kegg_hsa04151,STRING ≥0.700,THEM4,3,,
+kegg_hsa04151,STRING ≥0.700,TLR2,12,,
+kegg_hsa04151,STRING ≥0.700,TLR4,26,,
+kegg_hsa04151,STRING ≥0.700,TNC,11,,
+kegg_hsa04151,STRING ≥0.700,TNN,10,,
+kegg_hsa04151,STRING ≥0.700,TNR,9,,
+kegg_hsa04151,STRING ≥0.700,TNXB,14,,
+kegg_hsa04151,STRING ≥0.700,TP53,93,,
+kegg_hsa04151,STRING ≥0.700,TSC1,26,,
+kegg_hsa04151,STRING ≥0.700,TSC2,38,,
+kegg_hsa04151,STRING ≥0.700,VEGFA,14,,
+kegg_hsa04151,STRING ≥0.700,VEGFB,29,,
+kegg_hsa04151,STRING ≥0.700,VEGFC,31,,
+kegg_hsa04151,STRING ≥0.700,VEGFD,26,,
+kegg_hsa04151,STRING ≥0.700,VTN,32,,
+kegg_hsa04151,STRING ≥0.700,VWF,29,,
+kegg_hsa04151,STRING ≥0.700,YWHAB,24,,
+kegg_hsa04151,STRING ≥0.700,YWHAE,23,,
+kegg_hsa04151,STRING ≥0.700,YWHAG,14,,
+kegg_hsa04151,STRING ≥0.700,YWHAH,15,,
+kegg_hsa04151,STRING ≥0.700,YWHAQ,20,,
+kegg_hsa04151,STRING ≥0.700,YWHAZ,27,,
+hallmark_dna_repair,Reactome,AAAS,0,,
+hallmark_dna_repair,Reactome,ADA,0,,
+hallmark_dna_repair,Reactome,ADCY6,0,,
+hallmark_dna_repair,Reactome,ADRM1,0,,
+hallmark_dna_repair,Reactome,AGO4,0,,
+hallmark_dna_repair,Reactome,AK1,0,,
+hallmark_dna_repair,Reactome,AK3,0,,
+hallmark_dna_repair,Reactome,ALYREF,0,,
+hallmark_dna_repair,Reactome,APRT,0,,
+hallmark_dna_repair,Reactome,ARL6IP1,0,,
+hallmark_dna_repair,Reactome,BCAM,0,,
+hallmark_dna_repair,Reactome,BCAP31,0,,
+hallmark_dna_repair,Reactome,BOLA2,0,,
+hallmark_dna_repair,Reactome,BRF2,0,,
+hallmark_dna_repair,Reactome,CANT1,0,,
+hallmark_dna_repair,Reactome,CCNO,0,,
+hallmark_dna_repair,Reactome,CDA,0,,
+hallmark_dna_repair,Reactome,CETN2,0,,
+hallmark_dna_repair,Reactome,CLP1,0,,
+hallmark_dna_repair,Reactome,CMPK2,0,,
+hallmark_dna_repair,Reactome,COX17,0,,
+hallmark_dna_repair,Reactome,CSTF3,0,,
+hallmark_dna_repair,Reactome,DAD1,0,,
+hallmark_dna_repair,Reactome,DCTN4,0,,
+hallmark_dna_repair,Reactome,DDB1,0,,
+hallmark_dna_repair,Reactome,DDB2,0,,
+hallmark_dna_repair,Reactome,DGCR8,0,,
+hallmark_dna_repair,Reactome,DGUOK,0,,
+hallmark_dna_repair,Reactome,DUT,0,,
+hallmark_dna_repair,Reactome,EDF1,0,,
+hallmark_dna_repair,Reactome,EIF1B,0,,
+hallmark_dna_repair,Reactome,ELL,0,,
+hallmark_dna_repair,Reactome,ELOA,0,,
+hallmark_dna_repair,Reactome,ERCC1,0,,
+hallmark_dna_repair,Reactome,ERCC2,0,,
+hallmark_dna_repair,Reactome,ERCC3,0,,
+hallmark_dna_repair,Reactome,ERCC4,0,,
+hallmark_dna_repair,Reactome,ERCC5,0,,
+hallmark_dna_repair,Reactome,ERCC8,0,,
+hallmark_dna_repair,Reactome,FEN1,0,,
+hallmark_dna_repair,Reactome,GMPR2,0,,
+hallmark_dna_repair,Reactome,GPX4,0,,
+hallmark_dna_repair,Reactome,GSDME,0,,
+hallmark_dna_repair,Reactome,GTF2A2,0,,
+hallmark_dna_repair,Reactome,GTF2B,0,,
+hallmark_dna_repair,Reactome,GTF2F1,0,,
+hallmark_dna_repair,Reactome,GTF2H1,0,,
+hallmark_dna_repair,Reactome,GTF2H3,0,,
+hallmark_dna_repair,Reactome,GTF2H5,0,,
+hallmark_dna_repair,Reactome,GTF3C5,0,,
+hallmark_dna_repair,Reactome,GUK1,0,,
+hallmark_dna_repair,Reactome,HCLS1,0,,
+hallmark_dna_repair,Reactome,HPRT1,0,,
+hallmark_dna_repair,Reactome,IMPDH2,0,,
+hallmark_dna_repair,Reactome,ITPA,0,,
+hallmark_dna_repair,Reactome,LIG1,0,,
+hallmark_dna_repair,Reactome,MPC2,0,,
+hallmark_dna_repair,Reactome,MPG,0,,
+hallmark_dna_repair,Reactome,MRPL40,0,,
+hallmark_dna_repair,Reactome,NCBP2,0,,
+hallmark_dna_repair,Reactome,NELFB,0,,
+hallmark_dna_repair,Reactome,NELFCD,0,,
+hallmark_dna_repair,Reactome,NELFE,0,,
+hallmark_dna_repair,Reactome,NFX1,0,,
+hallmark_dna_repair,Reactome,NME1,0,,
+hallmark_dna_repair,Reactome,NME3,0,,
+hallmark_dna_repair,Reactome,NME4,0,,
+hallmark_dna_repair,Reactome,NPR2,0,,
+hallmark_dna_repair,Reactome,NT5C,0,,
+hallmark_dna_repair,Reactome,NT5C3A,0,,
+hallmark_dna_repair,Reactome,NUDT21,0,,
+hallmark_dna_repair,Reactome,NUDT9,0,,
+hallmark_dna_repair,Reactome,PCNA,0,,
+hallmark_dna_repair,Reactome,PDE4B,0,,
+hallmark_dna_repair,Reactome,PDE6G,0,,
+hallmark_dna_repair,Reactome,PNP,0,,
+hallmark_dna_repair,Reactome,POLA1,0,,
+hallmark_dna_repair,Reactome,POLA2,0,,
+hallmark_dna_repair,Reactome,POLB,0,,
+hallmark_dna_repair,Reactome,POLD1,0,,
+hallmark_dna_repair,Reactome,POLD3,0,,
+hallmark_dna_repair,Reactome,POLD4,0,,
+hallmark_dna_repair,Reactome,POLE4,0,,
+hallmark_dna_repair,Reactome,POLH,0,,
+hallmark_dna_repair,Reactome,POLL,0,,
+hallmark_dna_repair,Reactome,POLR1C,0,,
+hallmark_dna_repair,Reactome,POLR1D,0,,
+hallmark_dna_repair,Reactome,POLR1H,0,,
+hallmark_dna_repair,Reactome,POLR2A,0,,
+hallmark_dna_repair,Reactome,POLR2C,0,,
+hallmark_dna_repair,Reactome,POLR2D,0,,
+hallmark_dna_repair,Reactome,POLR2E,0,,
+hallmark_dna_repair,Reactome,POLR2F,0,,
+hallmark_dna_repair,Reactome,POLR2G,0,,
+hallmark_dna_repair,Reactome,POLR2H,0,,
+hallmark_dna_repair,Reactome,POLR2I,0,,
+hallmark_dna_repair,Reactome,POLR2J,0,,
+hallmark_dna_repair,Reactome,POLR2K,0,,
+hallmark_dna_repair,Reactome,POLR3C,0,,
+hallmark_dna_repair,Reactome,POLR3GL,0,,
+hallmark_dna_repair,Reactome,POM121,0,,
+hallmark_dna_repair,Reactome,PRIM1,0,,
+hallmark_dna_repair,Reactome,RAD51,0,,
+hallmark_dna_repair,Reactome,RAD52,0,,
+hallmark_dna_repair,Reactome,RAE1,0,,
+hallmark_dna_repair,Reactome,RALA,0,,
+hallmark_dna_repair,Reactome,RBX1,0,,
+hallmark_dna_repair,Reactome,REV3L,0,,
+hallmark_dna_repair,Reactome,RFC2,0,,
+hallmark_dna_repair,Reactome,RFC3,0,,
+hallmark_dna_repair,Reactome,RFC4,0,,
+hallmark_dna_repair,Reactome,RFC5,0,,
+hallmark_dna_repair,Reactome,RNMT,0,,
+hallmark_dna_repair,Reactome,RPA2,0,,
+hallmark_dna_repair,Reactome,RPA3,0,,
+hallmark_dna_repair,Reactome,RRM2B,0,,
+hallmark_dna_repair,Reactome,SAC3D1,0,,
+hallmark_dna_repair,Reactome,SDCBP,0,,
+hallmark_dna_repair,Reactome,SEC61A1,0,,
+hallmark_dna_repair,Reactome,SF3A3,0,,
+hallmark_dna_repair,Reactome,SMAD5,0,,
+hallmark_dna_repair,Reactome,SNAPC4,0,,
+hallmark_dna_repair,Reactome,SNAPC5,0,,
+hallmark_dna_repair,Reactome,SRSF6,0,,
+hallmark_dna_repair,Reactome,SSRP1,0,,
+hallmark_dna_repair,Reactome,STX3,0,,
+hallmark_dna_repair,Reactome,SUPT4H1,0,,
+hallmark_dna_repair,Reactome,SUPT5H,0,,
+hallmark_dna_repair,Reactome,SURF1,0,,
+hallmark_dna_repair,Reactome,TAF10,0,,
+hallmark_dna_repair,Reactome,TAF12,0,,
+hallmark_dna_repair,Reactome,TAF13,0,,
+hallmark_dna_repair,Reactome,TAF1C,0,,
+hallmark_dna_repair,Reactome,TAF6,0,,
+hallmark_dna_repair,Reactome,TAF9,0,,
+hallmark_dna_repair,Reactome,TARBP2,0,,
+hallmark_dna_repair,Reactome,TK2,0,,
+hallmark_dna_repair,Reactome,TMED2,0,,
+hallmark_dna_repair,Reactome,TP53,0,,
+hallmark_dna_repair,Reactome,TSG101,0,,
+hallmark_dna_repair,Reactome,TYMS,0,,
+hallmark_dna_repair,Reactome,UMPS,0,,
+hallmark_dna_repair,Reactome,UPF3B,0,,
+hallmark_dna_repair,Reactome,USP11,0,,
+hallmark_dna_repair,Reactome,VPS28,0,,
+hallmark_dna_repair,Reactome,VPS37B,0,,
+hallmark_dna_repair,Reactome,VPS37D,0,,
+hallmark_dna_repair,Reactome,XPC,0,,
+hallmark_dna_repair,Reactome,ZNF707,0,,
+hallmark_dna_repair,Reactome,ZWINT,0,,
+hallmark_dna_repair,KEGG (directed),AAAS,0,0,0
+hallmark_dna_repair,KEGG (directed),ADA,0,0,0
+hallmark_dna_repair,KEGG (directed),ADCY6,0,0,0
+hallmark_dna_repair,KEGG (directed),ADRM1,0,0,0
+hallmark_dna_repair,KEGG (directed),AGO4,0,0,0
+hallmark_dna_repair,KEGG (directed),AK1,0,0,0
+hallmark_dna_repair,KEGG (directed),AK3,0,0,0
+hallmark_dna_repair,KEGG (directed),ALYREF,0,0,0
+hallmark_dna_repair,KEGG (directed),APRT,0,0,0
+hallmark_dna_repair,KEGG (directed),ARL6IP1,0,0,0
+hallmark_dna_repair,KEGG (directed),BCAM,0,0,0
+hallmark_dna_repair,KEGG (directed),BCAP31,0,0,0
+hallmark_dna_repair,KEGG (directed),BOLA2,0,0,0
+hallmark_dna_repair,KEGG (directed),BRF2,0,0,0
+hallmark_dna_repair,KEGG (directed),CANT1,0,0,0
+hallmark_dna_repair,KEGG (directed),CCNO,0,0,0
+hallmark_dna_repair,KEGG (directed),CDA,0,0,0
+hallmark_dna_repair,KEGG (directed),CETN2,0,0,0
+hallmark_dna_repair,KEGG (directed),CLP1,0,0,0
+hallmark_dna_repair,KEGG (directed),CMPK2,0,0,0
+hallmark_dna_repair,KEGG (directed),COX17,0,0,0
+hallmark_dna_repair,KEGG (directed),CSTF3,0,0,0
+hallmark_dna_repair,KEGG (directed),DAD1,0,0,0
+hallmark_dna_repair,KEGG (directed),DCTN4,0,0,0
+hallmark_dna_repair,KEGG (directed),DDB1,0,0,0
+hallmark_dna_repair,KEGG (directed),DDB2,0,0,0
+hallmark_dna_repair,KEGG (directed),DGCR8,0,0,0
+hallmark_dna_repair,KEGG (directed),DGUOK,0,0,0
+hallmark_dna_repair,KEGG (directed),DUT,0,0,0
+hallmark_dna_repair,KEGG (directed),EDF1,0,0,0
+hallmark_dna_repair,KEGG (directed),EIF1B,0,0,0
+hallmark_dna_repair,KEGG (directed),ELL,0,0,0
+hallmark_dna_repair,KEGG (directed),ELOA,0,0,0
+hallmark_dna_repair,KEGG (directed),ERCC1,0,0,0
+hallmark_dna_repair,KEGG (directed),ERCC2,0,0,0
+hallmark_dna_repair,KEGG (directed),ERCC3,0,0,0
+hallmark_dna_repair,KEGG (directed),ERCC4,0,0,0
+hallmark_dna_repair,KEGG (directed),ERCC5,0,0,0
+hallmark_dna_repair,KEGG (directed),ERCC8,0,0,0
+hallmark_dna_repair,KEGG (directed),FEN1,0,0,0
+hallmark_dna_repair,KEGG (directed),GMPR2,0,0,0
+hallmark_dna_repair,KEGG (directed),GPX4,0,0,0
+hallmark_dna_repair,KEGG (directed),GSDME,0,0,0
+hallmark_dna_repair,KEGG (directed),GTF2A2,0,0,0
+hallmark_dna_repair,KEGG (directed),GTF2B,0,0,0
+hallmark_dna_repair,KEGG (directed),GTF2F1,0,0,0
+hallmark_dna_repair,KEGG (directed),GTF2H1,0,0,0
+hallmark_dna_repair,KEGG (directed),GTF2H3,0,0,0
+hallmark_dna_repair,KEGG (directed),GTF2H5,0,0,0
+hallmark_dna_repair,KEGG (directed),GTF3C5,0,0,0
+hallmark_dna_repair,KEGG (directed),GUK1,0,0,0
+hallmark_dna_repair,KEGG (directed),HCLS1,0,0,0
+hallmark_dna_repair,KEGG (directed),HPRT1,0,0,0
+hallmark_dna_repair,KEGG (directed),IMPDH2,0,0,0
+hallmark_dna_repair,KEGG (directed),ITPA,0,0,0
+hallmark_dna_repair,KEGG (directed),LIG1,0,0,0
+hallmark_dna_repair,KEGG (directed),MPC2,0,0,0
+hallmark_dna_repair,KEGG (directed),MPG,0,0,0
+hallmark_dna_repair,KEGG (directed),MRPL40,0,0,0
+hallmark_dna_repair,KEGG (directed),NCBP2,0,0,0
+hallmark_dna_repair,KEGG (directed),NELFB,0,0,0
+hallmark_dna_repair,KEGG (directed),NELFCD,0,0,0
+hallmark_dna_repair,KEGG (directed),NELFE,0,0,0
+hallmark_dna_repair,KEGG (directed),NFX1,0,0,0
+hallmark_dna_repair,KEGG (directed),NME1,0,0,0
+hallmark_dna_repair,KEGG (directed),NME3,0,0,0
+hallmark_dna_repair,KEGG (directed),NME4,0,0,0
+hallmark_dna_repair,KEGG (directed),NPR2,0,0,0
+hallmark_dna_repair,KEGG (directed),NT5C,0,0,0
+hallmark_dna_repair,KEGG (directed),NT5C3A,0,0,0
+hallmark_dna_repair,KEGG (directed),NUDT21,0,0,0
+hallmark_dna_repair,KEGG (directed),NUDT9,0,0,0
+hallmark_dna_repair,KEGG (directed),PCNA,0,0,0
+hallmark_dna_repair,KEGG (directed),PDE4B,0,0,0
+hallmark_dna_repair,KEGG (directed),PDE6G,0,0,0
+hallmark_dna_repair,KEGG (directed),PNP,0,0,0
+hallmark_dna_repair,KEGG (directed),POLA1,0,0,0
+hallmark_dna_repair,KEGG (directed),POLA2,0,0,0
+hallmark_dna_repair,KEGG (directed),POLB,0,0,0
+hallmark_dna_repair,KEGG (directed),POLD1,0,0,0
+hallmark_dna_repair,KEGG (directed),POLD3,0,0,0
+hallmark_dna_repair,KEGG (directed),POLD4,0,0,0
+hallmark_dna_repair,KEGG (directed),POLE4,0,0,0
+hallmark_dna_repair,KEGG (directed),POLH,0,0,0
+hallmark_dna_repair,KEGG (directed),POLL,0,0,0
+hallmark_dna_repair,KEGG (directed),POLR1C,0,0,0
+hallmark_dna_repair,KEGG (directed),POLR1D,0,0,0
+hallmark_dna_repair,KEGG (directed),POLR1H,0,0,0
+hallmark_dna_repair,KEGG (directed),POLR2A,0,0,0
+hallmark_dna_repair,KEGG (directed),POLR2C,0,0,0
+hallmark_dna_repair,KEGG (directed),POLR2D,0,0,0
+hallmark_dna_repair,KEGG (directed),POLR2E,0,0,0
+hallmark_dna_repair,KEGG (directed),POLR2F,0,0,0
+hallmark_dna_repair,KEGG (directed),POLR2G,0,0,0
+hallmark_dna_repair,KEGG (directed),POLR2H,0,0,0
+hallmark_dna_repair,KEGG (directed),POLR2I,0,0,0
+hallmark_dna_repair,KEGG (directed),POLR2J,0,0,0
+hallmark_dna_repair,KEGG (directed),POLR2K,0,0,0
+hallmark_dna_repair,KEGG (directed),POLR3C,0,0,0
+hallmark_dna_repair,KEGG (directed),POLR3GL,0,0,0
+hallmark_dna_repair,KEGG (directed),POM121,0,0,0
+hallmark_dna_repair,KEGG (directed),PRIM1,0,0,0
+hallmark_dna_repair,KEGG (directed),RAD51,0,0,0
+hallmark_dna_repair,KEGG (directed),RAD52,0,0,0
+hallmark_dna_repair,KEGG (directed),RAE1,0,0,0
+hallmark_dna_repair,KEGG (directed),RALA,0,0,0
+hallmark_dna_repair,KEGG (directed),RBX1,0,0,0
+hallmark_dna_repair,KEGG (directed),REV3L,0,0,0
+hallmark_dna_repair,KEGG (directed),RFC2,0,0,0
+hallmark_dna_repair,KEGG (directed),RFC3,0,0,0
+hallmark_dna_repair,KEGG (directed),RFC4,0,0,0
+hallmark_dna_repair,KEGG (directed),RFC5,0,0,0
+hallmark_dna_repair,KEGG (directed),RNMT,0,0,0
+hallmark_dna_repair,KEGG (directed),RPA2,0,0,0
+hallmark_dna_repair,KEGG (directed),RPA3,0,0,0
+hallmark_dna_repair,KEGG (directed),RRM2B,0,0,0
+hallmark_dna_repair,KEGG (directed),SAC3D1,0,0,0
+hallmark_dna_repair,KEGG (directed),SDCBP,0,0,0
+hallmark_dna_repair,KEGG (directed),SEC61A1,0,0,0
+hallmark_dna_repair,KEGG (directed),SF3A3,0,0,0
+hallmark_dna_repair,KEGG (directed),SMAD5,0,0,0
+hallmark_dna_repair,KEGG (directed),SNAPC4,0,0,0
+hallmark_dna_repair,KEGG (directed),SNAPC5,0,0,0
+hallmark_dna_repair,KEGG (directed),SRSF6,0,0,0
+hallmark_dna_repair,KEGG (directed),SSRP1,0,0,0
+hallmark_dna_repair,KEGG (directed),STX3,0,0,0
+hallmark_dna_repair,KEGG (directed),SUPT4H1,0,0,0
+hallmark_dna_repair,KEGG (directed),SUPT5H,0,0,0
+hallmark_dna_repair,KEGG (directed),SURF1,0,0,0
+hallmark_dna_repair,KEGG (directed),TAF10,0,0,0
+hallmark_dna_repair,KEGG (directed),TAF12,0,0,0
+hallmark_dna_repair,KEGG (directed),TAF13,0,0,0
+hallmark_dna_repair,KEGG (directed),TAF1C,0,0,0
+hallmark_dna_repair,KEGG (directed),TAF6,0,0,0
+hallmark_dna_repair,KEGG (directed),TAF9,0,0,0
+hallmark_dna_repair,KEGG (directed),TARBP2,0,0,0
+hallmark_dna_repair,KEGG (directed),TK2,0,0,0
+hallmark_dna_repair,KEGG (directed),TMED2,0,0,0
+hallmark_dna_repair,KEGG (directed),TP53,0,0,0
+hallmark_dna_repair,KEGG (directed),TSG101,0,0,0
+hallmark_dna_repair,KEGG (directed),TYMS,0,0,0
+hallmark_dna_repair,KEGG (directed),UMPS,0,0,0
+hallmark_dna_repair,KEGG (directed),UPF3B,0,0,0
+hallmark_dna_repair,KEGG (directed),USP11,0,0,0
+hallmark_dna_repair,KEGG (directed),VPS28,0,0,0
+hallmark_dna_repair,KEGG (directed),VPS37B,0,0,0
+hallmark_dna_repair,KEGG (directed),VPS37D,0,0,0
+hallmark_dna_repair,KEGG (directed),XPC,0,0,0
+hallmark_dna_repair,KEGG (directed),ZNF707,0,0,0
+hallmark_dna_repair,KEGG (directed),ZWINT,0,0,0
+hallmark_dna_repair,KEGG (undirected),AAAS,0,,
+hallmark_dna_repair,KEGG (undirected),ADA,0,,
+hallmark_dna_repair,KEGG (undirected),ADCY6,0,,
+hallmark_dna_repair,KEGG (undirected),ADRM1,0,,
+hallmark_dna_repair,KEGG (undirected),AGO4,0,,
+hallmark_dna_repair,KEGG (undirected),AK1,0,,
+hallmark_dna_repair,KEGG (undirected),AK3,0,,
+hallmark_dna_repair,KEGG (undirected),ALYREF,0,,
+hallmark_dna_repair,KEGG (undirected),APRT,0,,
+hallmark_dna_repair,KEGG (undirected),ARL6IP1,0,,
+hallmark_dna_repair,KEGG (undirected),BCAM,0,,
+hallmark_dna_repair,KEGG (undirected),BCAP31,0,,
+hallmark_dna_repair,KEGG (undirected),BOLA2,0,,
+hallmark_dna_repair,KEGG (undirected),BRF2,0,,
+hallmark_dna_repair,KEGG (undirected),CANT1,0,,
+hallmark_dna_repair,KEGG (undirected),CCNO,0,,
+hallmark_dna_repair,KEGG (undirected),CDA,0,,
+hallmark_dna_repair,KEGG (undirected),CETN2,0,,
+hallmark_dna_repair,KEGG (undirected),CLP1,0,,
+hallmark_dna_repair,KEGG (undirected),CMPK2,0,,
+hallmark_dna_repair,KEGG (undirected),COX17,0,,
+hallmark_dna_repair,KEGG (undirected),CSTF3,0,,
+hallmark_dna_repair,KEGG (undirected),DAD1,0,,
+hallmark_dna_repair,KEGG (undirected),DCTN4,0,,
+hallmark_dna_repair,KEGG (undirected),DDB1,0,,
+hallmark_dna_repair,KEGG (undirected),DDB2,0,,
+hallmark_dna_repair,KEGG (undirected),DGCR8,0,,
+hallmark_dna_repair,KEGG (undirected),DGUOK,0,,
+hallmark_dna_repair,KEGG (undirected),DUT,0,,
+hallmark_dna_repair,KEGG (undirected),EDF1,0,,
+hallmark_dna_repair,KEGG (undirected),EIF1B,0,,
+hallmark_dna_repair,KEGG (undirected),ELL,0,,
+hallmark_dna_repair,KEGG (undirected),ELOA,0,,
+hallmark_dna_repair,KEGG (undirected),ERCC1,0,,
+hallmark_dna_repair,KEGG (undirected),ERCC2,0,,
+hallmark_dna_repair,KEGG (undirected),ERCC3,0,,
+hallmark_dna_repair,KEGG (undirected),ERCC4,0,,
+hallmark_dna_repair,KEGG (undirected),ERCC5,0,,
+hallmark_dna_repair,KEGG (undirected),ERCC8,0,,
+hallmark_dna_repair,KEGG (undirected),FEN1,0,,
+hallmark_dna_repair,KEGG (undirected),GMPR2,0,,
+hallmark_dna_repair,KEGG (undirected),GPX4,0,,
+hallmark_dna_repair,KEGG (undirected),GSDME,0,,
+hallmark_dna_repair,KEGG (undirected),GTF2A2,0,,
+hallmark_dna_repair,KEGG (undirected),GTF2B,0,,
+hallmark_dna_repair,KEGG (undirected),GTF2F1,0,,
+hallmark_dna_repair,KEGG (undirected),GTF2H1,0,,
+hallmark_dna_repair,KEGG (undirected),GTF2H3,0,,
+hallmark_dna_repair,KEGG (undirected),GTF2H5,0,,
+hallmark_dna_repair,KEGG (undirected),GTF3C5,0,,
+hallmark_dna_repair,KEGG (undirected),GUK1,0,,
+hallmark_dna_repair,KEGG (undirected),HCLS1,0,,
+hallmark_dna_repair,KEGG (undirected),HPRT1,0,,
+hallmark_dna_repair,KEGG (undirected),IMPDH2,0,,
+hallmark_dna_repair,KEGG (undirected),ITPA,0,,
+hallmark_dna_repair,KEGG (undirected),LIG1,0,,
+hallmark_dna_repair,KEGG (undirected),MPC2,0,,
+hallmark_dna_repair,KEGG (undirected),MPG,0,,
+hallmark_dna_repair,KEGG (undirected),MRPL40,0,,
+hallmark_dna_repair,KEGG (undirected),NCBP2,0,,
+hallmark_dna_repair,KEGG (undirected),NELFB,0,,
+hallmark_dna_repair,KEGG (undirected),NELFCD,0,,
+hallmark_dna_repair,KEGG (undirected),NELFE,0,,
+hallmark_dna_repair,KEGG (undirected),NFX1,0,,
+hallmark_dna_repair,KEGG (undirected),NME1,0,,
+hallmark_dna_repair,KEGG (undirected),NME3,0,,
+hallmark_dna_repair,KEGG (undirected),NME4,0,,
+hallmark_dna_repair,KEGG (undirected),NPR2,0,,
+hallmark_dna_repair,KEGG (undirected),NT5C,0,,
+hallmark_dna_repair,KEGG (undirected),NT5C3A,0,,
+hallmark_dna_repair,KEGG (undirected),NUDT21,0,,
+hallmark_dna_repair,KEGG (undirected),NUDT9,0,,
+hallmark_dna_repair,KEGG (undirected),PCNA,0,,
+hallmark_dna_repair,KEGG (undirected),PDE4B,0,,
+hallmark_dna_repair,KEGG (undirected),PDE6G,0,,
+hallmark_dna_repair,KEGG (undirected),PNP,0,,
+hallmark_dna_repair,KEGG (undirected),POLA1,0,,
+hallmark_dna_repair,KEGG (undirected),POLA2,0,,
+hallmark_dna_repair,KEGG (undirected),POLB,0,,
+hallmark_dna_repair,KEGG (undirected),POLD1,0,,
+hallmark_dna_repair,KEGG (undirected),POLD3,0,,
+hallmark_dna_repair,KEGG (undirected),POLD4,0,,
+hallmark_dna_repair,KEGG (undirected),POLE4,0,,
+hallmark_dna_repair,KEGG (undirected),POLH,0,,
+hallmark_dna_repair,KEGG (undirected),POLL,0,,
+hallmark_dna_repair,KEGG (undirected),POLR1C,0,,
+hallmark_dna_repair,KEGG (undirected),POLR1D,0,,
+hallmark_dna_repair,KEGG (undirected),POLR1H,0,,
+hallmark_dna_repair,KEGG (undirected),POLR2A,0,,
+hallmark_dna_repair,KEGG (undirected),POLR2C,0,,
+hallmark_dna_repair,KEGG (undirected),POLR2D,0,,
+hallmark_dna_repair,KEGG (undirected),POLR2E,0,,
+hallmark_dna_repair,KEGG (undirected),POLR2F,0,,
+hallmark_dna_repair,KEGG (undirected),POLR2G,0,,
+hallmark_dna_repair,KEGG (undirected),POLR2H,0,,
+hallmark_dna_repair,KEGG (undirected),POLR2I,0,,
+hallmark_dna_repair,KEGG (undirected),POLR2J,0,,
+hallmark_dna_repair,KEGG (undirected),POLR2K,0,,
+hallmark_dna_repair,KEGG (undirected),POLR3C,0,,
+hallmark_dna_repair,KEGG (undirected),POLR3GL,0,,
+hallmark_dna_repair,KEGG (undirected),POM121,0,,
+hallmark_dna_repair,KEGG (undirected),PRIM1,0,,
+hallmark_dna_repair,KEGG (undirected),RAD51,0,,
+hallmark_dna_repair,KEGG (undirected),RAD52,0,,
+hallmark_dna_repair,KEGG (undirected),RAE1,0,,
+hallmark_dna_repair,KEGG (undirected),RALA,0,,
+hallmark_dna_repair,KEGG (undirected),RBX1,0,,
+hallmark_dna_repair,KEGG (undirected),REV3L,0,,
+hallmark_dna_repair,KEGG (undirected),RFC2,0,,
+hallmark_dna_repair,KEGG (undirected),RFC3,0,,
+hallmark_dna_repair,KEGG (undirected),RFC4,0,,
+hallmark_dna_repair,KEGG (undirected),RFC5,0,,
+hallmark_dna_repair,KEGG (undirected),RNMT,0,,
+hallmark_dna_repair,KEGG (undirected),RPA2,0,,
+hallmark_dna_repair,KEGG (undirected),RPA3,0,,
+hallmark_dna_repair,KEGG (undirected),RRM2B,0,,
+hallmark_dna_repair,KEGG (undirected),SAC3D1,0,,
+hallmark_dna_repair,KEGG (undirected),SDCBP,0,,
+hallmark_dna_repair,KEGG (undirected),SEC61A1,0,,
+hallmark_dna_repair,KEGG (undirected),SF3A3,0,,
+hallmark_dna_repair,KEGG (undirected),SMAD5,0,,
+hallmark_dna_repair,KEGG (undirected),SNAPC4,0,,
+hallmark_dna_repair,KEGG (undirected),SNAPC5,0,,
+hallmark_dna_repair,KEGG (undirected),SRSF6,0,,
+hallmark_dna_repair,KEGG (undirected),SSRP1,0,,
+hallmark_dna_repair,KEGG (undirected),STX3,0,,
+hallmark_dna_repair,KEGG (undirected),SUPT4H1,0,,
+hallmark_dna_repair,KEGG (undirected),SUPT5H,0,,
+hallmark_dna_repair,KEGG (undirected),SURF1,0,,
+hallmark_dna_repair,KEGG (undirected),TAF10,0,,
+hallmark_dna_repair,KEGG (undirected),TAF12,0,,
+hallmark_dna_repair,KEGG (undirected),TAF13,0,,
+hallmark_dna_repair,KEGG (undirected),TAF1C,0,,
+hallmark_dna_repair,KEGG (undirected),TAF6,0,,
+hallmark_dna_repair,KEGG (undirected),TAF9,0,,
+hallmark_dna_repair,KEGG (undirected),TARBP2,0,,
+hallmark_dna_repair,KEGG (undirected),TK2,0,,
+hallmark_dna_repair,KEGG (undirected),TMED2,0,,
+hallmark_dna_repair,KEGG (undirected),TP53,0,,
+hallmark_dna_repair,KEGG (undirected),TSG101,0,,
+hallmark_dna_repair,KEGG (undirected),TYMS,0,,
+hallmark_dna_repair,KEGG (undirected),UMPS,0,,
+hallmark_dna_repair,KEGG (undirected),UPF3B,0,,
+hallmark_dna_repair,KEGG (undirected),USP11,0,,
+hallmark_dna_repair,KEGG (undirected),VPS28,0,,
+hallmark_dna_repair,KEGG (undirected),VPS37B,0,,
+hallmark_dna_repair,KEGG (undirected),VPS37D,0,,
+hallmark_dna_repair,KEGG (undirected),XPC,0,,
+hallmark_dna_repair,KEGG (undirected),ZNF707,0,,
+hallmark_dna_repair,KEGG (undirected),ZWINT,0,,
+hallmark_dna_repair,STRING ≥0.400,AAAS,7,,
+hallmark_dna_repair,STRING ≥0.400,ADA,9,,
+hallmark_dna_repair,STRING ≥0.400,ADCY6,6,,
+hallmark_dna_repair,STRING ≥0.400,ADRM1,2,,
+hallmark_dna_repair,STRING ≥0.400,AGO4,5,,
+hallmark_dna_repair,STRING ≥0.400,AK1,15,,
+hallmark_dna_repair,STRING ≥0.400,AK3,16,,
+hallmark_dna_repair,STRING ≥0.400,ALYREF,14,,
+hallmark_dna_repair,STRING ≥0.400,APRT,18,,
+hallmark_dna_repair,STRING ≥0.400,ARL6IP1,6,,
+hallmark_dna_repair,STRING ≥0.400,BCAM,0,,
+hallmark_dna_repair,STRING ≥0.400,BCAP31,2,,
+hallmark_dna_repair,STRING ≥0.400,BOLA2,0,,
+hallmark_dna_repair,STRING ≥0.400,BRF2,15,,
+hallmark_dna_repair,STRING ≥0.400,CANT1,13,,
+hallmark_dna_repair,STRING ≥0.400,CCNO,2,,
+hallmark_dna_repair,STRING ≥0.400,CDA,12,,
+hallmark_dna_repair,STRING ≥0.400,CETN2,19,,
+hallmark_dna_repair,STRING ≥0.400,CLP1,22,,
+hallmark_dna_repair,STRING ≥0.400,CMPK2,17,,
+hallmark_dna_repair,STRING ≥0.400,COX17,1,,
+hallmark_dna_repair,STRING ≥0.400,CSTF3,7,,
+hallmark_dna_repair,STRING ≥0.400,DAD1,4,,
+hallmark_dna_repair,STRING ≥0.400,DCTN4,0,,
+hallmark_dna_repair,STRING ≥0.400,DDB1,46,,
+hallmark_dna_repair,STRING ≥0.400,DDB2,25,,
+hallmark_dna_repair,STRING ≥0.400,DGCR8,8,,
+hallmark_dna_repair,STRING ≥0.400,DGUOK,12,,
+hallmark_dna_repair,STRING ≥0.400,DUT,22,,
+hallmark_dna_repair,STRING ≥0.400,EDF1,7,,
+hallmark_dna_repair,STRING ≥0.400,EIF1B,0,,
+hallmark_dna_repair,STRING ≥0.400,ELL,28,,
+hallmark_dna_repair,STRING ≥0.400,ELOA,25,,
+hallmark_dna_repair,STRING ≥0.400,ERCC1,38,,
+hallmark_dna_repair,STRING ≥0.400,ERCC2,58,,
+hallmark_dna_repair,STRING ≥0.400,ERCC3,57,,
+hallmark_dna_repair,STRING ≥0.400,ERCC4,27,,
+hallmark_dna_repair,STRING ≥0.400,ERCC5,29,,
+hallmark_dna_repair,STRING ≥0.400,ERCC8,30,,
+hallmark_dna_repair,STRING ≥0.400,FEN1,38,,
+hallmark_dna_repair,STRING ≥0.400,GMPR2,8,,
+hallmark_dna_repair,STRING ≥0.400,GPX4,4,,
+hallmark_dna_repair,STRING ≥0.400,GSDME,2,,
+hallmark_dna_repair,STRING ≥0.400,GTF2A2,28,,
+hallmark_dna_repair,STRING ≥0.400,GTF2B,33,,
+hallmark_dna_repair,STRING ≥0.400,GTF2F1,40,,
+hallmark_dna_repair,STRING ≥0.400,GTF2H1,50,,
+hallmark_dna_repair,STRING ≥0.400,GTF2H3,50,,
+hallmark_dna_repair,STRING ≥0.400,GTF2H5,48,,
+hallmark_dna_repair,STRING ≥0.400,GTF3C5,10,,
+hallmark_dna_repair,STRING ≥0.400,GUK1,19,,
+hallmark_dna_repair,STRING ≥0.400,HCLS1,0,,
+hallmark_dna_repair,STRING ≥0.400,HPRT1,16,,
+hallmark_dna_repair,STRING ≥0.400,IMPDH2,13,,
+hallmark_dna_repair,STRING ≥0.400,ITPA,20,,
+hallmark_dna_repair,STRING ≥0.400,LIG1,52,,
+hallmark_dna_repair,STRING ≥0.400,MPC2,1,,
+hallmark_dna_repair,STRING ≥0.400,MPG,6,,
+hallmark_dna_repair,STRING ≥0.400,MRPL40,3,,
+hallmark_dna_repair,STRING ≥0.400,NCBP2,36,,
+hallmark_dna_repair,STRING ≥0.400,NELFB,25,,
+hallmark_dna_repair,STRING ≥0.400,NELFCD,24,,
+hallmark_dna_repair,STRING ≥0.400,NELFE,27,,
+hallmark_dna_repair,STRING ≥0.400,NFX1,7,,
+hallmark_dna_repair,STRING ≥0.400,NME1,16,,
+hallmark_dna_repair,STRING ≥0.400,NME3,15,,
+hallmark_dna_repair,STRING ≥0.400,NME4,14,,
+hallmark_dna_repair,STRING ≥0.400,NPR2,4,,
+hallmark_dna_repair,STRING ≥0.400,NT5C,22,,
+hallmark_dna_repair,STRING ≥0.400,NT5C3A,3,,
+hallmark_dna_repair,STRING ≥0.400,NUDT21,20,,
+hallmark_dna_repair,STRING ≥0.400,NUDT9,1,,
+hallmark_dna_repair,STRING ≥0.400,PCNA,47,,
+hallmark_dna_repair,STRING ≥0.400,PDE4B,5,,
+hallmark_dna_repair,STRING ≥0.400,PDE6G,7,,
+hallmark_dna_repair,STRING ≥0.400,PNP,13,,
+hallmark_dna_repair,STRING ≥0.400,POLA1,23,,
+hallmark_dna_repair,STRING ≥0.400,POLA2,20,,
+hallmark_dna_repair,STRING ≥0.400,POLB,22,,
+hallmark_dna_repair,STRING ≥0.400,POLD1,35,,
+hallmark_dna_repair,STRING ≥0.400,POLD3,25,,
+hallmark_dna_repair,STRING ≥0.400,POLD4,22,,
+hallmark_dna_repair,STRING ≥0.400,POLE4,25,,
+hallmark_dna_repair,STRING ≥0.400,POLH,19,,
+hallmark_dna_repair,STRING ≥0.400,POLL,16,,
+hallmark_dna_repair,STRING ≥0.400,POLR1C,34,,
+hallmark_dna_repair,STRING ≥0.400,POLR1D,26,,
+hallmark_dna_repair,STRING ≥0.400,POLR1H,22,,
+hallmark_dna_repair,STRING ≥0.400,POLR2A,51,,
+hallmark_dna_repair,STRING ≥0.400,POLR2C,49,,
+hallmark_dna_repair,STRING ≥0.400,POLR2D,48,,
+hallmark_dna_repair,STRING ≥0.400,POLR2E,52,,
+hallmark_dna_repair,STRING ≥0.400,POLR2F,55,,
+hallmark_dna_repair,STRING ≥0.400,POLR2G,47,,
+hallmark_dna_repair,STRING ≥0.400,POLR2H,53,,
+hallmark_dna_repair,STRING ≥0.400,POLR2I,49,,
+hallmark_dna_repair,STRING ≥0.400,POLR2J,45,,
+hallmark_dna_repair,STRING ≥0.400,POLR2K,51,,
+hallmark_dna_repair,STRING ≥0.400,POLR3C,17,,
+hallmark_dna_repair,STRING ≥0.400,POLR3GL,12,,
+hallmark_dna_repair,STRING ≥0.400,POM121,10,,
+hallmark_dna_repair,STRING ≥0.400,PRIM1,22,,
+hallmark_dna_repair,STRING ≥0.400,RAD51,35,,
+hallmark_dna_repair,STRING ≥0.400,RAD52,27,,
+hallmark_dna_repair,STRING ≥0.400,RAE1,12,,
+hallmark_dna_repair,STRING ≥0.400,RALA,0,,
+hallmark_dna_repair,STRING ≥0.400,RBX1,44,,
+hallmark_dna_repair,STRING ≥0.400,REV3L,25,,
+hallmark_dna_repair,STRING ≥0.400,RFC2,33,,
+hallmark_dna_repair,STRING ≥0.400,RFC3,32,,
+hallmark_dna_repair,STRING ≥0.400,RFC4,35,,
+hallmark_dna_repair,STRING ≥0.400,RFC5,31,,
+hallmark_dna_repair,STRING ≥0.400,RNMT,18,,
+hallmark_dna_repair,STRING ≥0.400,RPA2,39,,
+hallmark_dna_repair,STRING ≥0.400,RPA3,40,,
+hallmark_dna_repair,STRING ≥0.400,RRM2B,19,,
+hallmark_dna_repair,STRING ≥0.400,SAC3D1,3,,
+hallmark_dna_repair,STRING ≥0.400,SDCBP,2,,
+hallmark_dna_repair,STRING ≥0.400,SEC61A1,8,,
+hallmark_dna_repair,STRING ≥0.400,SF3A3,6,,
+hallmark_dna_repair,STRING ≥0.400,SMAD5,0,,
+hallmark_dna_repair,STRING ≥0.400,SNAPC4,23,,
+hallmark_dna_repair,STRING ≥0.400,SNAPC5,23,,
+hallmark_dna_repair,STRING ≥0.400,SRSF6,20,,
+hallmark_dna_repair,STRING ≥0.400,SSRP1,40,,
+hallmark_dna_repair,STRING ≥0.400,STX3,0,,
+hallmark_dna_repair,STRING ≥0.400,SUPT4H1,34,,
+hallmark_dna_repair,STRING ≥0.400,SUPT5H,41,,
+hallmark_dna_repair,STRING ≥0.400,SURF1,2,,
+hallmark_dna_repair,STRING ≥0.400,TAF10,28,,
+hallmark_dna_repair,STRING ≥0.400,TAF12,29,,
+hallmark_dna_repair,STRING ≥0.400,TAF13,27,,
+hallmark_dna_repair,STRING ≥0.400,TAF1C,14,,
+hallmark_dna_repair,STRING ≥0.400,TAF6,30,,
+hallmark_dna_repair,STRING ≥0.400,TAF9,28,,
+hallmark_dna_repair,STRING ≥0.400,TARBP2,4,,
+hallmark_dna_repair,STRING ≥0.400,TK2,11,,
+hallmark_dna_repair,STRING ≥0.400,TMED2,3,,
+hallmark_dna_repair,STRING ≥0.400,TP53,58,,
+hallmark_dna_repair,STRING ≥0.400,TSG101,5,,
+hallmark_dna_repair,STRING ≥0.400,TYMS,31,,
+hallmark_dna_repair,STRING ≥0.400,UMPS,18,,
+hallmark_dna_repair,STRING ≥0.400,UPF3B,9,,
+hallmark_dna_repair,STRING ≥0.400,USP11,7,,
+hallmark_dna_repair,STRING ≥0.400,VPS28,4,,
+hallmark_dna_repair,STRING ≥0.400,VPS37B,4,,
+hallmark_dna_repair,STRING ≥0.400,VPS37D,3,,
+hallmark_dna_repair,STRING ≥0.400,XPC,28,,
+hallmark_dna_repair,STRING ≥0.400,ZNF707,0,,
+hallmark_dna_repair,STRING ≥0.400,ZWINT,8,,
+hallmark_dna_repair,STRING ≥0.700,AAAS,2,,
+hallmark_dna_repair,STRING ≥0.700,ADA,4,,
+hallmark_dna_repair,STRING ≥0.700,ADCY6,2,,
+hallmark_dna_repair,STRING ≥0.700,ADRM1,0,,
+hallmark_dna_repair,STRING ≥0.700,AGO4,3,,
+hallmark_dna_repair,STRING ≥0.700,AK1,6,,
+hallmark_dna_repair,STRING ≥0.700,AK3,8,,
+hallmark_dna_repair,STRING ≥0.700,ALYREF,5,,
+hallmark_dna_repair,STRING ≥0.700,APRT,11,,
+hallmark_dna_repair,STRING ≥0.700,ARL6IP1,1,,
+hallmark_dna_repair,STRING ≥0.700,BCAM,0,,
+hallmark_dna_repair,STRING ≥0.700,BCAP31,0,,
+hallmark_dna_repair,STRING ≥0.700,BOLA2,0,,
+hallmark_dna_repair,STRING ≥0.700,BRF2,9,,
+hallmark_dna_repair,STRING ≥0.700,CANT1,11,,
+hallmark_dna_repair,STRING ≥0.700,CCNO,1,,
+hallmark_dna_repair,STRING ≥0.700,CDA,4,,
+hallmark_dna_repair,STRING ≥0.700,CETN2,15,,
+hallmark_dna_repair,STRING ≥0.700,CLP1,5,,
+hallmark_dna_repair,STRING ≥0.700,CMPK2,10,,
+hallmark_dna_repair,STRING ≥0.700,COX17,1,,
+hallmark_dna_repair,STRING ≥0.700,CSTF3,4,,
+hallmark_dna_repair,STRING ≥0.700,DAD1,1,,
+hallmark_dna_repair,STRING ≥0.700,DCTN4,0,,
+hallmark_dna_repair,STRING ≥0.700,DDB1,19,,
+hallmark_dna_repair,STRING ≥0.700,DDB2,17,,
+hallmark_dna_repair,STRING ≥0.700,DGCR8,3,,
+hallmark_dna_repair,STRING ≥0.700,DGUOK,8,,
+hallmark_dna_repair,STRING ≥0.700,DUT,10,,
+hallmark_dna_repair,STRING ≥0.700,EDF1,0,,
+hallmark_dna_repair,STRING ≥0.700,EIF1B,0,,
+hallmark_dna_repair,STRING ≥0.700,ELL,2,,
+hallmark_dna_repair,STRING ≥0.700,ELOA,4,,
+hallmark_dna_repair,STRING ≥0.700,ERCC1,25,,
+hallmark_dna_repair,STRING ≥0.700,ERCC2,37,,
+hallmark_dna_repair,STRING ≥0.700,ERCC3,37,,
+hallmark_dna_repair,STRING ≥0.700,ERCC4,19,,
+hallmark_dna_repair,STRING ≥0.700,ERCC5,22,,
+hallmark_dna_repair,STRING ≥0.700,ERCC8,20,,
+hallmark_dna_repair,STRING ≥0.700,FEN1,26,,
+hallmark_dna_repair,STRING ≥0.700,GMPR2,6,,
+hallmark_dna_repair,STRING ≥0.700,GPX4,0,,
+hallmark_dna_repair,STRING ≥0.700,GSDME,1,,
+hallmark_dna_repair,STRING ≥0.700,GTF2A2,24,,
+hallmark_dna_repair,STRING ≥0.700,GTF2B,27,,
+hallmark_dna_repair,STRING ≥0.700,GTF2F1,28,,
+hallmark_dna_repair,STRING ≥0.700,GTF2H1,33,,
+hallmark_dna_repair,STRING ≥0.700,GTF2H3,31,,
+hallmark_dna_repair,STRING ≥0.700,GTF2H5,29,,
+hallmark_dna_repair,STRING ≥0.700,GTF3C5,2,,
+hallmark_dna_repair,STRING ≥0.700,GUK1,10,,
+hallmark_dna_repair,STRING ≥0.700,HCLS1,0,,
+hallmark_dna_repair,STRING ≥0.700,HPRT1,9,,
+hallmark_dna_repair,STRING ≥0.700,IMPDH2,7,,
+hallmark_dna_repair,STRING ≥0.700,ITPA,12,,
+hallmark_dna_repair,STRING ≥0.700,LIG1,23,,
+hallmark_dna_repair,STRING ≥0.700,MPC2,0,,
+hallmark_dna_repair,STRING ≥0.700,MPG,0,,
+hallmark_dna_repair,STRING ≥0.700,MRPL40,0,,
+hallmark_dna_repair,STRING ≥0.700,NCBP2,13,,
+hallmark_dna_repair,STRING ≥0.700,NELFB,14,,
+hallmark_dna_repair,STRING ≥0.700,NELFCD,10,,
+hallmark_dna_repair,STRING ≥0.700,NELFE,16,,
+hallmark_dna_repair,STRING ≥0.700,NFX1,0,,
+hallmark_dna_repair,STRING ≥0.700,NME1,12,,
+hallmark_dna_repair,STRING ≥0.700,NME3,11,,
+hallmark_dna_repair,STRING ≥0.700,NME4,11,,
+hallmark_dna_repair,STRING ≥0.700,NPR2,0,,
+hallmark_dna_repair,STRING ≥0.700,NT5C,18,,
+hallmark_dna_repair,STRING ≥0.700,NT5C3A,3,,
+hallmark_dna_repair,STRING ≥0.700,NUDT21,5,,
+hallmark_dna_repair,STRING ≥0.700,NUDT9,0,,
+hallmark_dna_repair,STRING ≥0.700,PCNA,32,,
+hallmark_dna_repair,STRING ≥0.700,PDE4B,2,,
+hallmark_dna_repair,STRING ≥0.700,PDE6G,2,,
+hallmark_dna_repair,STRING ≥0.700,PNP,6,,
+hallmark_dna_repair,STRING ≥0.700,POLA1,19,,
+hallmark_dna_repair,STRING ≥0.700,POLA2,15,,
+hallmark_dna_repair,STRING ≥0.700,POLB,7,,
+hallmark_dna_repair,STRING ≥0.700,POLD1,29,,
+hallmark_dna_repair,STRING ≥0.700,POLD3,18,,
+hallmark_dna_repair,STRING ≥0.700,POLD4,6,,
+hallmark_dna_repair,STRING ≥0.700,POLE4,14,,
+hallmark_dna_repair,STRING ≥0.700,POLH,6,,
+hallmark_dna_repair,STRING ≥0.700,POLL,5,,
+hallmark_dna_repair,STRING ≥0.700,POLR1C,15,,
+hallmark_dna_repair,STRING ≥0.700,POLR1D,12,,
+hallmark_dna_repair,STRING ≥0.700,POLR1H,7,,
+hallmark_dna_repair,STRING ≥0.700,POLR2A,34,,
+hallmark_dna_repair,STRING ≥0.700,POLR2C,26,,
+hallmark_dna_repair,STRING ≥0.700,POLR2D,34,,
+hallmark_dna_repair,STRING ≥0.700,POLR2E,29,,
+hallmark_dna_repair,STRING ≥0.700,POLR2F,25,,
+hallmark_dna_repair,STRING ≥0.700,POLR2G,33,,
+hallmark_dna_repair,STRING ≥0.700,POLR2H,25,,
+hallmark_dna_repair,STRING ≥0.700,POLR2I,35,,
+hallmark_dna_repair,STRING ≥0.700,POLR2J,34,,
+hallmark_dna_repair,STRING ≥0.700,POLR2K,39,,
+hallmark_dna_repair,STRING ≥0.700,POLR3C,10,,
+hallmark_dna_repair,STRING ≥0.700,POLR3GL,7,,
+hallmark_dna_repair,STRING ≥0.700,POM121,1,,
+hallmark_dna_repair,STRING ≥0.700,PRIM1,18,,
+hallmark_dna_repair,STRING ≥0.700,RAD51,21,,
+hallmark_dna_repair,STRING ≥0.700,RAD52,12,,
+hallmark_dna_repair,STRING ≥0.700,RAE1,6,,
+hallmark_dna_repair,STRING ≥0.700,RALA,0,,
+hallmark_dna_repair,STRING ≥0.700,RBX1,14,,
+hallmark_dna_repair,STRING ≥0.700,REV3L,13,,
+hallmark_dna_repair,STRING ≥0.700,RFC2,14,,
+hallmark_dna_repair,STRING ≥0.700,RFC3,17,,
+hallmark_dna_repair,STRING ≥0.700,RFC4,17,,
+hallmark_dna_repair,STRING ≥0.700,RFC5,15,,
+hallmark_dna_repair,STRING ≥0.700,RNMT,3,,
+hallmark_dna_repair,STRING ≥0.700,RPA2,24,,
+hallmark_dna_repair,STRING ≥0.700,RPA3,24,,
+hallmark_dna_repair,STRING ≥0.700,RRM2B,13,,
+hallmark_dna_repair,STRING ≥0.700,SAC3D1,1,,
+hallmark_dna_repair,STRING ≥0.700,SDCBP,1,,
+hallmark_dna_repair,STRING ≥0.700,SEC61A1,4,,
+hallmark_dna_repair,STRING ≥0.700,SF3A3,2,,
+hallmark_dna_repair,STRING ≥0.700,SMAD5,0,,
+hallmark_dna_repair,STRING ≥0.700,SNAPC4,14,,
+hallmark_dna_repair,STRING ≥0.700,SNAPC5,9,,
+hallmark_dna_repair,STRING ≥0.700,SRSF6,3,,
+hallmark_dna_repair,STRING ≥0.700,SSRP1,19,,
+hallmark_dna_repair,STRING ≥0.700,STX3,0,,
+hallmark_dna_repair,STRING ≥0.700,SUPT4H1,19,,
+hallmark_dna_repair,STRING ≥0.700,SUPT5H,24,,
+hallmark_dna_repair,STRING ≥0.700,SURF1,1,,
+hallmark_dna_repair,STRING ≥0.700,TAF10,15,,
+hallmark_dna_repair,STRING ≥0.700,TAF12,18,,
+hallmark_dna_repair,STRING ≥0.700,TAF13,17,,
+hallmark_dna_repair,STRING ≥0.700,TAF1C,0,,
+hallmark_dna_repair,STRING ≥0.700,TAF6,20,,
+hallmark_dna_repair,STRING ≥0.700,TAF9,19,,
+hallmark_dna_repair,STRING ≥0.700,TARBP2,3,,
+hallmark_dna_repair,STRING ≥0.700,TK2,4,,
+hallmark_dna_repair,STRING ≥0.700,TMED2,0,,
+hallmark_dna_repair,STRING ≥0.700,TP53,27,,
+hallmark_dna_repair,STRING ≥0.700,TSG101,4,,
+hallmark_dna_repair,STRING ≥0.700,TYMS,16,,
+hallmark_dna_repair,STRING ≥0.700,UMPS,5,,
+hallmark_dna_repair,STRING ≥0.700,UPF3B,2,,
+hallmark_dna_repair,STRING ≥0.700,USP11,3,,
+hallmark_dna_repair,STRING ≥0.700,VPS28,3,,
+hallmark_dna_repair,STRING ≥0.700,VPS37B,4,,
+hallmark_dna_repair,STRING ≥0.700,VPS37D,3,,
+hallmark_dna_repair,STRING ≥0.700,XPC,20,,
+hallmark_dna_repair,STRING ≥0.700,ZNF707,0,,
+hallmark_dna_repair,STRING ≥0.700,ZWINT,3,,

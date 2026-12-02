@@ -1,0 +1,1459 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><graph edgedefault="directed"><node id="AKT1"/>
+<node id="AKT2"/>
+<node id="AKT3"/>
+<node id="ANGPT1"/>
+<node id="ANGPT2"/>
+<node id="ANGPT4"/>
+<node id="AREG"/>
+<node id="ARTN"/>
+<node id="ATF2"/>
+<node id="ATF4"/>
+<node id="ATF6B"/>
+<node id="BAD"/>
+<node id="BCL2"/>
+<node id="BCL2L1"/>
+<node id="BCL2L11"/>
+<node id="BDNF"/>
+<node id="BRCA1"/>
+<node id="CASP9"/>
+<node id="CCND1"/>
+<node id="CCND2"/>
+<node id="CCND3"/>
+<node id="CCNE1"/>
+<node id="CCNE2"/>
+<node id="CD19"/>
+<node id="CDC37"/>
+<node id="CDK2"/>
+<node id="CDK4"/>
+<node id="CDK6"/>
+<node id="CDKN1A"/>
+<node id="CDKN1B"/>
+<node id="CHAD"/>
+<node id="CHRM1"/>
+<node id="CHRM2"/>
+<node id="CHUK"/>
+<node id="COL1A1"/>
+<node id="COL1A2"/>
+<node id="COL2A1"/>
+<node id="COL4A1"/>
+<node id="COL4A2"/>
+<node id="COL4A3"/>
+<node id="COL4A4"/>
+<node id="COL4A5"/>
+<node id="COL4A6"/>
+<node id="COL6A1"/>
+<node id="COL6A2"/>
+<node id="COL6A3"/>
+<node id="COL6A5"/>
+<node id="COL6A6"/>
+<node id="COL9A1"/>
+<node id="COL9A2"/>
+<node id="COL9A3"/>
+<node id="COMP"/>
+<node id="CREB1"/>
+<node id="CREB3"/>
+<node id="CREB3L1"/>
+<node id="CREB3L2"/>
+<node id="CREB3L3"/>
+<node id="CREB3L4"/>
+<node id="CREB5"/>
+<node id="CRTC2"/>
+<node id="CSF1"/>
+<node id="CSF1R"/>
+<node id="CSF3"/>
+<node id="CSF3R"/>
+<node id="CSH1"/>
+<node id="CSH2"/>
+<node id="CSHL1"/>
+<node id="DDIT4"/>
+<node id="EFNA1"/>
+<node id="EFNA2"/>
+<node id="EFNA3"/>
+<node id="EFNA4"/>
+<node id="EFNA5"/>
+<node id="EGF"/>
+<node id="EGFR"/>
+<node id="EIF4B"/>
+<node id="EIF4E"/>
+<node id="EIF4E1B"/>
+<node id="EIF4E2"/>
+<node id="EIF4EBP1"/>
+<node id="EPHA2"/>
+<node id="EPO"/>
+<node id="EPOR"/>
+<node id="ERBB2"/>
+<node id="ERBB3"/>
+<node id="ERBB4"/>
+<node id="EREG"/>
+<node id="F2R"/>
+<node id="FASLG"/>
+<node id="FGF1"/>
+<node id="FGF10"/>
+<node id="FGF16"/>
+<node id="FGF17"/>
+<node id="FGF18"/>
+<node id="FGF19"/>
+<node id="FGF2"/>
+<node id="FGF20"/>
+<node id="FGF21"/>
+<node id="FGF22"/>
+<node id="FGF23"/>
+<node id="FGF3"/>
+<node id="FGF4"/>
+<node id="FGF5"/>
+<node id="FGF6"/>
+<node id="FGF7"/>
+<node id="FGF8"/>
+<node id="FGF9"/>
+<node id="FGFR1"/>
+<node id="FGFR2"/>
+<node id="FGFR3"/>
+<node id="FGFR4"/>
+<node id="FLT1"/>
+<node id="FLT3"/>
+<node id="FLT3LG"/>
+<node id="FLT4"/>
+<node id="FN1"/>
+<node id="FOXO3"/>
+<node id="G6PC1"/>
+<node id="G6PC2"/>
+<node id="G6PC3"/>
+<node id="GDNF"/>
+<node id="GH1"/>
+<node id="GH2"/>
+<node id="GHR"/>
+<node id="GNB1"/>
+<node id="GNB2"/>
+<node id="GNB3"/>
+<node id="GNB4"/>
+<node id="GNB5"/>
+<node id="GNG10"/>
+<node id="GNG11"/>
+<node id="GNG12"/>
+<node id="GNG13"/>
+<node id="GNG2"/>
+<node id="GNG3"/>
+<node id="GNG4"/>
+<node id="GNG5"/>
+<node id="GNG7"/>
+<node id="GNG8"/>
+<node id="GNGT1"/>
+<node id="GNGT2"/>
+<node id="GRB2"/>
+<node id="GSK3B"/>
+<node id="GYS1"/>
+<node id="GYS2"/>
+<node id="HGF"/>
+<node id="HRAS"/>
+<node id="HSP90AA1"/>
+<node id="HSP90AB1"/>
+<node id="HSP90B1"/>
+<node id="IBSP"/>
+<node id="IFNA1"/>
+<node id="IFNA10"/>
+<node id="IFNA13"/>
+<node id="IFNA14"/>
+<node id="IFNA16"/>
+<node id="IFNA17"/>
+<node id="IFNA2"/>
+<node id="IFNA21"/>
+<node id="IFNA4"/>
+<node id="IFNA5"/>
+<node id="IFNA6"/>
+<node id="IFNA7"/>
+<node id="IFNA8"/>
+<node id="IFNAR1"/>
+<node id="IFNAR2"/>
+<node id="IFNB1"/>
+<node id="IGF1"/>
+<node id="IGF1R"/>
+<node id="IGF2"/>
+<node id="IKBKB"/>
+<node id="IKBKG"/>
+<node id="IL2"/>
+<node id="IL2RA"/>
+<node id="IL2RB"/>
+<node id="IL2RG"/>
+<node id="IL3"/>
+<node id="IL3RA"/>
+<node id="IL4"/>
+<node id="IL4R"/>
+<node id="IL6"/>
+<node id="IL6R"/>
+<node id="IL7"/>
+<node id="IL7R"/>
+<node id="INS"/>
+<node id="INSR"/>
+<node id="IRS1"/>
+<node id="ITGA1"/>
+<node id="ITGA10"/>
+<node id="ITGA11"/>
+<node id="ITGA2"/>
+<node id="ITGA2B"/>
+<node id="ITGA3"/>
+<node id="ITGA4"/>
+<node id="ITGA5"/>
+<node id="ITGA6"/>
+<node id="ITGA7"/>
+<node id="ITGA8"/>
+<node id="ITGA9"/>
+<node id="ITGAV"/>
+<node id="ITGB1"/>
+<node id="ITGB3"/>
+<node id="ITGB4"/>
+<node id="ITGB5"/>
+<node id="ITGB6"/>
+<node id="ITGB7"/>
+<node id="ITGB8"/>
+<node id="JAK1"/>
+<node id="JAK2"/>
+<node id="JAK3"/>
+<node id="KDR"/>
+<node id="KIT"/>
+<node id="KITLG"/>
+<node id="KRAS"/>
+<node id="LAMA1"/>
+<node id="LAMA2"/>
+<node id="LAMA3"/>
+<node id="LAMA4"/>
+<node id="LAMA5"/>
+<node id="LAMB1"/>
+<node id="LAMB2"/>
+<node id="LAMB3"/>
+<node id="LAMB4"/>
+<node id="LAMC1"/>
+<node id="LAMC2"/>
+<node id="LAMC3"/>
+<node id="LPAR1"/>
+<node id="LPAR2"/>
+<node id="LPAR3"/>
+<node id="LPAR4"/>
+<node id="LPAR5"/>
+<node id="LPAR6"/>
+<node id="MAGI1"/>
+<node id="MAGI2"/>
+<node id="MAP2K1"/>
+<node id="MAP2K2"/>
+<node id="MAPK1"/>
+<node id="MAPK3"/>
+<node id="MCL1"/>
+<node id="MDM2"/>
+<node id="MET"/>
+<node id="MLST8"/>
+<node id="MTCP1"/>
+<node id="MTOR"/>
+<node id="MYB"/>
+<node id="MYC"/>
+<node id="NFKB1"/>
+<node id="NGF"/>
+<node id="NGFR"/>
+<node id="NOS3"/>
+<node id="NR4A1"/>
+<node id="NRAS"/>
+<node id="NRTN"/>
+<node id="NTF3"/>
+<node id="NTF4"/>
+<node id="NTRK1"/>
+<node id="NTRK2"/>
+<node id="OSM"/>
+<node id="OSMR"/>
+<node id="PCK1"/>
+<node id="PCK2"/>
+<node id="PDGFA"/>
+<node id="PDGFB"/>
+<node id="PDGFC"/>
+<node id="PDGFD"/>
+<node id="PDGFRA"/>
+<node id="PDGFRB"/>
+<node id="PDPK1"/>
+<node id="PGF"/>
+<node id="PHLPP1"/>
+<node id="PHLPP2"/>
+<node id="PIK3AP1"/>
+<node id="PIK3CA"/>
+<node id="PIK3CB"/>
+<node id="PIK3CD"/>
+<node id="PIK3CG"/>
+<node id="PIK3R1"/>
+<node id="PIK3R2"/>
+<node id="PIK3R3"/>
+<node id="PIK3R5"/>
+<node id="PIK3R6"/>
+<node id="PKN1"/>
+<node id="PKN2"/>
+<node id="PKN3"/>
+<node id="PPP2CA"/>
+<node id="PPP2CB"/>
+<node id="PPP2R1A"/>
+<node id="PPP2R1B"/>
+<node id="PPP2R2A"/>
+<node id="PPP2R2B"/>
+<node id="PPP2R2C"/>
+<node id="PPP2R2D"/>
+<node id="PPP2R3A"/>
+<node id="PPP2R3B"/>
+<node id="PPP2R3C"/>
+<node id="PPP2R5A"/>
+<node id="PPP2R5B"/>
+<node id="PPP2R5C"/>
+<node id="PPP2R5D"/>
+<node id="PPP2R5E"/>
+<node id="PRKAA1"/>
+<node id="PRKAA2"/>
+<node id="PRKCA"/>
+<node id="PRL"/>
+<node id="PRLR"/>
+<node id="PSPN"/>
+<node id="PTEN"/>
+<node id="PTK2"/>
+<node id="RAC1"/>
+<node id="RAF1"/>
+<node id="RBL2"/>
+<node id="RELA"/>
+<node id="RELN"/>
+<node id="RET"/>
+<node id="RHEB"/>
+<node id="RPS6"/>
+<node id="RPS6KB1"/>
+<node id="RPS6KB2"/>
+<node id="RPTOR"/>
+<node id="RXRA"/>
+<node id="SGK1"/>
+<node id="SGK2"/>
+<node id="SGK3"/>
+<node id="SOS1"/>
+<node id="SOS2"/>
+<node id="SPP1"/>
+<node id="STK11"/>
+<node id="SYK"/>
+<node id="TCL1A"/>
+<node id="TCL1B"/>
+<node id="TEK"/>
+<node id="TGFA"/>
+<node id="THBS1"/>
+<node id="THBS2"/>
+<node id="THBS3"/>
+<node id="THBS4"/>
+<node id="THEM4"/>
+<node id="TLR2"/>
+<node id="TLR4"/>
+<node id="TNC"/>
+<node id="TNN"/>
+<node id="TNR"/>
+<node id="TNXB"/>
+<node id="TP53"/>
+<node id="TSC1"/>
+<node id="TSC2"/>
+<node id="VEGFA"/>
+<node id="VEGFB"/>
+<node id="VEGFC"/>
+<node id="VEGFD"/>
+<node id="VTN"/>
+<node id="VWF"/>
+<node id="YWHAB"/>
+<node id="YWHAE"/>
+<node id="YWHAG"/>
+<node id="YWHAH"/>
+<node id="YWHAQ"/>
+<node id="YWHAZ"/>
+<edge source="AKT3" target="NOS3"/>
+<edge source="AKT3" target="CREB3L3"/>
+<edge source="AKT3" target="CREB5"/>
+<edge source="AKT3" target="CREB3L4"/>
+<edge source="AKT3" target="CREB3L1"/>
+<edge source="AKT3" target="ATF6B"/>
+<edge source="AKT3" target="CREB3"/>
+<edge source="AKT3" target="CREB3L2"/>
+<edge source="AKT3" target="ATF4"/>
+<edge source="AKT3" target="CHUK"/>
+<edge source="AKT3" target="MDM2"/>
+<edge source="AKT3" target="RAF1"/>
+<edge source="AKT3" target="GSK3B"/>
+<edge source="AKT3" target="CDKN1A"/>
+<edge source="AKT3" target="CDKN1B"/>
+<edge source="AKT3" target="FOXO3"/>
+<edge source="AKT3" target="BAD"/>
+<edge source="AKT3" target="CASP9"/>
+<edge source="AKT3" target="NR4A1"/>
+<edge source="AKT3" target="BRCA1"/>
+<edge source="ANGPT1" target="TEK"/>
+<edge source="ANGPT1" target="EPHA2"/>
+<edge source="ANGPT1" target="PDGFRA"/>
+<edge source="ANGPT1" target="RET"/>
+<edge source="ANGPT1" target="MET"/>
+<edge source="ANGPT1" target="FLT4"/>
+<edge source="ANGPT1" target="INSR"/>
+<edge source="ANGPT1" target="PDGFRB"/>
+<edge source="ANGPT1" target="NGFR"/>
+<edge source="ANGPT1" target="NTRK2"/>
+<edge source="ANGPT1" target="ERBB3"/>
+<edge source="ANGPT1" target="FLT3"/>
+<edge source="ANGPT1" target="CSF1R"/>
+<edge source="ANGPT1" target="KDR"/>
+<edge source="ANGPT1" target="NTRK1"/>
+<edge source="ANGPT1" target="KIT"/>
+<edge source="ANGPT1" target="IGF1R"/>
+<edge source="ANGPT2" target="TEK"/>
+<edge source="ANGPT2" target="EPHA2"/>
+<edge source="ANGPT2" target="PDGFRA"/>
+<edge source="ANGPT2" target="RET"/>
+<edge source="ANGPT2" target="MET"/>
+<edge source="ANGPT2" target="FLT4"/>
+<edge source="ANGPT2" target="INSR"/>
+<edge source="ANGPT2" target="PDGFRB"/>
+<edge source="ANGPT2" target="NGFR"/>
+<edge source="ANGPT2" target="NTRK2"/>
+<edge source="ANGPT2" target="ERBB3"/>
+<edge source="ANGPT2" target="FLT3"/>
+<edge source="ANGPT2" target="CSF1R"/>
+<edge source="ANGPT2" target="KDR"/>
+<edge source="ANGPT2" target="NTRK1"/>
+<edge source="ANGPT2" target="KIT"/>
+<edge source="ANGPT2" target="IGF1R"/>
+<edge source="ANGPT4" target="TEK"/>
+<edge source="ANGPT4" target="EPHA2"/>
+<edge source="ANGPT4" target="PDGFRA"/>
+<edge source="ANGPT4" target="RET"/>
+<edge source="ANGPT4" target="MET"/>
+<edge source="ANGPT4" target="FLT4"/>
+<edge source="ANGPT4" target="INSR"/>
+<edge source="ANGPT4" target="PDGFRB"/>
+<edge source="ANGPT4" target="NGFR"/>
+<edge source="ANGPT4" target="NTRK2"/>
+<edge source="ANGPT4" target="ERBB3"/>
+<edge source="ANGPT4" target="FLT3"/>
+<edge source="ANGPT4" target="CSF1R"/>
+<edge source="ANGPT4" target="KDR"/>
+<edge source="ANGPT4" target="NTRK1"/>
+<edge source="ANGPT4" target="KIT"/>
+<edge source="ANGPT4" target="IGF1R"/>
+<edge source="AREG" target="TEK"/>
+<edge source="AREG" target="EPHA2"/>
+<edge source="AREG" target="PDGFRA"/>
+<edge source="AREG" target="RET"/>
+<edge source="AREG" target="MET"/>
+<edge source="AREG" target="FLT4"/>
+<edge source="AREG" target="INSR"/>
+<edge source="AREG" target="PDGFRB"/>
+<edge source="AREG" target="NGFR"/>
+<edge source="AREG" target="NTRK2"/>
+<edge source="AREG" target="ERBB3"/>
+<edge source="AREG" target="FLT3"/>
+<edge source="AREG" target="CSF1R"/>
+<edge source="AREG" target="KDR"/>
+<edge source="AREG" target="NTRK1"/>
+<edge source="AREG" target="KIT"/>
+<edge source="AREG" target="IGF1R"/>
+<edge source="ARTN" target="TEK"/>
+<edge source="ARTN" target="EPHA2"/>
+<edge source="ARTN" target="PDGFRA"/>
+<edge source="ARTN" target="RET"/>
+<edge source="ARTN" target="MET"/>
+<edge source="ARTN" target="FLT4"/>
+<edge source="ARTN" target="INSR"/>
+<edge source="ARTN" target="PDGFRB"/>
+<edge source="ARTN" target="NGFR"/>
+<edge source="ARTN" target="NTRK2"/>
+<edge source="ARTN" target="ERBB3"/>
+<edge source="ARTN" target="FLT3"/>
+<edge source="ARTN" target="CSF1R"/>
+<edge source="ARTN" target="KDR"/>
+<edge source="ARTN" target="NTRK1"/>
+<edge source="ARTN" target="KIT"/>
+<edge source="ARTN" target="IGF1R"/>
+<edge source="ATF4" target="BCL2"/>
+<edge source="ATF4" target="MCL1"/>
+<edge source="ATF6B" target="BCL2"/>
+<edge source="ATF6B" target="MCL1"/>
+<edge source="BAD" target="BCL2L1"/>
+<edge source="BAD" target="BCL2"/>
+<edge source="BDNF" target="TEK"/>
+<edge source="BDNF" target="EPHA2"/>
+<edge source="BDNF" target="PDGFRA"/>
+<edge source="BDNF" target="RET"/>
+<edge source="BDNF" target="MET"/>
+<edge source="BDNF" target="FLT4"/>
+<edge source="BDNF" target="INSR"/>
+<edge source="BDNF" target="PDGFRB"/>
+<edge source="BDNF" target="NGFR"/>
+<edge source="BDNF" target="NTRK2"/>
+<edge source="BDNF" target="ERBB3"/>
+<edge source="BDNF" target="FLT3"/>
+<edge source="BDNF" target="CSF1R"/>
+<edge source="BDNF" target="KDR"/>
+<edge source="BDNF" target="NTRK1"/>
+<edge source="BDNF" target="KIT"/>
+<edge source="BDNF" target="IGF1R"/>
+<edge source="CHUK" target="NFKB1"/>
+<edge source="CREB3" target="BCL2"/>
+<edge source="CREB3" target="MCL1"/>
+<edge source="CREB3L1" target="BCL2"/>
+<edge source="CREB3L1" target="MCL1"/>
+<edge source="CREB3L2" target="BCL2"/>
+<edge source="CREB3L2" target="MCL1"/>
+<edge source="CREB3L3" target="BCL2"/>
+<edge source="CREB3L3" target="MCL1"/>
+<edge source="CREB3L4" target="BCL2"/>
+<edge source="CREB3L4" target="MCL1"/>
+<edge source="CREB5" target="BCL2"/>
+<edge source="CREB5" target="MCL1"/>
+<edge source="CRTC2" target="AKT3"/>
+<edge source="CSF1" target="TEK"/>
+<edge source="CSF1" target="EPHA2"/>
+<edge source="CSF1" target="PDGFRA"/>
+<edge source="CSF1" target="RET"/>
+<edge source="CSF1" target="MET"/>
+<edge source="CSF1" target="FLT4"/>
+<edge source="CSF1" target="INSR"/>
+<edge source="CSF1" target="PDGFRB"/>
+<edge source="CSF1" target="NGFR"/>
+<edge source="CSF1" target="NTRK2"/>
+<edge source="CSF1" target="ERBB3"/>
+<edge source="CSF1" target="FLT3"/>
+<edge source="CSF1" target="CSF1R"/>
+<edge source="CSF1" target="KDR"/>
+<edge source="CSF1" target="NTRK1"/>
+<edge source="CSF1" target="KIT"/>
+<edge source="CSF1" target="IGF1R"/>
+<edge source="CSF1R" target="GRB2"/>
+<edge source="CSF1R" target="IRS1"/>
+<edge source="EFNA1" target="TEK"/>
+<edge source="EFNA1" target="EPHA2"/>
+<edge source="EFNA1" target="PDGFRA"/>
+<edge source="EFNA1" target="RET"/>
+<edge source="EFNA1" target="MET"/>
+<edge source="EFNA1" target="FLT4"/>
+<edge source="EFNA1" target="INSR"/>
+<edge source="EFNA1" target="PDGFRB"/>
+<edge source="EFNA1" target="NGFR"/>
+<edge source="EFNA1" target="NTRK2"/>
+<edge source="EFNA1" target="ERBB3"/>
+<edge source="EFNA1" target="FLT3"/>
+<edge source="EFNA1" target="CSF1R"/>
+<edge source="EFNA1" target="KDR"/>
+<edge source="EFNA1" target="NTRK1"/>
+<edge source="EFNA1" target="KIT"/>
+<edge source="EFNA1" target="IGF1R"/>
+<edge source="EFNA2" target="TEK"/>
+<edge source="EFNA2" target="EPHA2"/>
+<edge source="EFNA2" target="PDGFRA"/>
+<edge source="EFNA2" target="RET"/>
+<edge source="EFNA2" target="MET"/>
+<edge source="EFNA2" target="FLT4"/>
+<edge source="EFNA2" target="INSR"/>
+<edge source="EFNA2" target="PDGFRB"/>
+<edge source="EFNA2" target="NGFR"/>
+<edge source="EFNA2" target="NTRK2"/>
+<edge source="EFNA2" target="ERBB3"/>
+<edge source="EFNA2" target="FLT3"/>
+<edge source="EFNA2" target="CSF1R"/>
+<edge source="EFNA2" target="KDR"/>
+<edge source="EFNA2" target="NTRK1"/>
+<edge source="EFNA2" target="KIT"/>
+<edge source="EFNA2" target="IGF1R"/>
+<edge source="EFNA3" target="TEK"/>
+<edge source="EFNA3" target="EPHA2"/>
+<edge source="EFNA3" target="PDGFRA"/>
+<edge source="EFNA3" target="RET"/>
+<edge source="EFNA3" target="MET"/>
+<edge source="EFNA3" target="FLT4"/>
+<edge source="EFNA3" target="INSR"/>
+<edge source="EFNA3" target="PDGFRB"/>
+<edge source="EFNA3" target="NGFR"/>
+<edge source="EFNA3" target="NTRK2"/>
+<edge source="EFNA3" target="ERBB3"/>
+<edge source="EFNA3" target="FLT3"/>
+<edge source="EFNA3" target="CSF1R"/>
+<edge source="EFNA3" target="KDR"/>
+<edge source="EFNA3" target="NTRK1"/>
+<edge source="EFNA3" target="KIT"/>
+<edge source="EFNA3" target="IGF1R"/>
+<edge source="EFNA4" target="TEK"/>
+<edge source="EFNA4" target="EPHA2"/>
+<edge source="EFNA4" target="PDGFRA"/>
+<edge source="EFNA4" target="RET"/>
+<edge source="EFNA4" target="MET"/>
+<edge source="EFNA4" target="FLT4"/>
+<edge source="EFNA4" target="INSR"/>
+<edge source="EFNA4" target="PDGFRB"/>
+<edge source="EFNA4" target="NGFR"/>
+<edge source="EFNA4" target="NTRK2"/>
+<edge source="EFNA4" target="ERBB3"/>
+<edge source="EFNA4" target="FLT3"/>
+<edge source="EFNA4" target="CSF1R"/>
+<edge source="EFNA4" target="KDR"/>
+<edge source="EFNA4" target="NTRK1"/>
+<edge source="EFNA4" target="KIT"/>
+<edge source="EFNA4" target="IGF1R"/>
+<edge source="EFNA5" target="TEK"/>
+<edge source="EFNA5" target="EPHA2"/>
+<edge source="EFNA5" target="PDGFRA"/>
+<edge source="EFNA5" target="RET"/>
+<edge source="EFNA5" target="MET"/>
+<edge source="EFNA5" target="FLT4"/>
+<edge source="EFNA5" target="INSR"/>
+<edge source="EFNA5" target="PDGFRB"/>
+<edge source="EFNA5" target="NGFR"/>
+<edge source="EFNA5" target="NTRK2"/>
+<edge source="EFNA5" target="ERBB3"/>
+<edge source="EFNA5" target="FLT3"/>
+<edge source="EFNA5" target="CSF1R"/>
+<edge source="EFNA5" target="KDR"/>
+<edge source="EFNA5" target="NTRK1"/>
+<edge source="EFNA5" target="KIT"/>
+<edge source="EFNA5" target="IGF1R"/>
+<edge source="EGF" target="TEK"/>
+<edge source="EGF" target="EPHA2"/>
+<edge source="EGF" target="PDGFRA"/>
+<edge source="EGF" target="RET"/>
+<edge source="EGF" target="MET"/>
+<edge source="EGF" target="FLT4"/>
+<edge source="EGF" target="INSR"/>
+<edge source="EGF" target="PDGFRB"/>
+<edge source="EGF" target="NGFR"/>
+<edge source="EGF" target="NTRK2"/>
+<edge source="EGF" target="ERBB3"/>
+<edge source="EGF" target="FLT3"/>
+<edge source="EGF" target="CSF1R"/>
+<edge source="EGF" target="KDR"/>
+<edge source="EGF" target="NTRK1"/>
+<edge source="EGF" target="KIT"/>
+<edge source="EGF" target="IGF1R"/>
+<edge source="EIF4EBP1" target="EIF4E"/>
+<edge source="EPHA2" target="GRB2"/>
+<edge source="EPHA2" target="IRS1"/>
+<edge source="ERBB3" target="GRB2"/>
+<edge source="ERBB3" target="IRS1"/>
+<edge source="EREG" target="TEK"/>
+<edge source="EREG" target="EPHA2"/>
+<edge source="EREG" target="PDGFRA"/>
+<edge source="EREG" target="RET"/>
+<edge source="EREG" target="MET"/>
+<edge source="EREG" target="FLT4"/>
+<edge source="EREG" target="INSR"/>
+<edge source="EREG" target="PDGFRB"/>
+<edge source="EREG" target="NGFR"/>
+<edge source="EREG" target="NTRK2"/>
+<edge source="EREG" target="ERBB3"/>
+<edge source="EREG" target="FLT3"/>
+<edge source="EREG" target="CSF1R"/>
+<edge source="EREG" target="KDR"/>
+<edge source="EREG" target="NTRK1"/>
+<edge source="EREG" target="KIT"/>
+<edge source="EREG" target="IGF1R"/>
+<edge source="FGF1" target="TEK"/>
+<edge source="FGF1" target="EPHA2"/>
+<edge source="FGF1" target="PDGFRA"/>
+<edge source="FGF1" target="RET"/>
+<edge source="FGF1" target="MET"/>
+<edge source="FGF1" target="FLT4"/>
+<edge source="FGF1" target="INSR"/>
+<edge source="FGF1" target="PDGFRB"/>
+<edge source="FGF1" target="NGFR"/>
+<edge source="FGF1" target="NTRK2"/>
+<edge source="FGF1" target="ERBB3"/>
+<edge source="FGF1" target="FLT3"/>
+<edge source="FGF1" target="CSF1R"/>
+<edge source="FGF1" target="KDR"/>
+<edge source="FGF1" target="NTRK1"/>
+<edge source="FGF1" target="KIT"/>
+<edge source="FGF1" target="IGF1R"/>
+<edge source="FGF10" target="TEK"/>
+<edge source="FGF10" target="EPHA2"/>
+<edge source="FGF10" target="PDGFRA"/>
+<edge source="FGF10" target="RET"/>
+<edge source="FGF10" target="MET"/>
+<edge source="FGF10" target="FLT4"/>
+<edge source="FGF10" target="INSR"/>
+<edge source="FGF10" target="PDGFRB"/>
+<edge source="FGF10" target="NGFR"/>
+<edge source="FGF10" target="NTRK2"/>
+<edge source="FGF10" target="ERBB3"/>
+<edge source="FGF10" target="FLT3"/>
+<edge source="FGF10" target="CSF1R"/>
+<edge source="FGF10" target="KDR"/>
+<edge source="FGF10" target="NTRK1"/>
+<edge source="FGF10" target="KIT"/>
+<edge source="FGF10" target="IGF1R"/>
+<edge source="FGF16" target="TEK"/>
+<edge source="FGF16" target="EPHA2"/>
+<edge source="FGF16" target="PDGFRA"/>
+<edge source="FGF16" target="RET"/>
+<edge source="FGF16" target="MET"/>
+<edge source="FGF16" target="FLT4"/>
+<edge source="FGF16" target="INSR"/>
+<edge source="FGF16" target="PDGFRB"/>
+<edge source="FGF16" target="NGFR"/>
+<edge source="FGF16" target="NTRK2"/>
+<edge source="FGF16" target="ERBB3"/>
+<edge source="FGF16" target="FLT3"/>
+<edge source="FGF16" target="CSF1R"/>
+<edge source="FGF16" target="KDR"/>
+<edge source="FGF16" target="NTRK1"/>
+<edge source="FGF16" target="KIT"/>
+<edge source="FGF16" target="IGF1R"/>
+<edge source="FGF17" target="TEK"/>
+<edge source="FGF17" target="EPHA2"/>
+<edge source="FGF17" target="PDGFRA"/>
+<edge source="FGF17" target="RET"/>
+<edge source="FGF17" target="MET"/>
+<edge source="FGF17" target="FLT4"/>
+<edge source="FGF17" target="INSR"/>
+<edge source="FGF17" target="PDGFRB"/>
+<edge source="FGF17" target="NGFR"/>
+<edge source="FGF17" target="NTRK2"/>
+<edge source="FGF17" target="ERBB3"/>
+<edge source="FGF17" target="FLT3"/>
+<edge source="FGF17" target="CSF1R"/>
+<edge source="FGF17" target="KDR"/>
+<edge source="FGF17" target="NTRK1"/>
+<edge source="FGF17" target="KIT"/>
+<edge source="FGF17" target="IGF1R"/>
+<edge source="FGF18" target="TEK"/>
+<edge source="FGF18" target="EPHA2"/>
+<edge source="FGF18" target="PDGFRA"/>
+<edge source="FGF18" target="RET"/>
+<edge source="FGF18" target="MET"/>
+<edge source="FGF18" target="FLT4"/>
+<edge source="FGF18" target="INSR"/>
+<edge source="FGF18" target="PDGFRB"/>
+<edge source="FGF18" target="NGFR"/>
+<edge source="FGF18" target="NTRK2"/>
+<edge source="FGF18" target="ERBB3"/>
+<edge source="FGF18" target="FLT3"/>
+<edge source="FGF18" target="CSF1R"/>
+<edge source="FGF18" target="KDR"/>
+<edge source="FGF18" target="NTRK1"/>
+<edge source="FGF18" target="KIT"/>
+<edge source="FGF18" target="IGF1R"/>
+<edge source="FGF19" target="TEK"/>
+<edge source="FGF19" target="EPHA2"/>
+<edge source="FGF19" target="PDGFRA"/>
+<edge source="FGF19" target="RET"/>
+<edge source="FGF19" target="MET"/>
+<edge source="FGF19" target="FLT4"/>
+<edge source="FGF19" target="INSR"/>
+<edge source="FGF19" target="PDGFRB"/>
+<edge source="FGF19" target="NGFR"/>
+<edge source="FGF19" target="NTRK2"/>
+<edge source="FGF19" target="ERBB3"/>
+<edge source="FGF19" target="FLT3"/>
+<edge source="FGF19" target="CSF1R"/>
+<edge source="FGF19" target="KDR"/>
+<edge source="FGF19" target="NTRK1"/>
+<edge source="FGF19" target="KIT"/>
+<edge source="FGF19" target="IGF1R"/>
+<edge source="FGF2" target="TEK"/>
+<edge source="FGF2" target="EPHA2"/>
+<edge source="FGF2" target="PDGFRA"/>
+<edge source="FGF2" target="RET"/>
+<edge source="FGF2" target="MET"/>
+<edge source="FGF2" target="FLT4"/>
+<edge source="FGF2" target="INSR"/>
+<edge source="FGF2" target="PDGFRB"/>
+<edge source="FGF2" target="NGFR"/>
+<edge source="FGF2" target="NTRK2"/>
+<edge source="FGF2" target="ERBB3"/>
+<edge source="FGF2" target="FLT3"/>
+<edge source="FGF2" target="CSF1R"/>
+<edge source="FGF2" target="KDR"/>
+<edge source="FGF2" target="NTRK1"/>
+<edge source="FGF2" target="KIT"/>
+<edge source="FGF2" target="IGF1R"/>
+<edge source="FGF20" target="TEK"/>
+<edge source="FGF20" target="EPHA2"/>
+<edge source="FGF20" target="PDGFRA"/>
+<edge source="FGF20" target="RET"/>
+<edge source="FGF20" target="MET"/>
+<edge source="FGF20" target="FLT4"/>
+<edge source="FGF20" target="INSR"/>
+<edge source="FGF20" target="PDGFRB"/>
+<edge source="FGF20" target="NGFR"/>
+<edge source="FGF20" target="NTRK2"/>
+<edge source="FGF20" target="ERBB3"/>
+<edge source="FGF20" target="FLT3"/>
+<edge source="FGF20" target="CSF1R"/>
+<edge source="FGF20" target="KDR"/>
+<edge source="FGF20" target="NTRK1"/>
+<edge source="FGF20" target="KIT"/>
+<edge source="FGF20" target="IGF1R"/>
+<edge source="FGF21" target="TEK"/>
+<edge source="FGF21" target="EPHA2"/>
+<edge source="FGF21" target="PDGFRA"/>
+<edge source="FGF21" target="RET"/>
+<edge source="FGF21" target="MET"/>
+<edge source="FGF21" target="FLT4"/>
+<edge source="FGF21" target="INSR"/>
+<edge source="FGF21" target="PDGFRB"/>
+<edge source="FGF21" target="NGFR"/>
+<edge source="FGF21" target="NTRK2"/>
+<edge source="FGF21" target="ERBB3"/>
+<edge source="FGF21" target="FLT3"/>
+<edge source="FGF21" target="CSF1R"/>
+<edge source="FGF21" target="KDR"/>
+<edge source="FGF21" target="NTRK1"/>
+<edge source="FGF21" target="KIT"/>
+<edge source="FGF21" target="IGF1R"/>
+<edge source="FGF22" target="TEK"/>
+<edge source="FGF22" target="EPHA2"/>
+<edge source="FGF22" target="PDGFRA"/>
+<edge source="FGF22" target="RET"/>
+<edge source="FGF22" target="MET"/>
+<edge source="FGF22" target="FLT4"/>
+<edge source="FGF22" target="INSR"/>
+<edge source="FGF22" target="PDGFRB"/>
+<edge source="FGF22" target="NGFR"/>
+<edge source="FGF22" target="NTRK2"/>
+<edge source="FGF22" target="ERBB3"/>
+<edge source="FGF22" target="FLT3"/>
+<edge source="FGF22" target="CSF1R"/>
+<edge source="FGF22" target="KDR"/>
+<edge source="FGF22" target="NTRK1"/>
+<edge source="FGF22" target="KIT"/>
+<edge source="FGF22" target="IGF1R"/>
+<edge source="FGF23" target="TEK"/>
+<edge source="FGF23" target="EPHA2"/>
+<edge source="FGF23" target="PDGFRA"/>
+<edge source="FGF23" target="RET"/>
+<edge source="FGF23" target="MET"/>
+<edge source="FGF23" target="FLT4"/>
+<edge source="FGF23" target="INSR"/>
+<edge source="FGF23" target="PDGFRB"/>
+<edge source="FGF23" target="NGFR"/>
+<edge source="FGF23" target="NTRK2"/>
+<edge source="FGF23" target="ERBB3"/>
+<edge source="FGF23" target="FLT3"/>
+<edge source="FGF23" target="CSF1R"/>
+<edge source="FGF23" target="KDR"/>
+<edge source="FGF23" target="NTRK1"/>
+<edge source="FGF23" target="KIT"/>
+<edge source="FGF23" target="IGF1R"/>
+<edge source="FGF3" target="TEK"/>
+<edge source="FGF3" target="EPHA2"/>
+<edge source="FGF3" target="PDGFRA"/>
+<edge source="FGF3" target="RET"/>
+<edge source="FGF3" target="MET"/>
+<edge source="FGF3" target="FLT4"/>
+<edge source="FGF3" target="INSR"/>
+<edge source="FGF3" target="PDGFRB"/>
+<edge source="FGF3" target="NGFR"/>
+<edge source="FGF3" target="NTRK2"/>
+<edge source="FGF3" target="ERBB3"/>
+<edge source="FGF3" target="FLT3"/>
+<edge source="FGF3" target="CSF1R"/>
+<edge source="FGF3" target="KDR"/>
+<edge source="FGF3" target="NTRK1"/>
+<edge source="FGF3" target="KIT"/>
+<edge source="FGF3" target="IGF1R"/>
+<edge source="FGF4" target="TEK"/>
+<edge source="FGF4" target="EPHA2"/>
+<edge source="FGF4" target="PDGFRA"/>
+<edge source="FGF4" target="RET"/>
+<edge source="FGF4" target="MET"/>
+<edge source="FGF4" target="FLT4"/>
+<edge source="FGF4" target="INSR"/>
+<edge source="FGF4" target="PDGFRB"/>
+<edge source="FGF4" target="NGFR"/>
+<edge source="FGF4" target="NTRK2"/>
+<edge source="FGF4" target="ERBB3"/>
+<edge source="FGF4" target="FLT3"/>
+<edge source="FGF4" target="CSF1R"/>
+<edge source="FGF4" target="KDR"/>
+<edge source="FGF4" target="NTRK1"/>
+<edge source="FGF4" target="KIT"/>
+<edge source="FGF4" target="IGF1R"/>
+<edge source="FGF5" target="TEK"/>
+<edge source="FGF5" target="EPHA2"/>
+<edge source="FGF5" target="PDGFRA"/>
+<edge source="FGF5" target="RET"/>
+<edge source="FGF5" target="MET"/>
+<edge source="FGF5" target="FLT4"/>
+<edge source="FGF5" target="INSR"/>
+<edge source="FGF5" target="PDGFRB"/>
+<edge source="FGF5" target="NGFR"/>
+<edge source="FGF5" target="NTRK2"/>
+<edge source="FGF5" target="ERBB3"/>
+<edge source="FGF5" target="FLT3"/>
+<edge source="FGF5" target="CSF1R"/>
+<edge source="FGF5" target="KDR"/>
+<edge source="FGF5" target="NTRK1"/>
+<edge source="FGF5" target="KIT"/>
+<edge source="FGF5" target="IGF1R"/>
+<edge source="FGF6" target="TEK"/>
+<edge source="FGF6" target="EPHA2"/>
+<edge source="FGF6" target="PDGFRA"/>
+<edge source="FGF6" target="RET"/>
+<edge source="FGF6" target="MET"/>
+<edge source="FGF6" target="FLT4"/>
+<edge source="FGF6" target="INSR"/>
+<edge source="FGF6" target="PDGFRB"/>
+<edge source="FGF6" target="NGFR"/>
+<edge source="FGF6" target="NTRK2"/>
+<edge source="FGF6" target="ERBB3"/>
+<edge source="FGF6" target="FLT3"/>
+<edge source="FGF6" target="CSF1R"/>
+<edge source="FGF6" target="KDR"/>
+<edge source="FGF6" target="NTRK1"/>
+<edge source="FGF6" target="KIT"/>
+<edge source="FGF6" target="IGF1R"/>
+<edge source="FGF7" target="TEK"/>
+<edge source="FGF7" target="EPHA2"/>
+<edge source="FGF7" target="PDGFRA"/>
+<edge source="FGF7" target="RET"/>
+<edge source="FGF7" target="MET"/>
+<edge source="FGF7" target="FLT4"/>
+<edge source="FGF7" target="INSR"/>
+<edge source="FGF7" target="PDGFRB"/>
+<edge source="FGF7" target="NGFR"/>
+<edge source="FGF7" target="NTRK2"/>
+<edge source="FGF7" target="ERBB3"/>
+<edge source="FGF7" target="FLT3"/>
+<edge source="FGF7" target="CSF1R"/>
+<edge source="FGF7" target="KDR"/>
+<edge source="FGF7" target="NTRK1"/>
+<edge source="FGF7" target="KIT"/>
+<edge source="FGF7" target="IGF1R"/>
+<edge source="FGF8" target="TEK"/>
+<edge source="FGF8" target="EPHA2"/>
+<edge source="FGF8" target="PDGFRA"/>
+<edge source="FGF8" target="RET"/>
+<edge source="FGF8" target="MET"/>
+<edge source="FGF8" target="FLT4"/>
+<edge source="FGF8" target="INSR"/>
+<edge source="FGF8" target="PDGFRB"/>
+<edge source="FGF8" target="NGFR"/>
+<edge source="FGF8" target="NTRK2"/>
+<edge source="FGF8" target="ERBB3"/>
+<edge source="FGF8" target="FLT3"/>
+<edge source="FGF8" target="CSF1R"/>
+<edge source="FGF8" target="KDR"/>
+<edge source="FGF8" target="NTRK1"/>
+<edge source="FGF8" target="KIT"/>
+<edge source="FGF8" target="IGF1R"/>
+<edge source="FGF9" target="TEK"/>
+<edge source="FGF9" target="EPHA2"/>
+<edge source="FGF9" target="PDGFRA"/>
+<edge source="FGF9" target="RET"/>
+<edge source="FGF9" target="MET"/>
+<edge source="FGF9" target="FLT4"/>
+<edge source="FGF9" target="INSR"/>
+<edge source="FGF9" target="PDGFRB"/>
+<edge source="FGF9" target="NGFR"/>
+<edge source="FGF9" target="NTRK2"/>
+<edge source="FGF9" target="ERBB3"/>
+<edge source="FGF9" target="FLT3"/>
+<edge source="FGF9" target="CSF1R"/>
+<edge source="FGF9" target="KDR"/>
+<edge source="FGF9" target="NTRK1"/>
+<edge source="FGF9" target="KIT"/>
+<edge source="FGF9" target="IGF1R"/>
+<edge source="FLT3" target="GRB2"/>
+<edge source="FLT3" target="IRS1"/>
+<edge source="FLT3LG" target="TEK"/>
+<edge source="FLT3LG" target="EPHA2"/>
+<edge source="FLT3LG" target="PDGFRA"/>
+<edge source="FLT3LG" target="RET"/>
+<edge source="FLT3LG" target="MET"/>
+<edge source="FLT3LG" target="FLT4"/>
+<edge source="FLT3LG" target="INSR"/>
+<edge source="FLT3LG" target="PDGFRB"/>
+<edge source="FLT3LG" target="NGFR"/>
+<edge source="FLT3LG" target="NTRK2"/>
+<edge source="FLT3LG" target="ERBB3"/>
+<edge source="FLT3LG" target="FLT3"/>
+<edge source="FLT3LG" target="CSF1R"/>
+<edge source="FLT3LG" target="KDR"/>
+<edge source="FLT3LG" target="NTRK1"/>
+<edge source="FLT3LG" target="KIT"/>
+<edge source="FLT3LG" target="IGF1R"/>
+<edge source="FLT4" target="GRB2"/>
+<edge source="FLT4" target="IRS1"/>
+<edge source="FOXO3" target="CDKN1B"/>
+<edge source="FOXO3" target="RBL2"/>
+<edge source="FOXO3" target="PCK1"/>
+<edge source="FOXO3" target="G6PC1"/>
+<edge source="FOXO3" target="FASLG"/>
+<edge source="FOXO3" target="BCL2L11"/>
+<edge source="GDNF" target="TEK"/>
+<edge source="GDNF" target="EPHA2"/>
+<edge source="GDNF" target="PDGFRA"/>
+<edge source="GDNF" target="RET"/>
+<edge source="GDNF" target="MET"/>
+<edge source="GDNF" target="FLT4"/>
+<edge source="GDNF" target="INSR"/>
+<edge source="GDNF" target="PDGFRB"/>
+<edge source="GDNF" target="NGFR"/>
+<edge source="GDNF" target="NTRK2"/>
+<edge source="GDNF" target="ERBB3"/>
+<edge source="GDNF" target="FLT3"/>
+<edge source="GDNF" target="CSF1R"/>
+<edge source="GDNF" target="KDR"/>
+<edge source="GDNF" target="NTRK1"/>
+<edge source="GDNF" target="KIT"/>
+<edge source="GDNF" target="IGF1R"/>
+<edge source="GRB2" target="SOS1"/>
+<edge source="GSK3B" target="GYS1"/>
+<edge source="GSK3B" target="MYC"/>
+<edge source="GSK3B" target="CCND1"/>
+<edge source="HGF" target="TEK"/>
+<edge source="HGF" target="EPHA2"/>
+<edge source="HGF" target="PDGFRA"/>
+<edge source="HGF" target="RET"/>
+<edge source="HGF" target="MET"/>
+<edge source="HGF" target="FLT4"/>
+<edge source="HGF" target="INSR"/>
+<edge source="HGF" target="PDGFRB"/>
+<edge source="HGF" target="NGFR"/>
+<edge source="HGF" target="NTRK2"/>
+<edge source="HGF" target="ERBB3"/>
+<edge source="HGF" target="FLT3"/>
+<edge source="HGF" target="CSF1R"/>
+<edge source="HGF" target="KDR"/>
+<edge source="HGF" target="NTRK1"/>
+<edge source="HGF" target="KIT"/>
+<edge source="HGF" target="IGF1R"/>
+<edge source="HRAS" target="RAF1"/>
+<edge source="HRAS" target="PIK3R1"/>
+<edge source="HRAS" target="PIK3CD"/>
+<edge source="HRAS" target="PIK3R2"/>
+<edge source="HRAS" target="PIK3CA"/>
+<edge source="HRAS" target="PIK3CB"/>
+<edge source="HRAS" target="PIK3R3"/>
+<edge source="IGF1" target="TEK"/>
+<edge source="IGF1" target="EPHA2"/>
+<edge source="IGF1" target="PDGFRA"/>
+<edge source="IGF1" target="RET"/>
+<edge source="IGF1" target="MET"/>
+<edge source="IGF1" target="FLT4"/>
+<edge source="IGF1" target="INSR"/>
+<edge source="IGF1" target="PDGFRB"/>
+<edge source="IGF1" target="NGFR"/>
+<edge source="IGF1" target="NTRK2"/>
+<edge source="IGF1" target="ERBB3"/>
+<edge source="IGF1" target="FLT3"/>
+<edge source="IGF1" target="CSF1R"/>
+<edge source="IGF1" target="KDR"/>
+<edge source="IGF1" target="NTRK1"/>
+<edge source="IGF1" target="KIT"/>
+<edge source="IGF1" target="IGF1R"/>
+<edge source="IGF1R" target="GRB2"/>
+<edge source="IGF1R" target="IRS1"/>
+<edge source="IGF2" target="TEK"/>
+<edge source="IGF2" target="EPHA2"/>
+<edge source="IGF2" target="PDGFRA"/>
+<edge source="IGF2" target="RET"/>
+<edge source="IGF2" target="MET"/>
+<edge source="IGF2" target="FLT4"/>
+<edge source="IGF2" target="INSR"/>
+<edge source="IGF2" target="PDGFRB"/>
+<edge source="IGF2" target="NGFR"/>
+<edge source="IGF2" target="NTRK2"/>
+<edge source="IGF2" target="ERBB3"/>
+<edge source="IGF2" target="FLT3"/>
+<edge source="IGF2" target="CSF1R"/>
+<edge source="IGF2" target="KDR"/>
+<edge source="IGF2" target="NTRK1"/>
+<edge source="IGF2" target="KIT"/>
+<edge source="IGF2" target="IGF1R"/>
+<edge source="INS" target="TEK"/>
+<edge source="INS" target="EPHA2"/>
+<edge source="INS" target="PDGFRA"/>
+<edge source="INS" target="RET"/>
+<edge source="INS" target="MET"/>
+<edge source="INS" target="FLT4"/>
+<edge source="INS" target="INSR"/>
+<edge source="INS" target="PDGFRB"/>
+<edge source="INS" target="NGFR"/>
+<edge source="INS" target="NTRK2"/>
+<edge source="INS" target="ERBB3"/>
+<edge source="INS" target="FLT3"/>
+<edge source="INS" target="CSF1R"/>
+<edge source="INS" target="KDR"/>
+<edge source="INS" target="NTRK1"/>
+<edge source="INS" target="KIT"/>
+<edge source="INS" target="IGF1R"/>
+<edge source="INSR" target="GRB2"/>
+<edge source="INSR" target="IRS1"/>
+<edge source="IRS1" target="PIK3R1"/>
+<edge source="IRS1" target="PIK3CD"/>
+<edge source="IRS1" target="PIK3R2"/>
+<edge source="IRS1" target="PIK3CA"/>
+<edge source="IRS1" target="PIK3CB"/>
+<edge source="IRS1" target="PIK3R3"/>
+<edge source="JAK1" target="PIK3R1"/>
+<edge source="JAK1" target="PIK3CD"/>
+<edge source="JAK1" target="PIK3R2"/>
+<edge source="JAK1" target="PIK3CA"/>
+<edge source="JAK1" target="PIK3CB"/>
+<edge source="JAK1" target="PIK3R3"/>
+<edge source="KDR" target="GRB2"/>
+<edge source="KDR" target="IRS1"/>
+<edge source="KIT" target="GRB2"/>
+<edge source="KIT" target="IRS1"/>
+<edge source="KITLG" target="TEK"/>
+<edge source="KITLG" target="EPHA2"/>
+<edge source="KITLG" target="PDGFRA"/>
+<edge source="KITLG" target="RET"/>
+<edge source="KITLG" target="MET"/>
+<edge source="KITLG" target="FLT4"/>
+<edge source="KITLG" target="INSR"/>
+<edge source="KITLG" target="PDGFRB"/>
+<edge source="KITLG" target="NGFR"/>
+<edge source="KITLG" target="NTRK2"/>
+<edge source="KITLG" target="ERBB3"/>
+<edge source="KITLG" target="FLT3"/>
+<edge source="KITLG" target="CSF1R"/>
+<edge source="KITLG" target="KDR"/>
+<edge source="KITLG" target="NTRK1"/>
+<edge source="KITLG" target="KIT"/>
+<edge source="KITLG" target="IGF1R"/>
+<edge source="KRAS" target="RAF1"/>
+<edge source="KRAS" target="PIK3R1"/>
+<edge source="KRAS" target="PIK3CD"/>
+<edge source="KRAS" target="PIK3R2"/>
+<edge source="KRAS" target="PIK3CA"/>
+<edge source="KRAS" target="PIK3CB"/>
+<edge source="KRAS" target="PIK3R3"/>
+<edge source="MAGI1" target="PTEN"/>
+<edge source="MAGI2" target="PTEN"/>
+<edge source="MAP2K1" target="MAPK1"/>
+<edge source="MDM2" target="TP53"/>
+<edge source="MET" target="GRB2"/>
+<edge source="MET" target="IRS1"/>
+<edge source="MTCP1" target="AKT3"/>
+<edge source="MTOR" target="RPS6KB1"/>
+<edge source="NFKB1" target="BCL2L1"/>
+<edge source="NFKB1" target="MYB"/>
+<edge source="NGF" target="TEK"/>
+<edge source="NGF" target="EPHA2"/>
+<edge source="NGF" target="PDGFRA"/>
+<edge source="NGF" target="RET"/>
+<edge source="NGF" target="MET"/>
+<edge source="NGF" target="FLT4"/>
+<edge source="NGF" target="INSR"/>
+<edge source="NGF" target="PDGFRB"/>
+<edge source="NGF" target="NGFR"/>
+<edge source="NGF" target="NTRK2"/>
+<edge source="NGF" target="ERBB3"/>
+<edge source="NGF" target="FLT3"/>
+<edge source="NGF" target="CSF1R"/>
+<edge source="NGF" target="KDR"/>
+<edge source="NGF" target="NTRK1"/>
+<edge source="NGF" target="KIT"/>
+<edge source="NGF" target="IGF1R"/>
+<edge source="NGFR" target="GRB2"/>
+<edge source="NGFR" target="IRS1"/>
+<edge source="NR4A1" target="RXRA"/>
+<edge source="NR4A1" target="BCL2"/>
+<edge source="NRAS" target="RAF1"/>
+<edge source="NRAS" target="PIK3R1"/>
+<edge source="NRAS" target="PIK3CD"/>
+<edge source="NRAS" target="PIK3R2"/>
+<edge source="NRAS" target="PIK3CA"/>
+<edge source="NRAS" target="PIK3CB"/>
+<edge source="NRAS" target="PIK3R3"/>
+<edge source="NRTN" target="TEK"/>
+<edge source="NRTN" target="EPHA2"/>
+<edge source="NRTN" target="PDGFRA"/>
+<edge source="NRTN" target="RET"/>
+<edge source="NRTN" target="MET"/>
+<edge source="NRTN" target="FLT4"/>
+<edge source="NRTN" target="INSR"/>
+<edge source="NRTN" target="PDGFRB"/>
+<edge source="NRTN" target="NGFR"/>
+<edge source="NRTN" target="NTRK2"/>
+<edge source="NRTN" target="ERBB3"/>
+<edge source="NRTN" target="FLT3"/>
+<edge source="NRTN" target="CSF1R"/>
+<edge source="NRTN" target="KDR"/>
+<edge source="NRTN" target="NTRK1"/>
+<edge source="NRTN" target="KIT"/>
+<edge source="NRTN" target="IGF1R"/>
+<edge source="NTF3" target="TEK"/>
+<edge source="NTF3" target="EPHA2"/>
+<edge source="NTF3" target="PDGFRA"/>
+<edge source="NTF3" target="RET"/>
+<edge source="NTF3" target="MET"/>
+<edge source="NTF3" target="FLT4"/>
+<edge source="NTF3" target="INSR"/>
+<edge source="NTF3" target="PDGFRB"/>
+<edge source="NTF3" target="NGFR"/>
+<edge source="NTF3" target="NTRK2"/>
+<edge source="NTF3" target="ERBB3"/>
+<edge source="NTF3" target="FLT3"/>
+<edge source="NTF3" target="CSF1R"/>
+<edge source="NTF3" target="KDR"/>
+<edge source="NTF3" target="NTRK1"/>
+<edge source="NTF3" target="KIT"/>
+<edge source="NTF3" target="IGF1R"/>
+<edge source="NTF4" target="TEK"/>
+<edge source="NTF4" target="EPHA2"/>
+<edge source="NTF4" target="PDGFRA"/>
+<edge source="NTF4" target="RET"/>
+<edge source="NTF4" target="MET"/>
+<edge source="NTF4" target="FLT4"/>
+<edge source="NTF4" target="INSR"/>
+<edge source="NTF4" target="PDGFRB"/>
+<edge source="NTF4" target="NGFR"/>
+<edge source="NTF4" target="NTRK2"/>
+<edge source="NTF4" target="ERBB3"/>
+<edge source="NTF4" target="FLT3"/>
+<edge source="NTF4" target="CSF1R"/>
+<edge source="NTF4" target="KDR"/>
+<edge source="NTF4" target="NTRK1"/>
+<edge source="NTF4" target="KIT"/>
+<edge source="NTF4" target="IGF1R"/>
+<edge source="NTRK1" target="GRB2"/>
+<edge source="NTRK1" target="IRS1"/>
+<edge source="NTRK2" target="GRB2"/>
+<edge source="NTRK2" target="IRS1"/>
+<edge source="PDGFA" target="TEK"/>
+<edge source="PDGFA" target="EPHA2"/>
+<edge source="PDGFA" target="PDGFRA"/>
+<edge source="PDGFA" target="RET"/>
+<edge source="PDGFA" target="MET"/>
+<edge source="PDGFA" target="FLT4"/>
+<edge source="PDGFA" target="INSR"/>
+<edge source="PDGFA" target="PDGFRB"/>
+<edge source="PDGFA" target="NGFR"/>
+<edge source="PDGFA" target="NTRK2"/>
+<edge source="PDGFA" target="ERBB3"/>
+<edge source="PDGFA" target="FLT3"/>
+<edge source="PDGFA" target="CSF1R"/>
+<edge source="PDGFA" target="KDR"/>
+<edge source="PDGFA" target="NTRK1"/>
+<edge source="PDGFA" target="KIT"/>
+<edge source="PDGFA" target="IGF1R"/>
+<edge source="PDGFB" target="TEK"/>
+<edge source="PDGFB" target="EPHA2"/>
+<edge source="PDGFB" target="PDGFRA"/>
+<edge source="PDGFB" target="RET"/>
+<edge source="PDGFB" target="MET"/>
+<edge source="PDGFB" target="FLT4"/>
+<edge source="PDGFB" target="INSR"/>
+<edge source="PDGFB" target="PDGFRB"/>
+<edge source="PDGFB" target="NGFR"/>
+<edge source="PDGFB" target="NTRK2"/>
+<edge source="PDGFB" target="ERBB3"/>
+<edge source="PDGFB" target="FLT3"/>
+<edge source="PDGFB" target="CSF1R"/>
+<edge source="PDGFB" target="KDR"/>
+<edge source="PDGFB" target="NTRK1"/>
+<edge source="PDGFB" target="KIT"/>
+<edge source="PDGFB" target="IGF1R"/>
+<edge source="PDGFC" target="TEK"/>
+<edge source="PDGFC" target="EPHA2"/>
+<edge source="PDGFC" target="PDGFRA"/>
+<edge source="PDGFC" target="RET"/>
+<edge source="PDGFC" target="MET"/>
+<edge source="PDGFC" target="FLT4"/>
+<edge source="PDGFC" target="INSR"/>
+<edge source="PDGFC" target="PDGFRB"/>
+<edge source="PDGFC" target="NGFR"/>
+<edge source="PDGFC" target="NTRK2"/>
+<edge source="PDGFC" target="ERBB3"/>
+<edge source="PDGFC" target="FLT3"/>
+<edge source="PDGFC" target="CSF1R"/>
+<edge source="PDGFC" target="KDR"/>
+<edge source="PDGFC" target="NTRK1"/>
+<edge source="PDGFC" target="KIT"/>
+<edge source="PDGFC" target="IGF1R"/>
+<edge source="PDGFD" target="TEK"/>
+<edge source="PDGFD" target="EPHA2"/>
+<edge source="PDGFD" target="PDGFRA"/>
+<edge source="PDGFD" target="RET"/>
+<edge source="PDGFD" target="MET"/>
+<edge source="PDGFD" target="FLT4"/>
+<edge source="PDGFD" target="INSR"/>
+<edge source="PDGFD" target="PDGFRB"/>
+<edge source="PDGFD" target="NGFR"/>
+<edge source="PDGFD" target="NTRK2"/>
+<edge source="PDGFD" target="ERBB3"/>
+<edge source="PDGFD" target="FLT3"/>
+<edge source="PDGFD" target="CSF1R"/>
+<edge source="PDGFD" target="KDR"/>
+<edge source="PDGFD" target="NTRK1"/>
+<edge source="PDGFD" target="KIT"/>
+<edge source="PDGFD" target="IGF1R"/>
+<edge source="PDGFRA" target="GRB2"/>
+<edge source="PDGFRA" target="IRS1"/>
+<edge source="PDGFRB" target="GRB2"/>
+<edge source="PDGFRB" target="IRS1"/>
+<edge source="PDPK1" target="RPS6KB1"/>
+<edge source="PDPK1" target="PRKCA"/>
+<edge source="PDPK1" target="PKN3"/>
+<edge source="PDPK1" target="PKN1"/>
+<edge source="PDPK1" target="PKN2"/>
+<edge source="PDPK1" target="SGK2"/>
+<edge source="PDPK1" target="SGK3"/>
+<edge source="PDPK1" target="SGK1"/>
+<edge source="PDPK1" target="AKT3"/>
+<edge source="PGF" target="TEK"/>
+<edge source="PGF" target="EPHA2"/>
+<edge source="PGF" target="PDGFRA"/>
+<edge source="PGF" target="RET"/>
+<edge source="PGF" target="MET"/>
+<edge source="PGF" target="FLT4"/>
+<edge source="PGF" target="INSR"/>
+<edge source="PGF" target="PDGFRB"/>
+<edge source="PGF" target="NGFR"/>
+<edge source="PGF" target="NTRK2"/>
+<edge source="PGF" target="ERBB3"/>
+<edge source="PGF" target="FLT3"/>
+<edge source="PGF" target="CSF1R"/>
+<edge source="PGF" target="KDR"/>
+<edge source="PGF" target="NTRK1"/>
+<edge source="PGF" target="KIT"/>
+<edge source="PGF" target="IGF1R"/>
+<edge source="PHLPP2" target="AKT3"/>
+<edge source="PPP2R2A" target="AKT3"/>
+<edge source="PPP2R2B" target="AKT3"/>
+<edge source="PPP2R2C" target="AKT3"/>
+<edge source="PPP2R2D" target="AKT3"/>
+<edge source="PPP2R3A" target="AKT3"/>
+<edge source="PPP2R3B" target="AKT3"/>
+<edge source="PPP2R5A" target="AKT3"/>
+<edge source="PPP2R5B" target="AKT3"/>
+<edge source="PPP2R5C" target="AKT3"/>
+<edge source="PPP2R5D" target="AKT3"/>
+<edge source="PPP2R5E" target="AKT3"/>
+<edge source="PSPN" target="TEK"/>
+<edge source="PSPN" target="EPHA2"/>
+<edge source="PSPN" target="PDGFRA"/>
+<edge source="PSPN" target="RET"/>
+<edge source="PSPN" target="MET"/>
+<edge source="PSPN" target="FLT4"/>
+<edge source="PSPN" target="INSR"/>
+<edge source="PSPN" target="PDGFRB"/>
+<edge source="PSPN" target="NGFR"/>
+<edge source="PSPN" target="NTRK2"/>
+<edge source="PSPN" target="ERBB3"/>
+<edge source="PSPN" target="FLT3"/>
+<edge source="PSPN" target="CSF1R"/>
+<edge source="PSPN" target="KDR"/>
+<edge source="PSPN" target="NTRK1"/>
+<edge source="PSPN" target="KIT"/>
+<edge source="PSPN" target="IGF1R"/>
+<edge source="PTK2" target="PIK3R1"/>
+<edge source="PTK2" target="PIK3CD"/>
+<edge source="PTK2" target="PIK3R2"/>
+<edge source="PTK2" target="PIK3CA"/>
+<edge source="PTK2" target="PIK3CB"/>
+<edge source="PTK2" target="PIK3R3"/>
+<edge source="RAC1" target="PIK3R1"/>
+<edge source="RAC1" target="PIK3CD"/>
+<edge source="RAC1" target="PIK3R2"/>
+<edge source="RAC1" target="PIK3CA"/>
+<edge source="RAC1" target="PIK3CB"/>
+<edge source="RAC1" target="PIK3R3"/>
+<edge source="RAF1" target="MAP2K1"/>
+<edge source="RET" target="GRB2"/>
+<edge source="RET" target="IRS1"/>
+<edge source="RPS6KB1" target="EIF4B"/>
+<edge source="RPS6KB1" target="RPS6"/>
+<edge source="SOS1" target="NRAS"/>
+<edge source="SOS1" target="HRAS"/>
+<edge source="SOS1" target="KRAS"/>
+<edge source="STK11" target="PRKAA1"/>
+<edge source="SYK" target="CD19"/>
+<edge source="TEK" target="GRB2"/>
+<edge source="TEK" target="IRS1"/>
+<edge source="TGFA" target="TEK"/>
+<edge source="TGFA" target="EPHA2"/>
+<edge source="TGFA" target="PDGFRA"/>
+<edge source="TGFA" target="RET"/>
+<edge source="TGFA" target="MET"/>
+<edge source="TGFA" target="FLT4"/>
+<edge source="TGFA" target="INSR"/>
+<edge source="TGFA" target="PDGFRB"/>
+<edge source="TGFA" target="NGFR"/>
+<edge source="TGFA" target="NTRK2"/>
+<edge source="TGFA" target="ERBB3"/>
+<edge source="TGFA" target="FLT3"/>
+<edge source="TGFA" target="CSF1R"/>
+<edge source="TGFA" target="KDR"/>
+<edge source="TGFA" target="NTRK1"/>
+<edge source="TGFA" target="KIT"/>
+<edge source="TGFA" target="IGF1R"/>
+<edge source="THEM4" target="AKT3"/>
+<edge source="TLR2" target="RAC1"/>
+<edge source="VEGFA" target="TEK"/>
+<edge source="VEGFA" target="EPHA2"/>
+<edge source="VEGFA" target="PDGFRA"/>
+<edge source="VEGFA" target="RET"/>
+<edge source="VEGFA" target="MET"/>
+<edge source="VEGFA" target="FLT4"/>
+<edge source="VEGFA" target="INSR"/>
+<edge source="VEGFA" target="PDGFRB"/>
+<edge source="VEGFA" target="NGFR"/>
+<edge source="VEGFA" target="NTRK2"/>
+<edge source="VEGFA" target="ERBB3"/>
+<edge source="VEGFA" target="FLT3"/>
+<edge source="VEGFA" target="CSF1R"/>
+<edge source="VEGFA" target="KDR"/>
+<edge source="VEGFA" target="NTRK1"/>
+<edge source="VEGFA" target="KIT"/>
+<edge source="VEGFA" target="IGF1R"/>
+<edge source="VEGFB" target="TEK"/>
+<edge source="VEGFB" target="EPHA2"/>
+<edge source="VEGFB" target="PDGFRA"/>
+<edge source="VEGFB" target="RET"/>
+<edge source="VEGFB" target="MET"/>
+<edge source="VEGFB" target="FLT4"/>
+<edge source="VEGFB" target="INSR"/>
+<edge source="VEGFB" target="PDGFRB"/>
+<edge source="VEGFB" target="NGFR"/>
+<edge source="VEGFB" target="NTRK2"/>
+<edge source="VEGFB" target="ERBB3"/>
+<edge source="VEGFB" target="FLT3"/>
+<edge source="VEGFB" target="CSF1R"/>
+<edge source="VEGFB" target="KDR"/>
+<edge source="VEGFB" target="NTRK1"/>
+<edge source="VEGFB" target="KIT"/>
+<edge source="VEGFB" target="IGF1R"/>
+<edge source="VEGFC" target="TEK"/>
+<edge source="VEGFC" target="EPHA2"/>
+<edge source="VEGFC" target="PDGFRA"/>
+<edge source="VEGFC" target="RET"/>
+<edge source="VEGFC" target="MET"/>
+<edge source="VEGFC" target="FLT4"/>
+<edge source="VEGFC" target="INSR"/>
+<edge source="VEGFC" target="PDGFRB"/>
+<edge source="VEGFC" target="NGFR"/>
+<edge source="VEGFC" target="NTRK2"/>
+<edge source="VEGFC" target="ERBB3"/>
+<edge source="VEGFC" target="FLT3"/>
+<edge source="VEGFC" target="CSF1R"/>
+<edge source="VEGFC" target="KDR"/>
+<edge source="VEGFC" target="NTRK1"/>
+<edge source="VEGFC" target="KIT"/>
+<edge source="VEGFC" target="IGF1R"/>
+<edge source="VEGFD" target="TEK"/>
+<edge source="VEGFD" target="EPHA2"/>
+<edge source="VEGFD" target="PDGFRA"/>
+<edge source="VEGFD" target="RET"/>
+<edge source="VEGFD" target="MET"/>
+<edge source="VEGFD" target="FLT4"/>
+<edge source="VEGFD" target="INSR"/>
+<edge source="VEGFD" target="PDGFRB"/>
+<edge source="VEGFD" target="NGFR"/>
+<edge source="VEGFD" target="NTRK2"/>
+<edge source="VEGFD" target="ERBB3"/>
+<edge source="VEGFD" target="FLT3"/>
+<edge source="VEGFD" target="CSF1R"/>
+<edge source="VEGFD" target="KDR"/>
+<edge source="VEGFD" target="NTRK1"/>
+<edge source="VEGFD" target="KIT"/>
+<edge source="VEGFD" target="IGF1R"/>
+<edge source="YWHAB" target="FOXO3"/>
+<edge source="YWHAB" target="BAD"/>
+<edge source="YWHAE" target="FOXO3"/>
+<edge source="YWHAE" target="BAD"/>
+<edge source="YWHAH" target="FOXO3"/>
+<edge source="YWHAH" target="BAD"/>
+<edge source="YWHAQ" target="FOXO3"/>
+<edge source="YWHAQ" target="BAD"/>
+<edge source="YWHAZ" target="FOXO3"/>
+<edge source="YWHAZ" target="BAD"/>
+</graph></graphml>

@@ -1,0 +1,19 @@
+universe,db_a,db_b,deltacon,portrait_divergence,note
+hallmark_pi3k,Reactome,KEGG (undirected),,,missing graph
+hallmark_pi3k,Reactome,STRING ≥0.400,,,missing graph
+hallmark_pi3k,Reactome,STRING ≥0.700,,,missing graph
+hallmark_pi3k,KEGG (undirected),STRING ≥0.400,,,missing graph
+hallmark_pi3k,KEGG (undirected),STRING ≥0.700,,,missing graph
+hallmark_pi3k,STRING ≥0.400,STRING ≥0.700,,,missing graph
+kegg_hsa04151,Reactome,KEGG (undirected),,,missing graph
+kegg_hsa04151,Reactome,STRING ≥0.400,,,missing graph
+kegg_hsa04151,Reactome,STRING ≥0.700,,,missing graph
+kegg_hsa04151,KEGG (undirected),STRING ≥0.400,,,missing graph
+kegg_hsa04151,KEGG (undirected),STRING ≥0.700,,,missing graph
+kegg_hsa04151,STRING ≥0.400,STRING ≥0.700,,,missing graph
+hallmark_dna_repair,Reactome,KEGG (undirected),,,missing graph
+hallmark_dna_repair,Reactome,STRING ≥0.400,,,missing graph
+hallmark_dna_repair,Reactome,STRING ≥0.700,,,missing graph
+hallmark_dna_repair,KEGG (undirected),STRING ≥0.400,,,missing graph
+hallmark_dna_repair,KEGG (undirected),STRING ≥0.700,,,missing graph
+hallmark_dna_repair,STRING ≥0.400,STRING ≥0.700,,,missing graph

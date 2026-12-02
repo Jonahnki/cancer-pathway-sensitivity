@@ -1,0 +1,73 @@
+{
+  "step": 7,
+  "description": "Statistical Null Model (permutation-based)",
+  "timestamp": "2026-12-01T23:00:17.568109+00:00",
+  "n_permutations": 1000,
+  "n_workers": 4,
+  "universes_processed": 3,
+  "universe_summaries": [
+    {
+      "universe": "hallmark_pi3k",
+      "n_permutations": 1000,
+      "n_tests": 94,
+      "n_significant_005": 47,
+      "fraction_significant": 0.5,
+      "structural_tests": 10,
+      "structural_significant": 4,
+      "centrality_tests": 36,
+      "centrality_significant": 18,
+      "jaccard_tests": 48,
+      "jaccard_significant": 25,
+      "most_extreme_deviation": {
+        "comparison_type": "structural",
+        "metric": "deltacon",
+        "db_a": "STRING \u22650.400",
+        "db_b": "STRING \u22650.700",
+        "z_score": -34.28,
+        "p_value": 0.000999
+      }
+    },
+    {
+      "universe": "kegg_hsa04151",
+      "n_permutations": 1000,
+      "n_tests": 108,
+      "n_significant_005": 62,
+      "fraction_significant": 0.5741,
+      "structural_tests": 12,
+      "structural_significant": 10,
+      "centrality_tests": 48,
+      "centrality_significant": 31,
+      "jaccard_tests": 48,
+      "jaccard_significant": 21,
+      "most_extreme_deviation": {
+        "comparison_type": "structural",
+        "metric": "deltacon",
+        "db_a": "STRING \u22650.400",
+        "db_b": "STRING \u22650.700",
+        "z_score": -145.34,
+        "p_value": 0.000999
+      }
+    },
+    {
+      "universe": "hallmark_dna_repair",
+      "n_permutations": 1000,
+      "n_tests": 26,
+      "n_significant_005": 23,
+      "fraction_significant": 0.8846,
+      "structural_tests": 10,
+      "structural_significant": 7,
+      "centrality_tests": 8,
+      "centrality_significant": 8,
+      "jaccard_tests": 8,
+      "jaccard_significant": 8,
+      "most_extreme_deviation": {
+        "comparison_type": "centrality",
+        "metric": "kendall_tau",
+        "db_a": "STRING \u22650.400",
+        "db_b": "STRING \u22650.700",
+        "z_score": -36.93,
+        "p_value": 0.000999
+      }
+    }
+  ]
+}

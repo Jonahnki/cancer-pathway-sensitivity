@@ -1,0 +1,81 @@
+comparison_type,db_a,db_b,metric,measure,k,n_universes_tested,universes,n_significant,dominant_direction,n_concordant_direction,status
+jaccard,KEGG (directed),KEGG (undirected),jaccard,betweenness,10.0,2,hallmark_pi3k;kegg_hsa04151,1,below_null,1,discordant
+jaccard,KEGG (directed),KEGG (undirected),jaccard,betweenness,20.0,2,hallmark_pi3k;kegg_hsa04151,1,below_null,1,discordant
+jaccard,KEGG (directed),KEGG (undirected),jaccard,degree,10.0,2,hallmark_pi3k;kegg_hsa04151,1,below_null,1,discordant
+jaccard,KEGG (directed),KEGG (undirected),jaccard,degree,20.0,2,hallmark_pi3k;kegg_hsa04151,1,below_null,1,discordant
+jaccard,KEGG (directed),KEGG (undirected),jaccard,eigenvector,10.0,2,hallmark_pi3k;kegg_hsa04151,1,below_null,1,discordant
+jaccard,KEGG (directed),KEGG (undirected),jaccard,eigenvector,20.0,2,hallmark_pi3k;kegg_hsa04151,1,below_null,1,discordant
+jaccard,KEGG (directed),KEGG (undirected),jaccard,pagerank,10.0,2,hallmark_pi3k;kegg_hsa04151,0,below_null,1,discordant
+jaccard,KEGG (directed),KEGG (undirected),jaccard,pagerank,20.0,2,hallmark_pi3k;kegg_hsa04151,0,below_null,1,discordant
+jaccard,KEGG (directed),Reactome,jaccard,betweenness,10.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,KEGG (directed),Reactome,jaccard,betweenness,20.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,KEGG (directed),Reactome,jaccard,degree,10.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,KEGG (directed),Reactome,jaccard,degree,20.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,KEGG (directed),Reactome,jaccard,eigenvector,10.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,KEGG (directed),Reactome,jaccard,eigenvector,20.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,KEGG (directed),Reactome,jaccard,pagerank,10.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,KEGG (directed),Reactome,jaccard,pagerank,20.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,KEGG (directed),STRING ≥0.400,jaccard,betweenness,10.0,2,hallmark_pi3k;kegg_hsa04151,0,above_null,1,discordant
+jaccard,KEGG (directed),STRING ≥0.400,jaccard,betweenness,20.0,2,hallmark_pi3k;kegg_hsa04151,0,above_null,1,discordant
+jaccard,KEGG (directed),STRING ≥0.400,jaccard,degree,10.0,2,hallmark_pi3k;kegg_hsa04151,1,above_null,1,discordant
+jaccard,KEGG (directed),STRING ≥0.400,jaccard,degree,20.0,2,hallmark_pi3k;kegg_hsa04151,0,above_null,1,discordant
+jaccard,KEGG (directed),STRING ≥0.400,jaccard,eigenvector,10.0,2,hallmark_pi3k;kegg_hsa04151,0,above_null,1,discordant
+jaccard,KEGG (directed),STRING ≥0.400,jaccard,eigenvector,20.0,2,hallmark_pi3k;kegg_hsa04151,1,above_null,1,discordant
+jaccard,KEGG (directed),STRING ≥0.400,jaccard,pagerank,10.0,2,hallmark_pi3k;kegg_hsa04151,2,above_null,2,replicated
+jaccard,KEGG (directed),STRING ≥0.400,jaccard,pagerank,20.0,2,hallmark_pi3k;kegg_hsa04151,1,above_null,2,partially_replicated
+jaccard,KEGG (directed),STRING ≥0.700,jaccard,betweenness,10.0,2,hallmark_pi3k;kegg_hsa04151,1,above_null,1,discordant
+jaccard,KEGG (directed),STRING ≥0.700,jaccard,betweenness,20.0,2,hallmark_pi3k;kegg_hsa04151,0,above_null,1,discordant
+jaccard,KEGG (directed),STRING ≥0.700,jaccard,degree,10.0,2,hallmark_pi3k;kegg_hsa04151,1,above_null,1,discordant
+jaccard,KEGG (directed),STRING ≥0.700,jaccard,degree,20.0,2,hallmark_pi3k;kegg_hsa04151,1,above_null,2,partially_replicated
+jaccard,KEGG (directed),STRING ≥0.700,jaccard,eigenvector,10.0,2,hallmark_pi3k;kegg_hsa04151,1,above_null,2,partially_replicated
+jaccard,KEGG (directed),STRING ≥0.700,jaccard,eigenvector,20.0,2,hallmark_pi3k;kegg_hsa04151,2,above_null,2,replicated
+jaccard,KEGG (directed),STRING ≥0.700,jaccard,pagerank,10.0,2,hallmark_pi3k;kegg_hsa04151,1,above_null,2,partially_replicated
+jaccard,KEGG (directed),STRING ≥0.700,jaccard,pagerank,20.0,2,hallmark_pi3k;kegg_hsa04151,2,above_null,2,replicated
+jaccard,KEGG (undirected),Reactome,jaccard,betweenness,10.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,KEGG (undirected),Reactome,jaccard,betweenness,20.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,KEGG (undirected),Reactome,jaccard,degree,10.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,KEGG (undirected),Reactome,jaccard,degree,20.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,KEGG (undirected),Reactome,jaccard,eigenvector,10.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,KEGG (undirected),Reactome,jaccard,eigenvector,20.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,KEGG (undirected),Reactome,jaccard,pagerank,10.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,KEGG (undirected),Reactome,jaccard,pagerank,20.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,KEGG (undirected),STRING ≥0.400,jaccard,betweenness,10.0,2,hallmark_pi3k;kegg_hsa04151,0,above_null,1,discordant
+jaccard,KEGG (undirected),STRING ≥0.400,jaccard,betweenness,20.0,2,hallmark_pi3k;kegg_hsa04151,1,above_null,2,partially_replicated
+jaccard,KEGG (undirected),STRING ≥0.400,jaccard,degree,10.0,2,hallmark_pi3k;kegg_hsa04151,1,above_null,1,discordant
+jaccard,KEGG (undirected),STRING ≥0.400,jaccard,degree,20.0,2,hallmark_pi3k;kegg_hsa04151,0,above_null,1,discordant
+jaccard,KEGG (undirected),STRING ≥0.400,jaccard,eigenvector,10.0,2,hallmark_pi3k;kegg_hsa04151,0,above_null,1,discordant
+jaccard,KEGG (undirected),STRING ≥0.400,jaccard,eigenvector,20.0,2,hallmark_pi3k;kegg_hsa04151,1,above_null,1,discordant
+jaccard,KEGG (undirected),STRING ≥0.400,jaccard,pagerank,10.0,2,hallmark_pi3k;kegg_hsa04151,1,above_null,1,discordant
+jaccard,KEGG (undirected),STRING ≥0.400,jaccard,pagerank,20.0,2,hallmark_pi3k;kegg_hsa04151,0,above_null,1,discordant
+jaccard,KEGG (undirected),STRING ≥0.700,jaccard,betweenness,10.0,2,hallmark_pi3k;kegg_hsa04151,0,above_null,1,discordant
+jaccard,KEGG (undirected),STRING ≥0.700,jaccard,betweenness,20.0,2,hallmark_pi3k;kegg_hsa04151,0,above_null,2,not_significant
+jaccard,KEGG (undirected),STRING ≥0.700,jaccard,degree,10.0,2,hallmark_pi3k;kegg_hsa04151,0,above_null,1,discordant
+jaccard,KEGG (undirected),STRING ≥0.700,jaccard,degree,20.0,2,hallmark_pi3k;kegg_hsa04151,1,above_null,2,partially_replicated
+jaccard,KEGG (undirected),STRING ≥0.700,jaccard,eigenvector,10.0,2,hallmark_pi3k;kegg_hsa04151,1,above_null,2,partially_replicated
+jaccard,KEGG (undirected),STRING ≥0.700,jaccard,eigenvector,20.0,2,hallmark_pi3k;kegg_hsa04151,2,above_null,2,replicated
+jaccard,KEGG (undirected),STRING ≥0.700,jaccard,pagerank,10.0,2,hallmark_pi3k;kegg_hsa04151,1,above_null,1,discordant
+jaccard,KEGG (undirected),STRING ≥0.700,jaccard,pagerank,20.0,2,hallmark_pi3k;kegg_hsa04151,1,above_null,2,partially_replicated
+jaccard,Reactome,STRING ≥0.400,jaccard,betweenness,10.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,Reactome,STRING ≥0.400,jaccard,betweenness,20.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,Reactome,STRING ≥0.400,jaccard,degree,10.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,Reactome,STRING ≥0.400,jaccard,degree,20.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,Reactome,STRING ≥0.400,jaccard,eigenvector,10.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,Reactome,STRING ≥0.400,jaccard,eigenvector,20.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,Reactome,STRING ≥0.400,jaccard,pagerank,10.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,Reactome,STRING ≥0.400,jaccard,pagerank,20.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,Reactome,STRING ≥0.700,jaccard,betweenness,10.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,Reactome,STRING ≥0.700,jaccard,betweenness,20.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,Reactome,STRING ≥0.700,jaccard,degree,10.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,Reactome,STRING ≥0.700,jaccard,degree,20.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,Reactome,STRING ≥0.700,jaccard,eigenvector,10.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,Reactome,STRING ≥0.700,jaccard,eigenvector,20.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,Reactome,STRING ≥0.700,jaccard,pagerank,10.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,Reactome,STRING ≥0.700,jaccard,pagerank,20.0,1,kegg_hsa04151,0,NA,0,discordant
+jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,betweenness,10.0,3,hallmark_dna_repair;hallmark_pi3k;kegg_hsa04151,3,above_null,3,replicated
+jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,betweenness,20.0,3,hallmark_dna_repair;hallmark_pi3k;kegg_hsa04151,3,above_null,3,replicated
+jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,degree,10.0,3,hallmark_dna_repair;hallmark_pi3k;kegg_hsa04151,3,above_null,3,replicated
+jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,degree,20.0,3,hallmark_dna_repair;hallmark_pi3k;kegg_hsa04151,3,above_null,3,replicated
+jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,eigenvector,10.0,3,hallmark_dna_repair;hallmark_pi3k;kegg_hsa04151,3,above_null,3,replicated
+jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,eigenvector,20.0,3,hallmark_dna_repair;hallmark_pi3k;kegg_hsa04151,3,above_null,3,replicated
+jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,pagerank,10.0,3,hallmark_dna_repair;hallmark_pi3k;kegg_hsa04151,3,above_null,3,replicated
+jaccard,STRING ≥0.400,STRING ≥0.700,jaccard,pagerank,20.0,3,hallmark_dna_repair;hallmark_pi3k;kegg_hsa04151,3,above_null,3,replicated
