@@ -4,7 +4,6 @@
 
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
-[![DOI](https://img.shields.io/badge/DOI-10.5281%2Fzenodo.XXXXXXX-blue.svg)](https://doi.org/10.5281/zenodo.XXXXXXX)
 
 ---
 
@@ -269,8 +268,7 @@ If you use this pipeline or its results, please cite:
                A Cross-Resource Sensitivity Analysis of Reactome, KEGG,
                and STRING-Derived Models},
   year      = {2026},
-  url       = {https://github.com/<username>/cancer-pathway-sensitivity},
-  doi       = {10.5281/zenodo.XXXXXXX}
+  url       = {https://github.com/Jonahnki/cancer-pathway-sensitivity}
 }
 ```
 
